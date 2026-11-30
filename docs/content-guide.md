@@ -63,7 +63,7 @@ Semua soal memiliki: `id`, `exam`, `section`, `subtopic`, `difficulty` (1/2/3), 
     { "key": "C", "text": "66" }, { "key": "D", "text": "68" }, { "key": "E", "text": "72" }
   ],
   "answer": "C",
-  "explanation": "Selisih antarsuku: 2, 4, 8, 16, sehingga selisih berikutnya 32. Suku berikutnya = 34 + 32 = **66**. Pengecoh berasal dari kesalahan pola (mis. 50 dari menambah 16, 68 dari x2 - 2 pada suku terakhir). **Tips:** jika selisih membentuk pola, hitung selisih kedua."
+  "explanation": "Selisih antarsuku: 2, 4, 8, 16, sehingga selisih berikutnya 32. Suku berikutnya = 34 + 32 = **66**. Pengecoh berasal dari kesalahan pola (mis. 50 dari menambah 16, 68 dari 34 x 2 tanpa pengurangan). **Tips:** jika selisih membentuk pola, hitung selisih kedua."
 }
 ```
 
@@ -176,7 +176,36 @@ Skrip ada di **passage** (bukan di soal). Satu passage harus punya tepat 4 soal.
 }
 ```
 
-Part C memakai struktur yang sama dengan `part: "C"` dan passage berupa monolog (`speaker: "narrator"`).
+Part C: passage berupa monolog (`speaker: "narrator"`), soal memakai `part: "C"` dan tetap 4 soal per passage.
+
+```json
+{
+  "passages": [
+    {
+      "id": "toefl-listen-c-001", "exam": "toefl", "section": "listening",
+      "part": "C", "title": "Campus Library Announcement", "pool": "practice",
+      "script": [
+        { "speaker": "narrator", "text": "Attention students. Starting next week, the main library will extend its weekday hours until midnight to help during final exams." }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "toefl-listen-prac-201",
+      "exam": "toefl", "section": "listening", "subtopic": "talk",
+      "part": "C", "passageId": "toefl-listen-c-001", "difficulty": 1, "pool": "practice",
+      "stem": "What is the main purpose of the announcement?",
+      "audio": { "questionSpoken": "What is the main purpose of the announcement?" },
+      "options": [
+        { "key": "A", "text": "To announce longer library hours." }, { "key": "B", "text": "To close the library for exams." },
+        { "key": "C", "text": "To ask for book donations." }, { "key": "D", "text": "To introduce a new librarian." }
+      ],
+      "answer": "A",
+      "explanation": "Pengumuman menyatakan perpustakaan utama memperpanjang jam buka hingga tengah malam. B bertolak belakang, C dan D tidak disebut. **Tips:** kalimat pembuka monolog biasanya memuat gagasan utama."
+    }
+  ]
+}
+```
 
 ### 4.7 Structure (`part: "structure"`, 4 opsi)
 
