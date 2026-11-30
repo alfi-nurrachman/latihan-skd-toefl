@@ -51,3 +51,21 @@ export function weakestSubtopics(rows: SubtopicAccuracy[], n = 3): SubtopicAccur
     .sort((a, b) => a.correct / a.attempted - b.correct / b.attempted)
     .slice(0, n);
 }
+
+export interface TrendPoint {
+  at: number;
+  total: number;
+  pass?: boolean;
+}
+
+/** Tren skor tryout per exam, urut waktu selesai naik. `pass` hanya untuk SKD. */
+export function scoreTrend(attempts: Attempt[], exam: Exam): TrendPoint[] {
+  return attempts
+    .filter((a) => a.exam === exam)
+    .sort((a, b) => a.finishedAt - b.finishedAt)
+    .map((a) => {
+      const r = a.result;
+      if ('pass' in r) return { at: a.finishedAt, total: r.total, pass: r.pass.all };
+      return { at: a.finishedAt, total: r.total };
+    });
+}
