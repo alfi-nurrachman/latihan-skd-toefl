@@ -5,6 +5,7 @@ import { EXAM_SECTIONS, SUBTOPICS } from '../data/subtopics';
 import { isCorrect } from '../lib/scoring';
 import { useApp } from '../state/AppStore';
 import { Question, Section } from '../types';
+import ListeningPlayer from '../components/ListeningPlayer';
 import Markdown from '../components/Markdown';
 import PassageView from '../components/PassageView';
 import QuestionView from '../components/QuestionView';
@@ -93,11 +94,7 @@ function Session({ exam, section, subtopic }: { exam: 'skd' | 'toefl'; section: 
           <div className={passage ? 'grid gap-4 md:grid-cols-2' : ''}>
             {passage ? <PassageView passage={passage} /> : null}
             <div>
-              {section === 'listening' ? (
-                <div data-slot="listening-player" className="mb-3 rounded-lg border border-dashed border-line p-3 text-sm text-muted">
-                  Pemutar audio listening akan tersedia di sini.
-                </div>
-              ) : null}
+              {section === 'listening' ? <ListeningPlayer question={q} passage={passage} revealed={checked} /> : null}
               <QuestionView
                 question={q}
                 selected={selected}
