@@ -398,15 +398,15 @@
       "part": "written-expression",
       "difficulty": 2,
       "pool": "practice",
-      "stem": "{A:The committee} {B:have} {C:made} {D:its} decision.",
+      "stem": "{A:The board members} {B:has} {C:made} {D:their} decision.",
       "options": [
         {
           "key": "A",
-          "text": "The committee"
+          "text": "The board members"
         },
         {
           "key": "B",
-          "text": "have"
+          "text": "has"
         },
         {
           "key": "C",
@@ -414,11 +414,11 @@
         },
         {
           "key": "D",
-          "text": "its"
+          "text": "their"
         }
       ],
       "answer": "B",
-      "explanation": "Bagian B salah: *committee* sebagai kesatuan memakai verb tunggal *has*, sesuai dengan *its*. A, C, D benar. **Tips:** kata benda kolektif (committee, team, family) umumnya tunggal dalam ragam Amerika."
+      "explanation": "Bagian B salah: subjek *members* jamak, sehingga verb *have made*, selaras dengan *their*. A, C, D benar. **Tips:** cari kata benda inti subjek; kata benda jamak (members) selalu menuntut verb jamak."
     },
     {
       "id": "toefl-struct-prac-015",
@@ -518,27 +518,27 @@
       "part": "written-expression",
       "difficulty": 2,
       "pool": "practice",
-      "stem": "Students learn {A:writing} essays, {B:to solve} problems, and {C:to give} {D:presentations}.",
+      "stem": "The course teaches {A:to analyze} data, {B:writing} reports, and {C:presenting} {D:results}.",
       "options": [
         {
           "key": "A",
-          "text": "writing"
+          "text": "to analyze"
         },
         {
           "key": "B",
-          "text": "to solve"
+          "text": "writing"
         },
         {
           "key": "C",
-          "text": "to give"
+          "text": "presenting"
         },
         {
           "key": "D",
-          "text": "presentations"
+          "text": "results"
         }
       ],
       "answer": "A",
-      "explanation": "Bagian A salah: sejajar dengan *to solve* dan *to give*, bentuknya *to write*. B, C, D benar. **Tips:** pilih satu bentuk (infinitive) untuk seluruh daftar."
+      "explanation": "Bagian A salah: *teaches* diikuti objek atau gerund, bukan infinitive, dan daftar *writing, presenting* berbentuk gerund, sehingga yang benar *analyzing* data. B, C, D benar. **Tips:** samakan bentuk elemen daftar dengan mayoritas elemen lain."
     },
     {
       "id": "toefl-struct-prac-019",
