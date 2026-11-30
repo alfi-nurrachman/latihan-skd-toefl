@@ -26,8 +26,8 @@ describe('Real Content Validation & Indexing', () => {
     const questions = allQuestions();
     const passages = allPassages();
 
-    expect(questions.length).toBe(12); // 2 SKD TWK + 10 TOEFL Reading
-    expect(passages.length).toBe(1);
+    expect(questions.length).toBeGreaterThan(0);
+    expect(passages.length).toBeGreaterThan(0);
 
     const q1 = getQuestion('twk-pancasila-prac-001');
     expect(q1).toBeDefined();
@@ -40,15 +40,15 @@ describe('Real Content Validation & Indexing', () => {
     expect(p1?.section).toBe('reading');
 
     const twkPractice = practiceQuestions('skd', 'twk', 'pancasila');
-    expect(twkPractice.length).toBe(1);
-    expect(twkPractice[0].id).toBe('twk-pancasila-prac-001');
+    expect(twkPractice.length).toBeGreaterThanOrEqual(3);
+    expect(twkPractice.every((q) => q.pool === 'practice')).toBe(true);
 
     const readingPractice = practiceQuestions('toefl', 'reading', 'main-idea');
     expect(readingPractice.length).toBe(1);
     expect(readingPractice[0].id).toBe('toefl-read-prac-001');
 
-    expect(packageQuestions('skd', 1)).toEqual([]);
-    expect(availablePackages('skd')).toEqual([]);
+    expect(packageQuestions('skd', 1).filter((q) => q.section === 'twk')).toHaveLength(30);
+    expect(availablePackages('skd')).toContain(1);
   });
 });
 

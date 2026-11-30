@@ -5,36 +5,792 @@
       "exam": "skd",
       "section": "twk",
       "subtopic": "pancasila",
-      "difficulty": 2,
+      "difficulty": 1,
       "pool": "practice",
-      "stem": "Pancasila sebagai dasar negara memiliki makna bahwa seluruh pelaksanaan dan penyelenggaraan ketatanegaraan Indonesia harus bersumber pada nilai-nilai Pancasila. Sikap yang mencerminkan pengamalan sila pertama Pancasila dalam kehidupan berbangsa adalah...",
+      "stem": "Pada perisai Garuda Pancasila terdapat rantai bermata bulat dan persegi. Lambang tersebut menggambarkan sila...",
       "options": [
-        { "key": "A", "text": "Membina kerukunan hidup di antara sesama umat beragama dan kepercayaan terhadap Tuhan Yang Maha Esa" },
-        { "key": "B", "text": "Menjunjung tinggi persamaan derajat, hak, dan kewajiban asasi setiap manusia tanpa membeda-bedakan" },
-        { "key": "C", "text": "Mengembangkan rasa cinta kepada tanah air dan bangsa melalui pelestarian kebudayaan daerah" },
-        { "key": "D", "text": "Mengutamakan musyawarah untuk mufakat dalam mengambil setiap keputusan bersama" },
-        { "key": "E", "text": "Menghormati hak-hak orang lain serta suka memberi pertolongan kepada kaum yang membutuhkan" }
+        {
+          "key": "A",
+          "text": "Ketuhanan Yang Maha Esa"
+        },
+        {
+          "key": "B",
+          "text": "Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "key": "C",
+          "text": "Persatuan Indonesia"
+        },
+        {
+          "key": "D",
+          "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        },
+        {
+          "key": "E",
+          "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        }
       ],
-      "answer": "A",
-      "explanation": "Pilihan A mencerminkan butir pengamalan Sila ke-1 (Ketuhanan Yang Maha Esa), yaitu membina kerukunan antarumat beragama. Pilihan B mencerminkan Sila ke-2, C Sila ke-3, D Sila ke-4, dan E Sila ke-5."
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Rantai yang mata rantainya bulat (perempuan) dan persegi (laki-laki) saling berkait melambangkan Sila ke-2, Kemanusiaan yang Adil dan Beradab. Bintang melambangkan Sila ke-1, pohon beringin Sila ke-3, kepala banteng Sila ke-4, dan padi dan kapas Sila ke-5. **Tips:** hafal urutan lambang: bintang, rantai, beringin, banteng, padi-kapas."
     },
     {
-      "id": "twk-uud1945-prac-001",
+      "id": "twk-pancasila-prac-002",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "pancasila",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Kepala desa menetapkan sendiri penggunaan dana desa untuk proyek tertentu tanpa membahasnya dengan Badan Permusyawaratan Desa dan warga, dan menolak setiap masukan. Tindakan tersebut paling bertentangan dengan nilai sila...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ketuhanan Yang Maha Esa"
+        },
+        {
+          "key": "B",
+          "text": "Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "key": "C",
+          "text": "Persatuan Indonesia"
+        },
+        {
+          "key": "D",
+          "text": "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        },
+        {
+          "key": "E",
+          "text": "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Mengambil keputusan sepihak tanpa membahasnya dengan perwakilan dan warga serta menolak masukan melanggar semangat musyawarah mufakat, yaitu inti Sila ke-4. Sila ke-1 berkaitan dengan hubungan manusia dengan Tuhan dan kerukunan beragama, Sila ke-2 dengan martabat dan perlakuan terhadap sesama manusia, Sila ke-3 dengan persatuan, dan Sila ke-5 dengan pemerataan keadilan sosial. **Tips:** keputusan sepihak tanpa musyawarah = Sila ke-4."
+    },
+    {
+      "id": "twk-pancasila-prac-003",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "pancasila",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Pancasila berkedudukan sebagai sumber dari segala sumber hukum negara. Konsekuensi yang paling tepat dari kedudukan tersebut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pancasila menggantikan kedudukan UUD 1945 sebagai hukum dasar tertulis sehingga UUD tidak diperlukan lagi"
+        },
+        {
+          "key": "B",
+          "text": "setiap peraturan hanya boleh menyalin kalimat kelima sila secara harfiah tanpa penjabaran"
+        },
+        {
+          "key": "C",
+          "text": "setiap peraturan perundang-undangan harus dijiwai nilai Pancasila dan tidak boleh bertentangan dengannya"
+        },
+        {
+          "key": "D",
+          "text": "hukum hanya berlaku bagi penyelenggara negara karena Pancasila tidak mengikat rakyat biasa"
+        },
+        {
+          "key": "E",
+          "text": "hukum adat yang hidup di masyarakat otomatis tidak berlaku karena tidak tertulis dalam Pancasila"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Sebagai sumber dari segala sumber hukum, Pancasila menjadi sumber nilai dan pedoman penyusunan seluruh hukum, sehingga aturan di bawahnya harus sejalan dengan nilai Pancasila dan dapat dibatalkan apabila bertentangan. Pancasila tidak menggantikan UUD, yang tetap merupakan hukum dasar tertulis. Peraturan tidak harus menyalin sila secara harfiah, tetapi menjabarkan nilainya. Nilai Pancasila mengikat seluruh warga, dan hukum adat tetap dihormati sepanjang selaras dengan prinsip NKRI (Pasal 18B ayat (2)). **Tips:** sumber hukum = rujukan nilai, bukan pengganti UUD."
+    },
+    {
+      "id": "twk-uud1945-prac-004",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "uud1945",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "\"Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat.\" Ketentuan tersebut terdapat dalam UUD NRI Tahun 1945 Pasal 33 ayat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1)"
+        },
+        {
+          "key": "B",
+          "text": "(2)"
+        },
+        {
+          "key": "C",
+          "text": "(3)"
+        },
+        {
+          "key": "D",
+          "text": "(4)"
+        },
+        {
+          "key": "E",
+          "text": "(5)"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Kalimat tersebut adalah bunyi Pasal 33 ayat (3). Ayat (1) menyatakan perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan, ayat (2) cabang-cabang produksi yang penting dan menguasai hajat hidup orang banyak dikuasai negara, ayat (4) prinsip perekonomian nasional (kebersamaan, efisiensi berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta keseimbangan kemajuan dan kesatuan ekonomi nasional), dan ayat (5) ketentuan lebih lanjut diatur dengan undang-undang. **Tips:** ayat (3) = bumi, air, kekayaan alam."
+    },
+    {
+      "id": "twk-uud1945-prac-005",
       "exam": "skd",
       "section": "twk",
       "subtopic": "uud1945",
       "difficulty": 2,
       "pool": "practice",
-      "stem": "Menurut UUD Negara Republik Indonesia Tahun 1945 Pasal 1 Ayat (2) setelah amandemen, kedaulatan berada di tangan rakyat dan dilaksanakan menurut...",
+      "stem": "Hak-hak untuk hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di hadapan hukum, dan tidak dituntut atas dasar hukum yang berlaku surut adalah hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun. Ketentuan tersebut diatur dalam UUD NRI Tahun 1945 Pasal...",
       "options": [
-        { "key": "A", "text": "Ketetapan MPR" },
-        { "key": "B", "text": "Undang-Undang Dasar" },
-        { "key": "C", "text": "Keputusan Presiden" },
-        { "key": "D", "text": "Dewan Perwakilan Rakyat" },
-        { "key": "E", "text": "Peraturan Pemerintah" }
+        {
+          "key": "A",
+          "text": "28A"
+        },
+        {
+          "key": "B",
+          "text": "28D ayat (1)"
+        },
+        {
+          "key": "C",
+          "text": "28E ayat (1)"
+        },
+        {
+          "key": "D",
+          "text": "28I ayat (1)"
+        },
+        {
+          "key": "E",
+          "text": "28J ayat (1)"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Pasal 28I ayat (1) memuat hak-hak yang tidak dapat dikurangi dalam keadaan apa pun (non-derogable rights), termasuk asas tidak berlaku surut. Pasal 28A hanya menyatakan hak hidup dan mempertahankan kehidupan, Pasal 28D ayat (1) pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum, Pasal 28E ayat (1) kebebasan memeluk agama, memilih pendidikan, pekerjaan, kewarganegaraan, dan tempat tinggal, dan Pasal 28J ayat (1) kewajiban menghormati hak asasi orang lain. **Tips:** frasa \"dalam keadaan apa pun\" = Pasal 28I ayat (1)."
+    },
+    {
+      "id": "twk-uud1945-prac-006",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "uud1945",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Ketentuan bahwa pasangan calon Presiden dan Wakil Presiden diusulkan oleh partai politik atau gabungan partai politik peserta pemilihan umum sebelum pelaksanaan pemilihan umum terdapat pada UUD NRI Tahun 1945 Pasal 6A ayat...",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1)"
+        },
+        {
+          "key": "B",
+          "text": "(2)"
+        },
+        {
+          "key": "C",
+          "text": "(3)"
+        },
+        {
+          "key": "D",
+          "text": "(4)"
+        },
+        {
+          "key": "E",
+          "text": "(5)"
+        }
       ],
       "answer": "B",
-      "explanation": "Pasal 1 Ayat (2) UUD 1945 amandemen ketiga menegaskan bahwa 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar', menggeser prinsip kedaulatan MPR sebelumnya."
+      "explanation": "**Jawaban: B.** Pasal 6A ayat (2) mengatur pengusulan pasangan calon oleh partai politik atau gabungan partai politik peserta pemilu sebelum pemilu dilaksanakan. Ayat (1) mengatur pemilihan Presiden dan Wakil Presiden dalam satu pasangan secara langsung oleh rakyat, ayat (3) syarat suara lebih dari lima puluh persen dengan sedikitnya dua puluh persen di lebih dari setengah jumlah provinsi, ayat (4) putaran kedua bila tidak ada pasangan yang memenuhi syarat, dan ayat (5) tata cara lebih lanjut diatur undang-undang. **Tips:** ayat (1) langsung, (2) pengusul, (3) syarat menang."
+    },
+    {
+      "id": "twk-nkri-prac-007",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nkri",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Penegasan bahwa Negara Kesatuan Republik Indonesia adalah negara kepulauan yang berciri nusantara tercantum dalam UUD NRI Tahun 1945 Pasal...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 ayat (1)"
+        },
+        {
+          "key": "B",
+          "text": "18 ayat (1)"
+        },
+        {
+          "key": "C",
+          "text": "25A"
+        },
+        {
+          "key": "D",
+          "text": "30"
+        },
+        {
+          "key": "E",
+          "text": "36A"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Pasal 25A menyatakan NKRI adalah sebuah negara kepulauan yang berciri nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang. Pasal 1 ayat (1) mengatur bentuk negara kesatuan berbentuk republik tanpa menyebut kepulauan, Pasal 18 ayat (1) pembagian daerah provinsi, kabupaten, dan kota, Pasal 30 pertahanan dan keamanan, serta Pasal 36A lambang negara. **Tips:** kata kunci \"kepulauan\" = Pasal 25A."
+    },
+    {
+      "id": "twk-nkri-prac-008",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nkri",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Wawasan Nusantara sebagai cara pandang bangsa Indonesia terhadap diri dan lingkungannya paling tepat dimaknai sebagai...",
+      "options": [
+        {
+          "key": "A",
+          "text": "pandangan bahwa darat, laut, dan udara beserta isinya merupakan satu kesatuan utuh dalam aspek politik, ekonomi, sosial budaya, dan hankam"
+        },
+        {
+          "key": "B",
+          "text": "pandangan yang menjadikan pulau terbesar sebagai pusat pembangunan nasional dan acuan kebijakan daerah lain"
+        },
+        {
+          "key": "C",
+          "text": "pandangan yang membedakan pengelolaan wilayah darat dan laut sebagai dua urusan yang berdiri terpisah"
+        },
+        {
+          "key": "D",
+          "text": "pandangan bahwa kesatuan negara hanya didasarkan pada kesamaan agama dan suku bangsa tertentu"
+        },
+        {
+          "key": "E",
+          "text": "pandangan yang memprioritaskan kepentingan daerah di atas kepentingan nasional dalam setiap kebijakan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Wawasan Nusantara memandang Indonesia sebagai satu kesatuan wilayah, bangsa, dan kepentingan yang utuh, mencakup darat, laut, udara, serta seluruh aspek kehidupan (politik, ekonomi, sosial budaya, hankam). Ia tidak memusatkan pada satu pulau, tidak memisahkan darat dan laut, tidak bertumpu pada kesamaan suku atau agama, dan tidak memprioritaskan daerah di atas kepentingan nasional. **Tips:** Wawasan Nusantara = persatuan wilayah dan aspek kehidupan bangsa."
+    },
+    {
+      "id": "twk-nkri-prac-009",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nkri",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Kapal nelayan asing menangkap ikan pada jarak 150 mil laut dari garis pangkal Indonesia, di luar laut teritorial 12 mil laut. Menurut Konvensi Hukum Laut PBB (UNCLOS) 1982, posisi hukum Indonesia terhadap peristiwa tersebut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "tidak berwenang karena area tersebut merupakan laut bebas di luar laut teritorial 12 mil laut"
+        },
+        {
+          "key": "B",
+          "text": "memiliki hak berdaulat atas sumber daya alam di ZEE sehingga berwenang menindak penangkapan ikan ilegal, meski bukan kedaulatan penuh"
+        },
+        {
+          "key": "C",
+          "text": "memiliki kedaulatan penuh yang sama dengan wilayah daratan dan perairan pedalaman Indonesia"
+        },
+        {
+          "key": "D",
+          "text": "hanya berwenang apabila kapal nelayan tersebut berbendera Indonesia atau didaftarkan di Indonesia"
+        },
+        {
+          "key": "E",
+          "text": "tidak berwenang karena penindakan terhadap kapal di laut lepas hanya dapat dilakukan oleh PBB"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Zona Ekonomi Eksklusif (ZEE) membentang hingga 200 mil laut dari garis pangkal; pada zona ini negara pantai memiliki hak berdaulat untuk memanfaatkan, mengelola, dan melindungi sumber daya alamnya, termasuk menindak pencurian ikan. Kedaulatan penuh hanya berlaku di perairan pedalaman, perairan kepulauan, dan laut teritorial (12 mil laut). Jarak 150 mil laut masih di dalam ZEE, bukan laut bebas, dan kewenangan penindakan tidak bergantung pada bendera kapal Indonesia maupun pada PBB. **Tips:** laut teritorial 12 mil = kedaulatan; ZEE 200 mil = hak berdaulat."
+    },
+    {
+      "id": "twk-bhinneka-prac-010",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bhinneka",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Secara harfiah, semboyan Bhinneka Tunggal Ika bermakna...",
+      "options": [
+        {
+          "key": "A",
+          "text": "satu untuk semua dan semua untuk satu"
+        },
+        {
+          "key": "B",
+          "text": "persatuan di atas segala-galanya"
+        },
+        {
+          "key": "C",
+          "text": "bersatu kita teguh, bercerai kita runtuh"
+        },
+        {
+          "key": "D",
+          "text": "satu nusa, satu bangsa, satu bahasa"
+        },
+        {
+          "key": "E",
+          "text": "berbeda-beda tetapi tetap satu jua"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Bhinneka berarti beragam, tunggal berarti satu, dan ika berarti itu, sehingga \"berbeda-beda tetapi tetap satu jua\". Pilihan lain adalah ungkapan atau semboyan berbeda: motto kebersamaan, pepatah persatuan, dan isi ikrar Sumpah Pemuda 1928. **Tips:** hafalkan terjemahan literal dari Sutasoma tersebut."
+    },
+    {
+      "id": "twk-bhinneka-prac-011",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bhinneka",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Pada lambang negara Garuda Pancasila, jumlah bulu pada ekor adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "8 helai"
+        },
+        {
+          "key": "B",
+          "text": "9 helai"
+        },
+        {
+          "key": "C",
+          "text": "17 helai"
+        },
+        {
+          "key": "D",
+          "text": "19 helai"
+        },
+        {
+          "key": "E",
+          "text": "45 helai"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Jumlah bulu pada Garuda Pancasila melambangkan tanggal Proklamasi 17-8-1945: bulu pada masing-masing sayap 17, bulu ekor 8, bulu pangkal ekor 19, dan bulu leher 45 (UU No. 24 Tahun 2009). Bulu ekor berjumlah 8 helai yang mewakili bulan Agustus. **Tips:** 17 (sayap) - 8 (ekor) - 19 (pangkal ekor) - 45 (leher)."
+    },
+    {
+      "id": "twk-bhinneka-prac-012",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bhinneka",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Warga RW 05 berasal dari beragam suku dan agama. Ketika salah satu umat merayakan hari besar keagamaannya, warga lain turut menjaga ketertiban dan keamanan lingkungan tanpa ikut dalam peribadatannya. Sikap warga tersebut mencerminkan...",
+      "options": [
+        {
+          "key": "A",
+          "text": "sinkretisme, yaitu mencampuradukkan ajaran dan ritual berbagai agama menjadi satu"
+        },
+        {
+          "key": "B",
+          "text": "asimilasi paksa, yaitu menyeragamkan perilaku dan keyakinan seluruh warga"
+        },
+        {
+          "key": "C",
+          "text": "eksklusivisme, yaitu menutup diri dan menjaga jarak dari kelompok lain"
+        },
+        {
+          "key": "D",
+          "text": "toleransi, yaitu menghormati perbedaan tanpa mengorbankan keyakinan masing-masing"
+        },
+        {
+          "key": "E",
+          "text": "indiferentisme, yaitu tidak peduli terhadap perbedaan di lingkungannya"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Menjaga ketertiban dan menghormati perayaan kelompok lain tanpa ikut ritualnya adalah toleransi yang selaras dengan Bhinneka Tunggal Ika dan Sila ke-1: menghormati perbedaan dengan tetap memegang keyakinan sendiri. Sinkretisme mencampur ajaran, asimilasi paksa meniadakan perbedaan, eksklusivisme menutup diri, dan indiferentisme tidak mempedulikan. **Tips:** toleransi = menghormati, bukan menyeragamkan atau mencampuradukkan."
+    },
+    {
+      "id": "twk-nasionalisme-prac-013",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nasionalisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Sumpah Pemuda 1928 menyebut \"tanah air\" dan \"bangsa\" Indonesia padahal Indonesia saat itu belum merdeka. Hal ini menunjukkan bahwa...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kemerdekaan Indonesia telah diakui oleh dunia internasional sejak tahun 1928"
+        },
+        {
+          "key": "B",
+          "text": "pemuda menolak seluruh bentuk perjuangan melalui jalur politik dan organisasi"
+        },
+        {
+          "key": "C",
+          "text": "bahasa Melayu dilarang digunakan oleh pemerintah kolonial dalam kegiatan resmi"
+        },
+        {
+          "key": "D",
+          "text": "perjuangan kemerdekaan hanya dilakukan oleh pemuda yang berasal dari satu daerah"
+        },
+        {
+          "key": "E",
+          "text": "kesadaran nasional dan identitas kebangsaan telah terbentuk sebelum kemerdekaan politik dicapai"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Ikrar satu tanah air, satu bangsa, dan menjunjung bahasa persatuan menunjukkan bangsa Indonesia sudah memiliki kesadaran bersama jauh sebelum Proklamasi 1945; kemerdekaan baru diproklamasikan 17 Agustus 1945. Kongres Pemuda II dihadiri pemuda dari berbagai organisasi kedaerahan, bukan satu daerah, dan bahasa Melayu justru dipilih sebagai dasar bahasa persatuan. Pengakuan internasional belum ada pada 1928. **Tips:** Sumpah Pemuda = tonggak persatuan bangsa, bukan kemerdekaan politik."
+    },
+    {
+      "id": "twk-nasionalisme-prac-014",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nasionalisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Dua peneliti Indonesia berprestasi di tingkat dunia. Satu bekerja di universitas luar negeri dan rutin membagikan ilmunya kepada mahasiswa Indonesia, satu lagi bekerja di dalam negeri dan membangun laboratorium daerahnya. Pernyataan yang paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "nasionalisme dinilai dari komitmen dan kontribusi nyata bagi bangsa, bukan semata dari tempat seseorang tinggal"
+        },
+        {
+          "key": "B",
+          "text": "hanya peneliti yang tinggal di dalam negeri yang dapat disebut sebagai seorang nasionalis"
+        },
+        {
+          "key": "C",
+          "text": "bekerja di luar negeri pasti berarti tidak mencintai tanah air dan tidak peduli pada bangsa"
+        },
+        {
+          "key": "D",
+          "text": "nasionalisme cukup ditunjukkan melalui upacara dan simbol tanpa harus berkontribusi nyata"
+        },
+        {
+          "key": "E",
+          "text": "nasionalisme menuntut seseorang menutup diri dari pergaulan dan kerja sama global"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Nasionalisme tercermin dalam sikap dan kontribusi nyata bagi kemajuan bangsa, dapat dilakukan di mana saja. Mengukur nasionalisme semata dari domisili tidak tepat, demikian pula anggapan bahwa kerja di luar negeri pasti kurang nasionalis. Simbol dan upacara penting tetapi tidak cukup, dan nasionalisme tidak berarti menutup diri dari kerja sama global. **Tips:** hindari opsi yang menilai nasionalisme secara kaku dan lahiriah."
+    },
+    {
+      "id": "twk-nasionalisme-prac-015",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "nasionalisme",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Menurut Ernest Renan, yang menjadi faktor utama terbentuknya suatu bangsa adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kesamaan ras dan garis keturunan leluhur"
+        },
+        {
+          "key": "B",
+          "text": "kesamaan agama yang dianut oleh mayoritas penduduk"
+        },
+        {
+          "key": "C",
+          "text": "kesamaan bahasa yang digunakan dalam kehidupan sehari-hari"
+        },
+        {
+          "key": "D",
+          "text": "kehendak hidup bersama yang didasari kesamaan sejarah"
+        },
+        {
+          "key": "E",
+          "text": "kesamaan letak dan batas wilayah geografis"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Renan menyatakan bangsa adalah solidaritas besar (le désir d'être ensemble), yang lahir dari kehendak untuk hidup bersama dan kesamaan pengalaman sejarah serta pengorbanan di masa lalu. Ia menolak ras, agama, bahasa, dan geografi sebagai penentu utama. Pandangan ini diacu Soekarno dalam pidato 1 Juni 1945 dan sejalan dengan kenyataan Indonesia yang beragam. **Tips:** teori bangsa Renan = kemauan bersama + sejarah bersama."
+    },
+    {
+      "id": "twk-integritas-prac-016",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "integritas",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Seorang pegawai tidak mau menandatangani kuitansi perjalanan dinas fiktif walau tidak ada yang mengawasi dan atasan membiarkannya. Sikap tersebut menunjukkan integritas karena...",
+      "options": [
+        {
+          "key": "A",
+          "text": "perilakunya konsisten dengan nilai kejujuran dan aturan, baik diawasi maupun tidak"
+        },
+        {
+          "key": "B",
+          "text": "ia takut dihukum apabila perbuatannya kelak diketahui orang lain atau atasannya"
+        },
+        {
+          "key": "C",
+          "text": "ia ingin dinilai baik oleh atasan dan dipercaya memegang jabatan lebih tinggi"
+        },
+        {
+          "key": "D",
+          "text": "ia tidak ingin kehilangan insentif perjalanan dinas yang diterimanya setiap bulan"
+        },
+        {
+          "key": "E",
+          "text": "ia sekadar menaati kebiasaan yang berlaku di antara teman sekantornya"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Integritas berarti tetap jujur dan taat aturan walau tidak diawasi dan tidak ada imbalan. Menolak karena takut hukuman, ingin dinilai baik, mengejar insentif, atau mengikuti kebiasaan didorong faktor eksternal, bukan nilai yang diyakini. **Tips:** integritas = konsisten saat tidak ada yang melihat."
+    },
+    {
+      "id": "twk-integritas-prac-017",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "integritas",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Rekan sekantor mengajak Anda memakai mobil dinas untuk liburan keluarga pada akhir pekan karena \"toh mobilnya sedang tidak terpakai\". Tindakan yang paling tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "menolak dengan sopan, menjelaskan bahwa fasilitas negara hanya untuk keperluan dinas, lalu mengingatkan rekan"
+        },
+        {
+          "key": "B",
+          "text": "ikut serta asalkan bahan bakar dan biaya perawatannya dibayar dari uang pribadi"
+        },
+        {
+          "key": "C",
+          "text": "menolak ajakan tersebut tetapi diam saja bila rekan tetap melakukannya tanpa izin"
+        },
+        {
+          "key": "D",
+          "text": "setuju karena mobil dinas tidak sedang dibutuhkan oleh kantor pada akhir pekan"
+        },
+        {
+          "key": "E",
+          "text": "mengikuti ajakan dengan syarat tidak diketahui oleh atasan maupun pegawai lain"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Fasilitas negara hanya boleh digunakan untuk kepentingan dinas, dan pemakaian pribadi merupakan penyalahgunaan wewenang meskipun sedang tidak terpakai atau bahan bakar diganti. Sikap terbaik adalah menolak, memberi pemahaman, dan mengingatkan; sikap diam atau menyetujui, apalagi disertai merahasiakannya, tidak mencerminkan akuntabilitas. **Tips:** fasilitas negara bukan untuk kepentingan pribadi, apa pun alasannya."
+    },
+    {
+      "id": "twk-integritas-prac-018",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "integritas",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Petugas pelayanan administrasi kependudukan meminta uang Rp50.000 di luar tarif resmi agar berkas warga diproses lebih cepat. Tindakan tersebut tergolong...",
+      "options": [
+        {
+          "key": "A",
+          "text": "biaya administrasi yang sah karena bertujuan membantu mempercepat proses layanan warga"
+        },
+        {
+          "key": "B",
+          "text": "gratifikasi sukarela yang boleh diterima petugas tanpa perlu dilaporkan kepada siapa pun"
+        },
+        {
+          "key": "C",
+          "text": "insentif kinerja yang telah diatur dalam peraturan kepegawaian dan boleh diterima langsung"
+        },
+        {
+          "key": "D",
+          "text": "uang terima kasih yang tidak bermasalah selama nominalnya kecil dan diberikan secara ikhlas"
+        },
+        {
+          "key": "E",
+          "text": "pungutan liar (pungli), yaitu pungutan tanpa dasar hukum yang merupakan penyalahgunaan wewenang"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Pungutan di luar tarif resmi yang tidak memiliki dasar hukum disebut pungli dan merupakan bentuk penyalahgunaan wewenang yang melanggar integritas, berapa pun nominalnya. Percepatan layanan tidak boleh diperjualbelikan; layanan publik harus sesuai standar pelayanan dan tarif resmi. Insentif kinerja hanya yang diatur peraturan. **Tips:** nominal kecil tidak menghapus pelanggaran."
+    },
+    {
+      "id": "twk-bela-negara-prac-019",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bela-negara",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Menurut Pasal 30 ayat (2) UUD NRI Tahun 1945, dalam sistem pertahanan dan keamanan rakyat semesta, rakyat berkedudukan sebagai...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kekuatan utama"
+        },
+        {
+          "key": "B",
+          "text": "kekuatan pemimpin"
+        },
+        {
+          "key": "C",
+          "text": "kekuatan pengawas"
+        },
+        {
+          "key": "D",
+          "text": "kekuatan pendukung"
+        },
+        {
+          "key": "E",
+          "text": "kekuatan penentu kebijakan"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Pasal 30 ayat (2) menyatakan usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. **Tips:** TNI dan Polri = kekuatan utama; rakyat = kekuatan pendukung."
+    },
+    {
+      "id": "twk-bela-negara-prac-020",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bela-negara",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Contoh sikap yang mencerminkan nilai dasar \"rela berkorban untuk bangsa dan negara\" adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "siswa yang menghafal teks Pancasila lengkap dengan butir-butirnya untuk ujian sekolah"
+        },
+        {
+          "key": "B",
+          "text": "warga yang menyanyikan lagu Indonesia Raya dengan khidmat dalam upacara peringatan"
+        },
+        {
+          "key": "C",
+          "text": "pemuda yang mengikuti pelatihan dasar bela negara selama beberapa hari di kampusnya"
+        },
+        {
+          "key": "D",
+          "text": "pekerja yang membeli produk dalam negeri karena harganya paling murah di toko"
+        },
+        {
+          "key": "E",
+          "text": "relawan yang meluangkan waktu dan tenaga membantu evakuasi korban banjir tanpa imbalan"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Rela berkorban diwujudkan dengan memberikan waktu, tenaga, atau harta untuk kepentingan bangsa tanpa pamrih, seperti relawan bencana. Menghafal Pancasila terkait keyakinan terhadap Pancasila, menyanyikan lagu kebangsaan terkait cinta tanah air, pelatihan dasar terkait kemampuan awal bela negara, dan membeli produk karena harga murah belum menunjukkan pengorbanan. **Tips:** rela berkorban = ada pengorbanan nyata tanpa pamrih."
+    },
+    {
+      "id": "twk-bela-negara-prac-021",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bela-negara",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Sebuah instansi pemerintah daerah diretas oleh pihak asing sehingga data kependudukan warga bocor. Menurut sistem pertahanan negara, peristiwa tersebut termasuk...",
+      "options": [
+        {
+          "key": "A",
+          "text": "ancaman militer yang sepenuhnya menjadi tanggung jawab TNI karena menyangkut kedaulatan negara"
+        },
+        {
+          "key": "B",
+          "text": "ancaman militer yang hanya boleh ditangani oleh Kepolisian karena menyangkut data penduduk"
+        },
+        {
+          "key": "C",
+          "text": "ancaman nonmiliter yang dihadapi dengan sistem pertahanan nirmiliter, dengan kementerian/lembaga di luar bidang pertahanan sebagai unsur utama"
+        },
+        {
+          "key": "D",
+          "text": "ancaman yang tidak termasuk gangguan terhadap kedaulatan sehingga tidak perlu ditangani pemerintah"
+        },
+        {
+          "key": "E",
+          "text": "ancaman yang dapat dihadapi oleh masyarakat sendiri tanpa memerlukan peran pemerintah sama sekali"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Peretasan dan kebocoran data adalah ancaman siber yang bersifat nonmiliter. Menurut undang-undang pertahanan negara, ancaman nonmiliter dihadapi dengan sistem pertahanan nirmiliter dengan unsur utama kementerian/lembaga di luar bidang pertahanan sesuai bentuk dan sifat ancaman, didukung unsur lain kekuatan bangsa. Ancaman militer berupa serangan bersenjata dihadapi TNI sebagai unsur utama. Ancaman siber tetap mengganggu keamanan dan kepentingan nasional, sehingga tidak dapat diabaikan atau diserahkan hanya kepada masyarakat. **Tips:** bedakan ancaman militer (bersenjata) dan nonmiliter (siber, ideologi, ekonomi, sosial budaya)."
+    },
+    {
+      "id": "twk-bahasa-indonesia-prac-022",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bahasa-indonesia",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Kalimat yang menggunakan kata baku dengan tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ia selalu mengkonsumsi sayur dan buah setiap hari."
+        },
+        {
+          "key": "B",
+          "text": "Pemerintah menetapkan standar kualitas layanan baru."
+        },
+        {
+          "key": "C",
+          "text": "Cuaca buruk mempengaruhi jadwal penerbangan hari ini."
+        },
+        {
+          "key": "D",
+          "text": "Kami silahkan tamu undangan masuk ke ruangan."
+        },
+        {
+          "key": "E",
+          "text": "Ia memperoleh ijasah dari universitas negeri ternama."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Bentuk baku: standar dan kualitas. Bentuk tidak baku pada pengecoh: mengkonsumsi (baku: mengonsumsi), mempengaruhi (memengaruhi, karena p luluh), silahkan (silakan), dan ijasah (ijazah). **Tips:** awalan meng- + konsumsi menjadi mengonsumsi, dan p pada awal kata dasar luluh menjadi m (memengaruhi)."
+    },
+    {
+      "id": "twk-bahasa-indonesia-prac-023",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bahasa-indonesia",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Kalimat yang tidak bersubjek adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rapat itu membahas anggaran tahun depan."
+        },
+        {
+          "key": "B",
+          "text": "Dalam rapat itu membahas anggaran tahun depan."
+        },
+        {
+          "key": "C",
+          "text": "Anggaran tahun depan dibahas dalam rapat itu."
+        },
+        {
+          "key": "D",
+          "text": "Dalam rapat itu, para pejabat membahas anggaran tahun depan."
+        },
+        {
+          "key": "E",
+          "text": "Anggaran tahun depan menjadi pokok pembahasan dalam rapat itu."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Kata depan dalam membuat \"rapat itu\" menjadi keterangan, bukan subjek, sehingga kalimat \"Dalam rapat itu membahas anggaran tahun depan\" tidak memiliki subjek. Perbaikan: hilangkan dalam (Rapat itu membahas ...) atau tambahkan subjek (Dalam rapat itu, para pejabat membahas ...). Kalimat lain bersubjek: rapat itu, anggaran tahun depan, dan para pejabat. **Tips:** subjek tidak boleh diawali kata depan seperti di, dalam, pada, bagi."
+    },
+    {
+      "id": "twk-bahasa-indonesia-prac-024",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "bahasa-indonesia",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Banyak pemuda desa memilih merantau ke kota karena lapangan kerja di desa terbatas. Padahal, desa menyimpan potensi besar berupa lahan, hasil bumi, dan budaya yang jika dikelola dengan teknologi dapat menyerap tenaga kerja. Beberapa desa telah membuktikannya melalui badan usaha milik desa yang memasarkan hasil olahan pertanian secara daring. Oleh karena itu, pemuda perlu dilibatkan dalam pengembangan potensi desa agar tidak terus bergantung pada kota.\n\nGagasan utama paragraf tersebut adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pemuda desa banyak yang merantau ke kota karena lapangan kerja di desa terbatas."
+        },
+        {
+          "key": "B",
+          "text": "Badan usaha milik desa memasarkan hasil olahan pertanian secara daring."
+        },
+        {
+          "key": "C",
+          "text": "Pemuda perlu dilibatkan dalam pengembangan potensi desa agar tidak bergantung pada kota."
+        },
+        {
+          "key": "D",
+          "text": "Kota menawarkan peluang kerja yang jauh lebih besar daripada desa bagi pemuda."
+        },
+        {
+          "key": "E",
+          "text": "Teknologi menggantikan tenaga kerja manusia sehingga lapangan kerja di desa menyusut."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Gagasan utama adalah inti yang ingin disampaikan penulis, yaitu simpulan pada kalimat terakhir yang ditandai kata penanda Oleh karena itu: pemuda perlu dilibatkan mengembangkan potensi desa. Kalimat pertama hanya latar masalah, kalimat ketiga hanya contoh pendukung, pernyataan bahwa kota lebih menawarkan peluang tidak ditegaskan penulis, dan teknologi justru disebut membantu menyerap tenaga kerja, bukan menggantikannya. **Tips:** cari kalimat simpulan atau kalimat bertanda oleh karena itu, jadi, karena itu."
     }
   ]
 }
