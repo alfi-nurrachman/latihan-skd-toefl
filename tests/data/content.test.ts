@@ -196,3 +196,75 @@ describe('TOEFL Structure & Reading content', () => {
     expect(longest.length / mc.length).toBeLessThanOrEqual(0.25);
   });
 });
+
+describe('TOEFL Listening content', () => {
+  const longestUnique = (q: { options: { text?: string; key: string }[]; answer?: string }) => {
+    const lens = q.options.map((o) => (o.text ?? '').length);
+    const mx = Math.max(...lens);
+    return lens.filter((l) => l === mx).length === 1 && (q.options.find((o) => o.key === q.answer)?.text ?? '').length === mx;
+  };
+
+  it('listening package 1 has 30 Part A, 2 Part B passages x 4, 3 Part C passages x 4', () => {
+    const qs = packageQuestions('toefl', 1).filter((q) => q.section === 'listening');
+    expect(qs).toHaveLength(50);
+    expect(qs.filter((q) => q.part === 'A')).toHaveLength(30);
+    for (const [part, n] of [['B', 2], ['C', 3]] as const) {
+      const byPassage = new Map<string, number>();
+      for (const q of qs.filter((x) => x.part === part)) byPassage.set(q.passageId!, (byPassage.get(q.passageId!) ?? 0) + 1);
+      expect(byPassage.size, `part ${part}`).toBe(n);
+      expect([...byPassage.values()].every((c) => c === 4)).toBe(true);
+    }
+    expect(qs.every((q) => !q.draft)).toBe(true);
+    for (const st of SUBTOPICS.listening) {
+      expect(qs.some((q) => q.subtopic === st.id), `listening package missing ${st.id}`).toBe(true);
+    }
+  });
+
+  it('listening practice has >= 10 Part A, >= 1 Part B and >= 1 Part C passage, no drafts', () => {
+    const qs = allQuestions().filter((q) => q.section === 'listening' && q.pool === 'practice');
+    expect(qs.filter((q) => q.part === 'A').length).toBeGreaterThanOrEqual(10);
+    expect(new Set(qs.filter((q) => q.part === 'B').map((q) => q.passageId)).size).toBeGreaterThanOrEqual(1);
+    expect(new Set(qs.filter((q) => q.part === 'C').map((q) => q.passageId)).size).toBeGreaterThanOrEqual(1);
+    expect(qs.every((q) => !q.draft)).toBe(true);
+    for (const st of SUBTOPICS.listening) {
+      expect(practiceQuestions('toefl', 'listening', st.id).length, st.id).toBeGreaterThanOrEqual(1);
+    }
+  });
+
+  it('listening Part A has a two-turn man/woman script; Part B has both voices over >= 8 turns', () => {
+    for (const q of allQuestions().filter((x) => x.section === 'listening' && x.part === 'A')) {
+      const sp = q.audio!.script!.map((u) => u.speaker);
+      expect(sp.slice().sort(), q.id).toEqual(['man', 'woman']);
+    }
+    for (const p of allPassages().filter((x) => x.section === 'listening' && x.part === 'B')) {
+      const turns = p.script!.filter((u) => u.speaker !== 'narrator');
+      expect(turns.length, p.id).toBeGreaterThanOrEqual(8);
+      expect(new Set(turns.map((u) => u.speaker))).toEqual(new Set(['man', 'woman']));
+    }
+  });
+
+  it('listening Part C talks are 150-250 words (excluding narrator intro)', () => {
+    const ps = allPassages().filter((p) => p.section === 'listening' && p.part === 'C');
+    expect(ps.length).toBeGreaterThanOrEqual(4);
+    for (const p of ps) {
+      const text = p.script!.slice(1).map((u) => u.text).join(' ');
+      const n = text.trim().split(/\s+/).length;
+      expect(n, p.id).toBeGreaterThanOrEqual(150);
+      expect(n, p.id).toBeLessThanOrEqual(250);
+    }
+  });
+
+  it('answer letters are balanced (no letter above 30%) in listening package and practice', () => {
+    for (const pool of ['package', 'practice'] as const) {
+      const qs = allQuestions().filter((q) => q.section === 'listening' && q.pool === pool);
+      for (const k of ['A', 'B', 'C', 'D']) {
+        expect(qs.filter((q) => q.answer === k).length / qs.length, `listening/${pool}/${k}`).toBeLessThanOrEqual(0.3);
+      }
+    }
+  });
+
+  it('correct option is the uniquely longest in <= 25% of listening items', () => {
+    const qs = allQuestions().filter((q) => q.section === 'listening');
+    expect(qs.filter(longestUnique).length / qs.length).toBeLessThanOrEqual(0.25);
+  });
+});
