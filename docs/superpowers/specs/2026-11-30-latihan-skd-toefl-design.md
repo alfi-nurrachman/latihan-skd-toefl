@@ -78,9 +78,15 @@ tidak dinilai otomatis).
 - Subtopik:
   - TWK: Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika, Nasionalisme, Integritas,
     Bela Negara, Bahasa Indonesia (kebangsaan).
-  - TIU: Verbal (sinonim, antonim, analogi, silogisme, analitis), Numerik
+  - TIU: Verbal (silogisme, penalaran induktif, analitis), Numerik
     (berhitung, deret angka, perbandingan kuantitatif, soal cerita), Figural
-    (analogi gambar, ketidaksamaan, serial).
+    (serial, analogi, penalaran matriks).
+  - **Acuan resmi: KepmenPANRB No. 674 Tahun 2026, Lampiran I huruf F** (materi,
+    110 soal, 100 menit, bobot nilai) dan Lampiran II (ambang batas kebutuhan
+    umum TWK 65 / TIU 80 / TKP 166). TWK resmi: nasionalisme, integritas, bela
+    negara, empat konsensus kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka
+    Tunggal Ika), Bahasa Indonesia. TKP resmi: pelayanan publik, jejaring kerja,
+    sosial budaya, adaptasi TIK, profesionalisme, anti radikalisme.
   - TKP: Pelayanan publik, Jejaring kerja, Sosial budaya, TIK, Profesionalisme,
     Anti radikalisme.
 - Figural: gambar dibuat sebagai **SVG inline** (disimpan sebagai string/komponen
