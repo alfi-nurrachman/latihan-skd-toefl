@@ -10,7 +10,7 @@ const mk = (id: string, section: Question['section'], subtopic: string): Questio
 const qs: Record<string, Question> = {
   q1: mk('q1', 'twk', 'pancasila'),
   q2: mk('q2', 'twk', 'pancasila'),
-  q3: mk('q3', 'tiu', 'sinonim'),
+  q3: mk('q3', 'tiu', 'silogisme'),
 };
 const lookup = (id: string) => qs[id];
 
@@ -25,7 +25,7 @@ describe('subtopicAccuracy', () => {
     const rows = subtopicAccuracy(practice, attempts, 'skd', lookup);
     const p = rows.find((r) => r.subtopic === 'pancasila')!;
     expect(p).toEqual({ section: 'twk', subtopic: 'pancasila', attempted: 3, correct: 2 });
-    expect(rows.find((r) => r.subtopic === 'sinonim')).toBeUndefined(); // kosong tidak dihitung
+    expect(rows.find((r) => r.subtopic === 'silogisme')).toBeUndefined(); // kosong tidak dihitung
   });
 });
 

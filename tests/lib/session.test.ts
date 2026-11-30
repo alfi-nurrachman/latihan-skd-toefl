@@ -28,7 +28,7 @@ describe('Task 3: Session Model, Timers, and Operations (session.ts)', () => {
       id: 'tiu-1',
       exam: 'skd',
       section: 'tiu',
-      subtopic: 'analogi',
+      subtopic: 'silogisme',
       difficulty: 1,
       pool: 'package',
       stem: 'TIU 1',
