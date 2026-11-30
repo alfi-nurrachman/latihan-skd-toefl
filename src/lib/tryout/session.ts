@@ -81,6 +81,23 @@ export function advanceSection(s: TryoutSession, now: number): TryoutSession {
   };
 }
 
+/**
+ * Close any timed TOEFL section whose time has already elapsed (e.g. the tab was
+ * closed). The next section's timer starts at the moment the previous one ended,
+ * never at `now`. The last section is left for isExpired/finish to handle.
+ */
+export function settleExpired(s: TryoutSession, now: number): TryoutSession {
+  if (s.exam !== 'toefl' || s.sharedTimerMs !== null) return s;
+  let cur = s;
+  for (;;) {
+    const plan = cur.sections[cur.currentSection];
+    if (!plan || plan.durationMs === null || cur.currentSection >= cur.sections.length - 1) return cur;
+    const end = cur.sectionStartedAt + plan.durationMs;
+    if (now < end) return cur;
+    cur = { ...cur, currentSection: cur.currentSection + 1, sectionStartedAt: end };
+  }
+}
+
 export function answer(s: TryoutSession, qid: string, key: string | null): TryoutSession {
   if (s.listening?.locked.includes(qid)) {
     return s;

@@ -12,6 +12,7 @@ const fake = vi.hoisted(() => ({
   release: null as null | (() => void),
   failNext: false,
   cancel: vi.fn(),
+  rates: [] as number[],
   available: true,
 }));
 
@@ -19,7 +20,8 @@ vi.mock('../../src/lib/tts', () => ({
   createSpeaker: () => ({
     available: () => fake.available,
     cancel: () => fake.cancel(),
-    speak: (u: { text: string }[]) => {
+    speak: (u: { text: string }[], o: { rate: number }) => {
+      fake.rates.push(o.rate);
       fake.spoken.push(u.map((x) => x.text).join(' '));
       if (fake.failNext) {
         fake.failNext = false;
@@ -114,6 +116,8 @@ describe('TOEFL runner', () => {
     fake.failNext = false;
     fake.available = true;
     fake.cancel.mockClear();
+    fake.rates = [];
+    localStorage.clear();
   });
   afterEach(() => {
     vi.useRealTimers();
@@ -237,5 +241,70 @@ describe('TOEFL runner', () => {
     // review listening: transkrip + tombol putar
     expect(screen.getAllByText(/SCRIPT-A-1/).length).toBeGreaterThan(0);
     expect(screen.getAllByText('Putar audio').length).toBeGreaterThan(0);
+  });
+
+  it('Batalkan tryout (intro) memakai modal, menghapus sesi, tanpa attempt', async () => {
+    await startPaket1();
+    fireEvent.click(screen.getByText('Batalkan tryout'));
+    expect(sess()).not.toBeNull();
+    fireEvent.click(screen.getByText('Ya, batalkan'));
+    await flush();
+    expect(api.state.activeSession).toBeNull();
+    expect(api.state.attempts).toHaveLength(0);
+  });
+
+  it('Batalkan tryout tersedia di TryoutSelect saat ada sesi aktif', async () => {
+    await startPaket1();
+    cleanup();
+    mount('/tryout/toefl');
+    await flush();
+    fireEvent.click(screen.getByText('Batalkan tryout'));
+    fireEvent.click(screen.getByText('Ya, batalkan'));
+    await flush();
+    expect(api.state.activeSession).toBeNull();
+    expect(api.state.attempts).toHaveLength(0);
+    expect(screen.getByText('Paket 1')).toBeTruthy();
+  });
+
+  it('TTS error memanggil speaker.cancel()', async () => {
+    await startPaket1();
+    fake.failNext = true;
+    fireEvent.click(screen.getByText('Mulai Listening'));
+    await flush();
+    expect(fake.cancel).toHaveBeenCalled();
+  });
+
+  it('kecepatan bicara dari Pengaturan dipakai di tryout', async () => {
+    await startPaket1();
+    act(() => api.update((st) => ({ ...st, settings: { ...st.settings, rate: 0.8 } })));
+    fireEvent.click(screen.getByText('Mulai Listening'));
+    await flush();
+    expect(fake.rates.length).toBeGreaterThan(0);
+    expect(fake.rates.every((r) => r === 0.8)).toBe(true);
+  });
+
+  it('Structure kadaluarsa saat offline: Reading tidak mendapat timer baru penuh', async () => {
+    await skipListening();
+    const base = sess();
+    const now = Date.now();
+    mutate((s) => ({ ...s, sectionStartedAt: now - 1_500_000 - 600_000 }));
+    cleanup();
+    mount('/tryout/jalan');
+    await flush();
+    expect(sess().currentSection).toBe(2);
+    expect(sess().sectionStartedAt).toBe(now - 600_000);
+    expect(screen.getByTestId('timer').textContent).toMatch(/^45:/);
+    expect(base.currentSection).toBe(1);
+  });
+
+  it('Structure dan Reading kadaluarsa saat offline: sesi selesai, satu attempt', async () => {
+    await skipListening();
+    const now = Date.now();
+    mutate((s) => ({ ...s, sectionStartedAt: now - 1_500_000 - 3_300_000 - 1000 }));
+    cleanup();
+    mount('/tryout/jalan');
+    await flush();
+    expect(api.state.activeSession).toBeNull();
+    expect(api.state.attempts).toHaveLength(1);
   });
 });

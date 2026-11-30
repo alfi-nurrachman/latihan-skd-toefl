@@ -106,6 +106,19 @@ describe('createSpeaker', () => {
     s.spoken[1].onerror({ error: 'interrupted' });
     await expect(p2).resolves.toBeUndefined();
   });
+  it('cancel() during the getVoices wait prevents any speech', async () => {
+    const s = new FakeSynth([]);
+    class U { text: string; lang = ''; rate = 1; pitch = 1; voice: any = null; onend: any; onerror: any; constructor(t: string) { this.text = t; } }
+    vi.stubGlobal('SpeechSynthesisUtterance', U);
+    const sp = createSpeaker(settings, asSynth(s));
+    const p = sp.speak([{ speaker: 'man', text: 'a' }], { rate: 1 });
+    await new Promise((r) => setTimeout(r, 0));
+    sp.cancel();
+    s.voices = [v('Solo')];
+    s.fire();
+    await expect(p).resolves.toBeUndefined();
+    expect(s.spoken).toHaveLength(0);
+  });
 });
 
 describe('ttsAvailable', () => {

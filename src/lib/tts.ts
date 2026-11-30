@@ -71,6 +71,7 @@ export function pickVoices(voices: SpeechSynthesisVoice[], settings: Settings): 
 
 export function createSpeaker(settings: Settings, synth: SpeechSynthesis | undefined = defaultSynth()): Speaker {
   let cancelled = false;
+  let generation = 0;
   let pending: (() => void) | null = null;
 
   return {
@@ -79,6 +80,7 @@ export function createSpeaker(settings: Settings, synth: SpeechSynthesis | undef
     },
     cancel() {
       cancelled = true;
+      generation++;
       synth?.cancel();
       const p = pending;
       pending = null;
@@ -86,7 +88,9 @@ export function createSpeaker(settings: Settings, synth: SpeechSynthesis | undef
     },
     async speak(utterances, opts) {
       if (!synth || utterances.length === 0) return;
+      const myGen = generation;
       const voices = await getVoices(synth);
+      if (generation !== myGen) return; // cancelled while waiting for voices
       const picked = pickVoices(voices, settings);
       cancelled = false;
       await new Promise<void>((resolve, reject) => {

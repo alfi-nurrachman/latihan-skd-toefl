@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { getPassage, getQuestion } from '../data';
 import { buildListeningSteps, createListeningRunner, resumePoint } from '../lib/listening/sequencer';
 import { createSpeaker, ttsAvailable } from '../lib/tts';
-import { advanceSection, answer, remainingMs, toggleFlag, TryoutSession } from '../lib/tryout/session';
+import { advanceSection, answer, remainingMs, settleExpired, toggleFlag, TryoutSession } from '../lib/tryout/session';
 import { useApp } from '../state/AppStore';
 import Modal from '../components/Modal';
 import NumberGrid, { GridCell } from '../components/NumberGrid';
@@ -19,6 +19,28 @@ function useMutateSession(): Mutator {
   return useCallback(
     (fn) => update((st) => (st.activeSession ? { ...st, activeSession: fn(st.activeSession) } : st)),
     [update],
+  );
+}
+
+function CancelTryout() {
+  const { cancelActive } = useApp();
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button type="button" className="rounded-lg border border-line px-3 py-2 text-sm text-danger" onClick={() => setOpen(true)}>
+        Batalkan tryout
+      </button>
+      <Modal
+        open={open}
+        title="Batalkan tryout?"
+        confirmLabel="Ya, batalkan"
+        cancelLabel="Lanjut mengerjakan"
+        onConfirm={() => { setOpen(false); cancelActive(); }}
+        onCancel={() => setOpen(false)}
+      >
+        Tryout ini akan dihentikan dan tidak dicatat di riwayat.
+      </Modal>
+    </>
   );
 }
 
@@ -81,7 +103,7 @@ function ListeningSection({ session }: { session: TryoutSession }) {
       steps,
       speaker,
       startIndex: from,
-      rate: 1,
+      rate: state.settings.rate,
       wait: (ms, signal) =>
         new Promise<void>((resolve) => {
           const t = setTimeout(resolve, ms);
@@ -96,6 +118,7 @@ function ListeningSection({ session }: { session: TryoutSession }) {
         advance();
       },
       onError: () => {
+        speaker.cancel();
         setFailed(true);
         setPhase('paused');
       },
@@ -156,6 +179,9 @@ function ListeningSection({ session }: { session: TryoutSession }) {
           >
             {resuming ? 'Lanjutkan Listening' : 'Mulai Listening'}
           </button>
+          <div className="pt-1">
+            <CancelTryout />
+          </div>
         </div>
       </div>
     );
@@ -179,6 +205,9 @@ function ListeningSection({ session }: { session: TryoutSession }) {
             <button type="button" className="rounded-lg bg-accent px-4 py-2 text-sm font-medium text-accent-ink" onClick={resumeAudio}>
               Lanjutkan audio
             </button>
+            <div>
+              <CancelTryout />
+            </div>
           </div>
         ) : (
           <p role="status" className="mb-3 text-sm text-muted">
@@ -224,7 +253,7 @@ function TimedSection({ session }: { session: TryoutSession }) {
 
   const remaining = remainingMs(session, now) ?? 0;
   useEffect(() => {
-    if (remaining <= 0 && !isLast) mutate((s) => (s.currentSection === secIdx ? advanceSection(s, Date.now()) : s));
+    if (remaining <= 0 && !isLast) mutate((s) => (s.currentSection === secIdx ? settleExpired(s, Date.now()) : s));
   }, [remaining, isLast, secIdx, mutate]);
 
   const ids = plan.questionIds;

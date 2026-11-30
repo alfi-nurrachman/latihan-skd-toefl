@@ -7,6 +7,7 @@ import {
   toggleFlag,
   advanceSection,
   isExpired,
+  settleExpired,
   finishSession,
 } from '../../src/lib/tryout/session';
 
@@ -212,6 +213,36 @@ describe('Task 3: Session Model, Timers, and Operations (session.ts)', () => {
     // Reading is the last section: isExpired is true once reading duration passes
     expect(isExpired(readSession, readingTime + 3_299_999)).toBe(false);
     expect(isExpired(readSession, readingTime + 3_300_000)).toBe(true);
+  });
+
+  it('settleExpired: Structure expired offline starts Reading at the moment Structure ended', () => {
+    const base = makeToeflSession(1000);
+    const inStructure = { ...base, currentSection: 1, sectionStartedAt: 10_000 };
+    const settled = settleExpired(inStructure, 10_000 + 1_500_000 + 5_000);
+    expect(settled.currentSection).toBe(2);
+    expect(settled.sectionStartedAt).toBe(10_000 + 1_500_000);
+    expect(isExpired(settled, 10_000 + 1_500_000 + 5_000)).toBe(false);
+    expect(remainingMs(settled, 10_000 + 1_500_000 + 5_000)).toBe(3_300_000 - 5_000);
+  });
+
+  it('settleExpired: Structure and Reading both expired offline -> last section expired', () => {
+    const inStructure = { ...makeToeflSession(1000), currentSection: 1, sectionStartedAt: 10_000 };
+    const now = 10_000 + 1_500_000 + 3_300_000 + 1;
+    const settled = settleExpired(inStructure, now);
+    expect(settled.currentSection).toBe(2);
+    expect(settled.sectionStartedAt).toBe(10_000 + 1_500_000);
+    expect(isExpired(settled, now)).toBe(true);
+  });
+
+  it('settleExpired leaves running, listening, SKD and last sections untouched', () => {
+    const t = makeToeflSession(1000);
+    expect(settleExpired(t, 99_999_999)).toBe(t);
+    const st = { ...t, currentSection: 1, sectionStartedAt: 10_000 };
+    expect(settleExpired(st, 10_000 + 1_499_999)).toBe(st);
+    const rd = { ...t, currentSection: 2, sectionStartedAt: 10_000 };
+    expect(settleExpired(rd, 99_999_999)).toBe(rd);
+    const skd = makeSkdSession(1000);
+    expect(settleExpired(skd, 99_999_999)).toBe(skd);
   });
 
   it('ignores answers for past sections in TOEFL (cannot go back)', () => {

@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, ReactNode } from 'react';
 import { AppState, loadState, saveState } from '../lib/storage';
-import { Attempt, TryoutSession, finishSession, isExpired } from '../lib/tryout/session';
+import { Attempt, TryoutSession, finishSession, isExpired, settleExpired } from '../lib/tryout/session';
 
 interface AppContextValue {
   state: AppState;
@@ -8,6 +8,7 @@ interface AppContextValue {
   update(fn: (s: AppState) => AppState): void;
   startSession(s: TryoutSession): void;
   finishActive(now?: number): Attempt | null;
+  cancelActive(): void;
   logPractice(qid: string, answer: string, correct: boolean): void;
 }
 
@@ -55,6 +56,11 @@ export function AppProvider({ children }: { children: ReactNode }) {
     [commit],
   );
 
+  const cancelActive = useCallback(() => {
+    if (!stateRef.current.activeSession) return;
+    commit({ ...stateRef.current, activeSession: null });
+  }, [commit]);
+
   const logPractice = useCallback(
     (qid: string, answer: string, correct: boolean) =>
       update((s) => ({
@@ -70,18 +76,25 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const hasActive = state.activeSession !== null;
   useEffect(() => {
     const check = () => {
-      const active = stateRef.current.activeSession;
-      if (active && isExpired(active, Date.now())) finishActive();
+      let active = stateRef.current.activeSession;
+      if (!active) return;
+      const now = Date.now();
+      const settled = settleExpired(active, now);
+      if (settled !== active) {
+        commit({ ...stateRef.current, activeSession: settled });
+        active = settled;
+      }
+      if (isExpired(active, now)) finishActive(now);
     };
     check();
     if (!hasActive) return;
     const id = setInterval(check, 1000);
     return () => clearInterval(id);
-  }, [hasActive, finishActive]);
+  }, [hasActive, finishActive, commit]);
 
   const value = useMemo(
-    () => ({ state, persistent, update, startSession, finishActive, logPractice }),
-    [state, persistent, update, startSession, finishActive, logPractice],
+    () => ({ state, persistent, update, startSession, finishActive, cancelActive, logPractice }),
+    [state, persistent, update, startSession, finishActive, cancelActive, logPractice],
   );
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;

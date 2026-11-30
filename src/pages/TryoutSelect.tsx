@@ -3,13 +3,15 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { availablePackages } from '../data';
 import { buildPackageSession, buildRandomSession } from '../lib/tryout/build';
 import { useApp } from '../state/AppStore';
+import Modal from '../components/Modal';
 import { Exam } from '../types';
 
 export default function TryoutSelect() {
   const { exam: examParam } = useParams();
-  const { state, startSession } = useApp();
+  const { state, startSession, cancelActive } = useApp();
   const navigate = useNavigate();
   const [error, setError] = useState<string | null>(null);
+  const [cancelling, setCancelling] = useState(false);
 
   const exam = examParam === 'skd' || examParam === 'toefl' ? (examParam as Exam) : null;
   const packages = useMemo(() => (exam ? availablePackages(exam) : []), [exam]);
@@ -38,6 +40,23 @@ export default function TryoutSelect() {
         >
           Lanjutkan tryout
         </Link>
+        <button
+          type="button"
+          className="ml-3 mt-4 rounded-lg border border-line px-4 py-2 text-sm text-danger"
+          onClick={() => setCancelling(true)}
+        >
+          Batalkan tryout
+        </button>
+        <Modal
+          open={cancelling}
+          title="Batalkan tryout?"
+          confirmLabel="Ya, batalkan"
+          cancelLabel="Tetap lanjutkan"
+          onConfirm={() => { setCancelling(false); cancelActive(); }}
+          onCancel={() => setCancelling(false)}
+        >
+          Tryout yang sedang berjalan akan dihentikan dan tidak dicatat di riwayat.
+        </Modal>
       </div>
     );
   }
