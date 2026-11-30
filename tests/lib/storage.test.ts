@@ -151,4 +151,17 @@ describe('Task 3: Storage Management (storage.ts)', () => {
     const { state } = loadState();
     expect(state.activeSession?.id).toBe('expired-session');
   });
+
+  it('returns fresh default objects so mutating one result does not affect the next load', () => {
+    const first = loadState().state;
+    first.attempts.push({} as never);
+    first.settings.rate = 9;
+    first.practice['x'] = [];
+
+    const second = loadState().state;
+    expect(second.attempts).toEqual([]);
+    expect(second.settings.rate).toBe(1);
+    expect(second.practice).toEqual({});
+    expect(DEFAULT_STATE.settings.rate).toBe(1);
+  });
 });

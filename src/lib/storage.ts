@@ -35,38 +35,51 @@ export const DEFAULT_STATE: AppState = {
   settings: DEFAULT_SETTINGS,
 };
 
+function freshDefaultState(): AppState {
+  return {
+    version: 1,
+    attempts: [],
+    activeSession: null,
+    practice: {},
+    settings: { ...DEFAULT_SETTINGS },
+  };
+}
+
+// Builds a fresh AppState from parsed JSON; never returns shared default references.
+function normalizeState(raw: Record<string, any>): AppState {
+  const base = freshDefaultState();
+  return {
+    version: 1,
+    attempts: Array.isArray(raw.attempts) ? raw.attempts : base.attempts,
+    activeSession: raw.activeSession ?? null,
+    practice: raw.practice && typeof raw.practice === 'object' ? raw.practice : base.practice,
+    settings: { ...base.settings, ...(raw.settings || {}) },
+  };
+}
+
 export function loadState(): { state: AppState; persistent: boolean } {
   let raw: string | null = null;
   try {
     raw = localStorage.getItem(STORAGE_KEY);
   } catch {
-    return { state: DEFAULT_STATE, persistent: false };
+    return { state: freshDefaultState(), persistent: false };
   }
 
   if (!raw) {
-    return { state: DEFAULT_STATE, persistent: true };
+    return { state: freshDefaultState(), persistent: true };
   }
 
   try {
     const data = JSON.parse(raw);
     if (!data || typeof data !== 'object' || data.version !== 1) {
-      return { state: DEFAULT_STATE, persistent: true };
+      return { state: freshDefaultState(), persistent: true };
     }
 
-    const state: AppState = {
-      version: 1,
-      attempts: Array.isArray(data.attempts) ? data.attempts : [],
-      activeSession: data.activeSession ?? null,
-      practice: data.practice && typeof data.practice === 'object' ? data.practice : {},
-      settings: {
-        ...DEFAULT_SETTINGS,
-        ...(data.settings || {}),
-      },
-    };
+    const state = normalizeState(data);
 
     return { state, persistent: true };
   } catch {
-    return { state: DEFAULT_STATE, persistent: true };
+    return { state: freshDefaultState(), persistent: true };
   }
 }
 
@@ -94,16 +107,7 @@ export function importState(json: string): { ok: true; state: AppState } | { ok:
       return { ok: false, error: `Versi tidak didukung: ${data.version}` };
     }
 
-    const state: AppState = {
-      version: 1,
-      attempts: Array.isArray(data.attempts) ? data.attempts : [],
-      activeSession: data.activeSession ?? null,
-      practice: data.practice && typeof data.practice === 'object' ? data.practice : {},
-      settings: {
-        ...DEFAULT_SETTINGS,
-        ...(data.settings || {}),
-      },
-    };
+    const state = normalizeState(data);
 
     return { ok: true, state };
   } catch {
