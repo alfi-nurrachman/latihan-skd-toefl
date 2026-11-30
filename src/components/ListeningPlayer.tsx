@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useApp } from '../state/AppStore';
-import { createSpeaker } from '../lib/tts';
+import { createSpeaker, ttsAvailable } from '../lib/tts';
 import type { Passage, Question, Utterance } from '../types';
 
 const RATES = [0.8, 1, 1.2];
@@ -20,7 +20,12 @@ export default function ListeningPlayer({ question, passage, revealed }: Props) 
   const [playing, setPlaying] = useState(false);
   const [failed, setFailed] = useState(false);
   const token = useRef(0);
-  const available = speaker.available();
+  const [available, setAvailable] = useState<boolean | null>(null);
+  useEffect(() => {
+    let live = true;
+    ttsAvailable().then((a) => live && setAvailable(a));
+    return () => { live = false; };
+  }, []);
 
   const script = (passage?.script ?? question.audio?.script ?? []) as Utterance[];
   const spoken = question.audio?.questionSpoken ?? '';
@@ -50,6 +55,9 @@ export default function ListeningPlayer({ question, passage, revealed }: Props) 
 
   useEffect(() => () => { token.current++; speaker.cancel(); }, [speaker, question.id]);
 
+  if (available === null) {
+    return <div data-slot="listening-player" className="mb-3 rounded-lg border border-line p-3 text-sm text-muted">Memuat suara...</div>;
+  }
   if (!available) {
     return (
       <div data-slot="listening-player" role="alert" className="mb-3 rounded-lg border border-line p-3 text-sm text-muted">

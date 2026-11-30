@@ -47,6 +47,11 @@ export function getVoices(synth: SpeechSynthesis | undefined = defaultSynth()): 
 const FEMALE = /female|woman|samantha|victoria|karen|zira|susan|allison|ava\b|serena|tessa|moira|fiona|kate|hazel|jenny|aria|emma|joanna|salli/i;
 const MALE = /\bmale|\bman\b|daniel|alex\b|fred|david|mark\b|tom\b|george|guy\b|james|oliver|ryan|aaron|arthur|matthew|brian/i;
 
+export async function ttsAvailable(synth: SpeechSynthesis | undefined = defaultSynth()): Promise<boolean> {
+  if (!synth) return false;
+  return (await getVoices(synth)).some(isEnglish);
+}
+
 export function pickVoices(voices: SpeechSynthesisVoice[], settings: Settings): PickedVoices {
   // en-US first, then other English variants
   const en = voices.filter(isEnglish).sort((a, b) => Number(b.lang.replace('_', '-') === 'en-US') - Number(a.lang.replace('_', '-') === 'en-US'));

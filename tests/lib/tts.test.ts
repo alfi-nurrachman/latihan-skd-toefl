@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createSpeaker, getVoices, pickVoices } from '../../src/lib/tts';
+import { createSpeaker, getVoices, pickVoices, ttsAvailable } from '../../src/lib/tts';
 
 const v = (name: string, lang = 'en-US') => ({ name, lang, voiceURI: name, localService: true, default: false }) as SpeechSynthesisVoice;
 
@@ -105,5 +105,19 @@ describe('createSpeaker', () => {
     sp.cancel();
     s.spoken[1].onerror({ error: 'interrupted' });
     await expect(p2).resolves.toBeUndefined();
+  });
+});
+
+describe('ttsAvailable', () => {
+  it('resolves true once voiceschanged brings an en-US voice', async () => {
+    const s = new FakeSynth();
+    const p = ttsAvailable(asSynth(s));
+    s.voices = [v('Solo')];
+    s.fire();
+    expect(await p).toBe(true);
+  });
+  it('false without synth or en voices', async () => {
+    expect(await ttsAvailable(undefined)).toBe(false);
+    expect(await ttsAvailable(asSynth(new FakeSynth([v('Amelie', 'fr-FR')])))).toBe(false);
   });
 });

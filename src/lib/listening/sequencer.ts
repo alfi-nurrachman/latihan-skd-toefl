@@ -56,12 +56,14 @@ export interface RunnerOptions {
   onStep: (i: number) => void;
   onDone: () => void;
   rate?: number;
+  onError?: (i: number, err: unknown) => void;
 }
 
 export function createListeningRunner(o: RunnerOptions) {
   let index = o.startIndex;
   let controller: AbortController | null = null;
   let announce = true;
+  let stopped = false;
 
   const run = async (ctl: AbortController) => {
     while (index < o.steps.length) {
@@ -72,8 +74,12 @@ export function createListeningRunner(o: RunnerOptions) {
       try {
         if (step.kind === 'speak') await o.speaker.speak(step.utterances, { rate: o.rate ?? 1 });
         else await o.wait(step.ms, ctl.signal);
-      } catch {
-        /* a failed step is skipped so the sequence cannot stall */
+      } catch (err) {
+        if (ctl.signal.aborted) return;
+        // stay on this step; resume() replays it from the start
+        controller = null;
+        o.onError?.(index, err);
+        return;
       }
       if (ctl.signal.aborted) return;
       index++;
@@ -85,6 +91,7 @@ export function createListeningRunner(o: RunnerOptions) {
   };
 
   const begin = () => {
+    if (stopped) return;
     controller?.abort();
     const ctl = new AbortController();
     controller = ctl;
@@ -109,6 +116,7 @@ export function createListeningRunner(o: RunnerOptions) {
       begin();
     },
     stop() {
+      stopped = true;
       halt();
       index = o.steps.length;
     },

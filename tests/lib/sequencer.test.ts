@@ -98,4 +98,43 @@ describe('createListeningRunner', () => {
     expect((f.speaker.speak as any).mock.calls[1][0]).toEqual(qA.audio!.script);
     expect(onDone).not.toHaveBeenCalled();
   });
+
+  it('pauses on speak error, then resume replays the step and finishes', async () => {
+    const f = fake();
+    const onStep = vi.fn();
+    const onDone = vi.fn();
+    const onError = vi.fn();
+    const steps = buildListeningSteps([qA], []);
+    const err = new Error('tts');
+    (f.speaker.speak as any).mockImplementationOnce(() => Promise.reject(err)).mockImplementation(() => Promise.resolve());
+    const r = createListeningRunner({ steps, speaker: f.speaker, startIndex: 0, wait: f.wait, onStep, onDone, onError });
+    r.start();
+    await tick();
+    expect(onError).toHaveBeenCalledWith(0, err);
+    expect(onStep.mock.calls.map((c) => c[0])).toEqual([0]);
+    expect(f.speaker.speak).toHaveBeenCalledTimes(1);
+    expect(f.waits).toEqual([]);
+    expect(onDone).not.toHaveBeenCalled();
+    r.resume();
+    await tick();
+    expect((f.speaker.speak as any).mock.calls[1][0]).toEqual(qA.audio!.script);
+    expect(onDone).toHaveBeenCalledTimes(1);
+    expect(f.waits).toEqual([12000]);
+  });
+
+  it('stop prevents further onStep/onDone', async () => {
+    const f = fake();
+    const onStep = vi.fn();
+    const onDone = vi.fn();
+    const steps = buildListeningSteps([qA], []);
+    const r = createListeningRunner({ steps, speaker: f.speaker, startIndex: 0, wait: f.wait, onStep, onDone });
+    r.start();
+    await tick();
+    r.stop();
+    await tick();
+    r.resume();
+    await tick();
+    expect(onStep.mock.calls.map((c) => c[0])).toEqual([0]);
+    expect(onDone).not.toHaveBeenCalled();
+  });
 });
