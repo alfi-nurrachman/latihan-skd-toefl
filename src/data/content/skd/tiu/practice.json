@@ -559,7 +559,7 @@
         }
       ],
       "answer": "B",
-      "explanation": "**Jawaban: B.** P = 0,35 x 80 = 28, sedangkan Q = 2/7 x 105 = 30. Karena 28 < 30, maka **P < Q**. Tidak ada hubungan P = 2Q (30 bukan setengah dari 28), dan 'tidak dapat ditentukan' keliru karena keduanya dapat dihitung pasti. **Tips:** bila kedua kuantitas bersifat numerik tetap, selalu hitung keduanya."
+      "explanation": "**Jawaban: B.** P = 0,35 x 80 = 28, sedangkan Q = 2/7 x 105 = 30. Karena 28 < 30, maka **P < Q**. Hubungan P = 2Q salah karena 28 bukan dua kali 30, dan 'tidak dapat ditentukan' keliru karena keduanya dapat dihitung pasti. **Tips:** bila kedua kuantitas bersifat numerik tetap, selalu hitung keduanya."
     },
     {
       "id": "tiu-perbandingan-prac-003",
@@ -793,7 +793,7 @@
         }
       ],
       "answer": "E",
-      "explanation": "**Jawaban: E.** Kotak hitam bergeser satu petak ke kanan pada tiap langkah, dan setelah mencapai ujung baris ia pindah ke awal baris berikutnya. Kotak berada di posisi 1, 2, 3 (baris atas), sehingga berikutnya di **posisi 4 (kiri tengah)**. Posisi 2 tidak bergerak, sedangkan posisi 5, 6, dan 7 melompat lebih dari satu petak. **Tips:** beri nomor petak 1 sampai 9 dan catat deret nomor yang diisi."
+      "explanation": "**Jawaban: E.** Kotak hitam bergeser satu petak ke kanan pada tiap langkah, dan setelah mencapai ujung baris ia pindah ke awal baris berikutnya. Kotak berada di posisi 1, 2, 3 (baris atas), sehingga berikutnya di **posisi 4 (kiri tengah)**. Posisi 3 tidak bergerak, sedangkan posisi 5, 6, dan 7 melompat lebih dari satu petak. **Tips:** beri nomor petak 1 sampai 9 dan catat deret nomor yang diisi."
     },
     {
       "id": "tiu-figural-analogi-prac-001",
