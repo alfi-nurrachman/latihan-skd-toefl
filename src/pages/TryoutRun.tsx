@@ -3,11 +3,8 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useApp } from '../state/AppStore';
 import { TryoutSession } from '../lib/tryout/session';
 import SkdRunner from './SkdRunner';
+import ToeflRunner from './ToeflRunner';
 
-// Placeholder: digantikan oleh runner TOEFL pada Task 8.
-function ToeflRunner(_props: { session: TryoutSession }) {
-  return <p>Tryout TOEFL segera tersedia.</p>;
-}
 
 export default function TryoutRun() {
   const { state } = useApp();

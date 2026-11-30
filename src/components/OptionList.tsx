@@ -8,9 +8,10 @@ interface Props {
   reveal: boolean;
   answer?: string;
   showTkpScores?: boolean;
+  disabled?: boolean;
 }
 
-export default function OptionList({ options, selected, onSelect, reveal, answer, showTkpScores }: Props) {
+export default function OptionList({ options, selected, onSelect, reveal, answer, showTkpScores, disabled }: Props) {
   return (
     <ul className="mt-4 space-y-2" role="radiogroup">
       {options.map((o) => {
@@ -32,7 +33,7 @@ export default function OptionList({ options, selected, onSelect, reveal, answer
               aria-checked={selected === o.key}
               data-testid={`option-${o.key}`}
               data-state={state}
-              disabled={reveal}
+              disabled={reveal || disabled}
               onClick={() => onSelect(o.key)}
               className={`flex w-full items-start gap-3 rounded-lg border px-3 py-2 text-left ${tone}`}
             >

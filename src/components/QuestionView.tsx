@@ -10,9 +10,10 @@ interface Props {
   onSelect: (key: string) => void;
   reveal: boolean;
   showTkpScores?: boolean;
+  disabled?: boolean;
 }
 
-export default function QuestionView({ question: q, selected, onSelect, reveal, showTkpScores }: Props) {
+export default function QuestionView({ question: q, selected, onSelect, reveal, showTkpScores, disabled }: Props) {
   return (
     <article>
       {q.part === 'written-expression' ? <WrittenExpression text={q.stem} /> : <Markdown source={q.stem} />}
@@ -24,6 +25,7 @@ export default function QuestionView({ question: q, selected, onSelect, reveal, 
         reveal={reveal}
         answer={q.answer}
         showTkpScores={showTkpScores}
+        disabled={disabled}
       />
       {reveal ? (
         <section className="mt-4 rounded-lg border border-line p-3" aria-label="Pembahasan">
