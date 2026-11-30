@@ -48,7 +48,29 @@ describe('Real Content Validation & Indexing', () => {
     expect(readingPractice[0].id).toBe('toefl-read-prac-001');
 
     expect(packageQuestions('skd', 1).filter((q) => q.section === 'twk')).toHaveLength(30);
+    expect(packageQuestions('skd', 1).filter((q) => q.section === 'tkp')).toHaveLength(45);
     expect(availablePackages('skd')).toContain(1);
+  });
+});
+
+describe('SKD TKP content', () => {
+  for (const st of SUBTOPICS.tkp) {
+    it(`TKP ${st.id}: package 1 has 7-8 questions and practice has >= 3`, () => {
+      const pkg = packageQuestions('skd', 1).filter((q) => q.section === 'tkp' && q.subtopic === st.id);
+      expect(pkg.length).toBeGreaterThanOrEqual(7);
+      expect(pkg.length).toBeLessThanOrEqual(8);
+      const prac = practiceQuestions('skd', 'tkp', st.id);
+      expect(prac.length).toBeGreaterThanOrEqual(3);
+      expect(prac.every((q) => q.pool === 'practice')).toBe(true);
+    });
+  }
+
+  it('each TKP question has five options with unique scores 1-5', () => {
+    const qs = allQuestions().filter((q) => q.section === 'tkp' && !q.draft);
+    expect(qs.length).toBeGreaterThanOrEqual(63);
+    for (const q of qs) {
+      expect(q.options.map((o) => o.score).sort()).toEqual([1, 2, 3, 4, 5]);
+    }
   });
 });
 
