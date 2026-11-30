@@ -98,6 +98,14 @@ export function validateContent(files: ContentFile[]): string[] {
       }
     }
 
+    // Part is mandatory for listening and structure questions
+    if (q.section === 'listening' && !(q.part === 'A' || q.part === 'B' || q.part === 'C')) {
+      errors.push(`[${q.id}] Listening question must have part "A", "B" or "C", got "${q.part}"`);
+    }
+    if (q.section === 'structure' && !(q.part === 'structure' || q.part === 'written-expression')) {
+      errors.push(`[${q.id}] Structure question must have part "structure" or "written-expression", got "${q.part}"`);
+    }
+
     // Written Expression
     if (q.section === 'structure' && q.part === 'written-expression') {
       const markerRegex = /\{([ABCD]):([^}]+)\}/g;

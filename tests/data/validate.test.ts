@@ -447,4 +447,36 @@ describe('validateContent', () => {
     const errorsDraft = validateContent([{ questions: draftPkgQuestions }]);
     expect(errorsDraft.some((e) => e.includes('twk-pkg1-draft'))).toBe(false);
   });
+
+  it('requires a valid part for listening and structure questions', () => {
+    const noPartListening: Question = {
+      id: 'listen-nopart',
+      exam: 'toefl',
+      section: 'listening',
+      subtopic: 'short-dialog',
+      difficulty: 2,
+      pool: 'practice',
+      stem: 'What does the man mean?',
+      options: ['A', 'B', 'C', 'D'].map((key) => ({ key, text: `Option ${key}` })),
+      answer: 'A',
+      explanation: 'Penjelasan yang cukup panjang untuk lolos validasi panjang minimal.',
+      audio: { script: [{ speaker: 'man', text: 'Hi.' }], questionSpoken: 'What does the man mean?' },
+    };
+    const noPartStructure: Question = {
+      ...noPartListening,
+      id: 'struct-nopart',
+      section: 'structure',
+      subtopic: 'verb-forms',
+      stem: 'She ____ to school every day.',
+      audio: undefined,
+    };
+    const errors = validateContent([{ questions: [noPartListening, noPartStructure] }]);
+    expect(errors.some((e) => e.includes('listen-nopart') && e.includes('part'))).toBe(true);
+    expect(errors.some((e) => e.includes('struct-nopart') && e.includes('part'))).toBe(true);
+
+    const badPart = validateContent([
+      { questions: [{ ...noPartStructure, id: 'struct-badpart', part: 'A' }] },
+    ]);
+    expect(badPart.some((e) => e.includes('struct-badpart') && e.includes('part'))).toBe(true);
+  });
 });
