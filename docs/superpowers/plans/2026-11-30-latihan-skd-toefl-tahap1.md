@@ -95,7 +95,7 @@ export interface ContentFile { questions: Question[]; passages?: Passage[] }
 ```
 - Produces (`src/data/subtopics.ts`): `SUBTOPICS: Record<Section, {id: string; label: string}[]>`, `SECTION_LABEL: Record<Section,string>`, `EXAM_SECTIONS: Record<Exam, Section[]>`. Isi subtopik:
   - twk: pancasila, uud1945, nkri, bhinneka, nasionalisme, integritas, bela-negara, bahasa-indonesia
-  - tiu: sinonim, antonim, analogi, silogisme, analitis, berhitung, deret, perbandingan, soal-cerita, figural-analogi, figural-ketidaksamaan, figural-serial
+  - tiu: silogisme, penalaran-induktif, analitis, berhitung, deret, perbandingan, soal-cerita, figural-serial, figural-analogi, figural-matriks (KepmenPANRB 674/2026)
   - tkp: pelayanan-publik, jejaring-kerja, sosial-budaya, tik, profesionalisme, anti-radikalisme
   - listening: short-dialog, long-conversation, talk
   - structure: sentence-structure, verb-forms, agreement, parallelism, comparison, word-form, pronoun-article-preposition, inversion-special
@@ -326,7 +326,7 @@ createListeningRunner(o: { steps: ListeningStep[]; speaker: Speaker; startIndex:
 
 **Files:** Create `src/data/content/skd/tiu/{package-1,practice}.json`
 
-- [ ] **Step 1:** Paket 1: 35 soal (verbal 13, numerik 13, figural 9; tiap subtopik ≥2). Practice: ≥3 per subtopik (36).
+- [ ] **Step 1:** Paket 1: 35 soal (verbal 12, numerik 14, figural 9; tiap subtopik ≥3). Practice: ≥3 per subtopik (30).
 - [ ] **Step 2:** Untuk numerik, verifikasi setiap kunci dengan menghitung ulang di skrip scratch (bukan file repo); figural memakai SVG inline sesuai pedoman dan dicek visual dengan `npm run dev` (render tidak kosong, opsi berbeda jelas).
 - [ ] **Step 3:** `npm test` → PASS. **Step 4: Commit** `content: SKD TIU package 1 and practice set`.
 - **Review gate (Claude):** blind-solve semua soal TIU; figural dicek lewat screenshot halaman Belajar.

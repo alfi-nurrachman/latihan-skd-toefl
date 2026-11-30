@@ -1,0 +1,670 @@
+{
+  "questions": [
+    {
+      "id": "tkp-pelayanan-publik-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "pelayanan-publik",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Telepon kantor berdering saat Anda mengerjakan laporan, sementara rekan yang piket sedang tidak di tempat. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengangkat telepon dan mencatat pesan penelepon untuk diteruskan kepada rekan yang piket nanti.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengangkat dan meminta penelepon menghubungi lagi nanti.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Mengangkat lalu langsung menutup karena sedang sibuk.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan karena bukan tugas piket Anda.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Mengangkat, menjawab atau mencatat kebutuhan penelepon, lalu meneruskannya ke pihak berwenang.",
+          "score": 5
+        }
+      ],
+      "explanation": "**Urutan bobot:** E (5): responsif dan tuntas. A (4): responsif, tetapi tanpa memastikan tindak lanjut. B (3): melayani seadanya. D (2): tidak peduli. C (1): tidak sopan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-pelayanan-publik-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "pelayanan-publik",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Aduan warga tentang jalan rusak masuk melalui kanal pengaduan instansi Anda, padahal penanganannya wewenang dinas lain. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Menandai aduan selesai karena bukan wewenang instansi Anda dan menutup tiket di kanal.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Menghapus aduan agar tidak memengaruhi kinerja unit.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan aduan ke dinas berwenang dan memberi tahu pelapor, tanpa memantau apakah aduan itu sudah ditindaklanjuti.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Meneruskan aduan ke dinas berwenang dengan data lengkap dan memantau tindak lanjutnya.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Memberi tahu pelapor agar menghubungi dinas terkait sendiri karena itu bukan wewenang instansi Anda.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** D (5): menuntaskan aduan lintas instansi. C (4): tepat, tanpa pemantauan. E (3): mengalihkan beban ke warga. A (2): manipulasi status layanan. B (1): tidak jujur dan merugikan warga. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-pelayanan-publik-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "pelayanan-publik",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Seorang warga lanjut usia kesulitan memakai mesin antrean digital sementara antrean cukup panjang. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan warga karena sistem digital sudah ditetapkan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghampiri dan membantu warga mengambil nomor antrean, lalu kembali ke meja layanan tanpa memberi tahu petugas lain.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menghampiri, membantu mengambil nomor, dan mengarahkan ke tempat duduk prioritas.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Mengumumkan bahwa warga yang kesulitan dapat menghubungi satpam di pintu masuk kantor.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Meminta warga belajar memakai mesin karena sudah standar.",
+          "score": 2
+        }
+      ],
+      "explanation": "**Urutan bobot:** C (5): proaktif dan memperbaiki layanan. B (4): membantu, tanpa perbaikan sistem. D (3): menyediakan bantuan, tetapi tidak proaktif. E (2): tidak peka. A (1): tidak peduli. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-jejaring-kerja-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "jejaring-kerja",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Seorang rekan meminta Anda membagikan templat laporan yang Anda susun sendiri. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membagikan templat, menjelaskan cara memakainya, dan menyimpannya di folder bersama untuk tim.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Membagikan templat dan menjelaskan cara memakainya kepada rekan yang memintanya.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Memberikan templat yang sengaja tidak lengkap agar rekan tidak melebihi hasil kerja Anda.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Membagikan file templat tanpa memberi penjelasan apa pun mengenai cara memakainya.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengatakan templat itu hasil kerja Anda sehingga rekan sebaiknya membuat sendiri.",
+          "score": 2
+        }
+      ],
+      "explanation": "**Urutan bobot:** A (5): berbagi dan memberi manfaat bagi tim. B (4): kolaboratif. D (3): berbagi seadanya. E (2): tidak mau berbagi. C (1): tidak jujur dan merugikan tim. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-jejaring-kerja-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "jejaring-kerja",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Dalam kerja kelompok, salah satu anggota sering tidak hadir saat rapat. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Langsung melaporkannya kepada ketua kelompok tanpa menghubungi anggota tersebut lebih dahulu.",
+          "score": 3
+        },
+        {
+          "key": "B",
+          "text": "Menghubunginya untuk mengetahui kendala dan menawarkan penyesuaian jadwal atau peran.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Membagi tugasnya kepada anggota lain tanpa berbicara dengannya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Menyindirnya di grup kelompok agar ia merasa malu karena sering tidak hadir.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Menghubungi anggota itu dan mengingatkan agar hadir pada rapat berikutnya tanpa menanyakan apa kendala yang dialaminya selama ini.",
+          "score": 4
+        }
+      ],
+      "explanation": "**Urutan bobot:** B (5): peduli, mencari solusi, lalu eskalasi yang wajar. E (4): peduli, tanpa menggali kendala. A (3): melewati upaya komunikasi. C (2): mengabaikan komunikasi. D (1): merusak hubungan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-jejaring-kerja-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "jejaring-kerja",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Instansi mitra mengirim surat resmi yang meminta data yang bersifat rahasia dan melampaui kewenangan mitra tersebut. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membalas secara resmi bahwa data tidak dapat diberikan sesuai ketentuan yang berlaku, tanpa menawarkan informasi alternatif apa pun.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Memberikan seluruh data demi menjaga hubungan baik dengan instansi mitra.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Berkonsultasi dengan atasan, lalu membalas resmi menjelaskan data yang dapat diberikan serta menawarkan informasi lain.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Memberikan sebagian data yang menurut Anda tidak berbahaya bagi instansi.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mengabaikan surat tersebut dan menunggu mitra mengirim permintaan susulan.",
+          "score": 2
+        }
+      ],
+      "explanation": "**Urutan bobot:** C (5): menjaga hubungan sekaligus kepatuhan. A (4): patuh, tetapi tanpa alternatif. D (3): menilai sendiri tanpa dasar. E (2): tidak profesional. B (1): melanggar kerahasiaan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-sosial-budaya-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "sosial-budaya",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Dua rekan sedaerah berbicara dengan bahasa daerah saat rapat yang Anda hadiri, dan Anda tidak memahaminya. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Meminta dengan sopan agar memakai bahasa Indonesia.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta dengan sopan agar rapat memakai bahasa Indonesia supaya semua paham, tanpa melarang bahasa daerah di luar rapat.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menegur keras bahwa bahasa daerah tidak boleh dipakai di kantor.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Diam dan merasa dikucilkan.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menanyakan artinya nanti kepada rekan lain.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** B (5): menghargai budaya sekaligus inklusif. A (4): sopan, tanpa menghargai konteks. E (3): pasif. D (2): tidak berkomunikasi. C (1): tidak menghargai budaya. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-sosial-budaya-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "sosial-budaya",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Terjadi konflik antarwarga di kompleks perumahan dinas, dan ada yang menyebarkan isu bernuansa SARA di grup warga. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ikut menyebarkan dan memberi pernyataan netral di grup agar warga tetap tenang, tanpa meluruskan isinya dengan fakta.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Membaca saja tanpa bersikap apa pun terhadap isu yang beredar itu.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Meneruskan isu ke grup lain agar orang waspada.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Tidak ikut menyebarkan, mengklarifikasi dengan fakta, dan melapor ke pengurus bila berlanjut.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Keluar dari grup warga tanpa mengatakan apa pun kepada anggota lain.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** D (5): menjaga kerukunan secara aktif. A (4): menjaga netral, kurang aktif. E (3): menghindar. B (2): abai. C (1): memperluas penyebaran. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-sosial-budaya-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "sosial-budaya",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Anda menjadi koordinator acara dinas yang dihadiri peserta dengan pantangan makanan beragam. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mendata kebutuhan makanan peserta dan menyediakan pilihan sesuai pantangan.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyediakan menu sesuai selera mayoritas.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Mengabaikan karena dianggap urusan pribadi peserta.",
+          "score": 1
+        },
+        {
+          "key": "D",
+          "text": "Menyediakan satu menu umum dan membiarkan peserta menyesuaikan.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menyediakan menu beragam termasuk pilihan vegetarian, tetapi tanpa menanyakan dahulu kebutuhan makanan para peserta.",
+          "score": 4
+        }
+      ],
+      "explanation": "**Urutan bobot:** A (5): antisipatif dan menghargai keberagaman. E (4): cukup baik, tanpa pendataan. D (3): kurang peka. B (2): mengabaikan minoritas. C (1): tidak peduli. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-tik-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "tik",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Anda diminta memakai aplikasi tanda tangan elektronik untuk dokumen dinas. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mempelajari panduan penggunaan aplikasi dan segera memakainya untuk dokumen dinas, tanpa membagikan pengetahuannya.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Meminta rekan menandatangani atas nama Anda.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Mencetak dokumen dan menandatangani manual karena lebih terbiasa.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Memakainya setelah ada rekan yang mau mengajari langkah-langkahnya satu per satu.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Mempelajari panduan lalu menyusun langkah ringkas untuk dibagikan kepada rekan.",
+          "score": 5
+        }
+      ],
+      "explanation": "**Urutan bobot:** E (5): adaptif dan berbagi pengetahuan. A (4): adaptif. D (3): bergantung pada orang lain. C (2): menolak perubahan. B (1): pelanggaran integritas. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-tik-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "tik",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Anda menerima pesan berisi tautan dari nomor tak dikenal yang mengaku petugas pajak dan meminta Anda mengisi data pribadi. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengisi data karena takut terkena sanksi.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Meneruskan pesan ke grup keluarga untuk menanyakan kebenarannya.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Tidak membuka tautan dan menghapus pesan tersebut dari ponsel Anda tanpa melapor.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Tidak membuka tautan, memblokir dan melaporkan nomor tersebut, serta mengingatkan rekan agar waspada.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Membuka tautan hanya untuk melihat tanpa mengisi data.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** D (5): waspada dan melindungi orang lain. C (4): aman bagi diri sendiri. E (3): tetap berisiko. B (2): menyebarkan tautan berbahaya. A (1): menjadi korban penipuan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-tik-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "tik",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Anda mengelola data kepegawaian pada lembar kerja daring dan menyadari akses ubahnya terbuka untuk siapa saja yang memiliki tautan. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Segera membatasi akses, memeriksa riwayat perubahan, melapor ke atasan, dan menyusun aturan akses.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Menyebarkan tautan lebih luas agar mudah diakses.",
+          "score": 1
+        },
+        {
+          "key": "C",
+          "text": "Membatasi akses lalu melaporkannya kepada atasan, tetapi tidak memeriksa riwayat perubahan berkas dan tidak menyusun aturan akses.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Membiarkan karena belum ada insiden.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Membatasi akses tanpa memberi tahu siapa pun mengenai kejadian tersebut.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** A (5): mitigasi lengkap dan akuntabel. C (4): tepat, tanpa pemeriksaan. E (3): tidak transparan. D (2): abai terhadap risiko. B (1): membahayakan data pribadi. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-profesionalisme-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "profesionalisme",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Anda terlambat tiba di kantor karena kemacetan pada hari yang penting. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengabari atasan bahwa Anda terlambat karena kemacetan dan akan segera tiba, tanpa mengatur penanganan tugas yang mendesak.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Langsung bekerja saat tiba tanpa memberi penjelasan apa pun kepada atasan maupun rekan satu tim.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Segera mengabari atasan, mengalihkan tugas mendesak kepada rekan, lalu bekerja tuntas.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Tidak masuk sekalian karena merasa sudah terlambat dan hari itu sudah tidak efektif lagi.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Membuat alasan palsu tentang penyebab keterlambatan.",
+          "score": 1
+        }
+      ],
+      "explanation": "**Urutan bobot:** C (5): bertanggung jawab dan komunikatif. A (4): jujur. B (3): kurang transparan. D (2): tidak berkomitmen. E (1): tidak jujur. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-profesionalisme-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "profesionalisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Ada pelatihan keterampilan baru yang relevan dengan pekerjaan Anda, tetapi jadwalnya menambah beban kerja. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti pelatihan dan menerapkan hasilnya pada pekerjaan sehari-hari, tanpa berbagi pengetahuan baru itu kepada rekan.",
+          "score": 4
+        },
+        {
+          "key": "B",
+          "text": "Mengikuti pelatihan, menerapkan hasilnya, dan berbagi ilmu kepada rekan.",
+          "score": 5
+        },
+        {
+          "key": "C",
+          "text": "Menolak mengikuti pelatihan karena merasa beban kerja sudah terlalu banyak.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Mengikuti pelatihan sekadar memenuhi daftar kehadiran tanpa berusaha memahami materinya.",
+          "score": 3
+        },
+        {
+          "key": "E",
+          "text": "Menitipkan absen kepada rekan agar tetap tercatat hadir di pelatihan.",
+          "score": 1
+        }
+      ],
+      "explanation": "**Urutan bobot:** B (5): pengembangan diri berdampak bagi organisasi. A (4): berkembang. D (3): kurang bersungguh-sungguh. C (2): menutup peluang berkembang. E (1): pelanggaran integritas. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-profesionalisme-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "profesionalisme",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Anda menemukan prosedur kerja di unit Anda yang keliru namun sudah bertahun-tahun dianggap sebagai kebiasaan. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mengikuti kebiasaan karena sudah berjalan lama.",
+          "score": 2
+        },
+        {
+          "key": "B",
+          "text": "Memperbaiki prosedur hanya pada pekerjaan Anda sendiri tanpa memberi tahu siapa pun.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menyampaikan kepada atasan bahwa prosedur tersebut keliru dan perlu ditinjau ulang, tanpa membawa bukti maupun usulan perbaikan.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Menyebarkan temuan itu ke media sosial.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Mengumpulkan bukti dan menyampaikannya kepada atasan dengan usulan perbaikan.",
+          "score": 5
+        }
+      ],
+      "explanation": "**Urutan bobot:** E (5): profesional, berbasis data, dan solutif. C (4): melapor, tanpa usulan. B (3): tidak memperbaiki sistem. A (2): membiarkan kekeliruan. D (1): tidak etis dan melanggar kerahasiaan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-anti-radikalisme-prac-001",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "anti-radikalisme",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Di media sosial beredar ajakan merusak fasilitas umum dan membakar kantor pemerintah sebagai bentuk protes. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tidak ikut, menyampaikan pandangan secara damai, dan melapor ajakan perusakan kepada pihak berwenang.",
+          "score": 5
+        },
+        {
+          "key": "B",
+          "text": "Tidak ikut dan melaporkan ajakan tersebut kepada pihak berwenang tanpa menyampaikan pandangan apa pun.",
+          "score": 4
+        },
+        {
+          "key": "C",
+          "text": "Menyukai unggahan karena setuju sebagian isinya.",
+          "score": 2
+        },
+        {
+          "key": "D",
+          "text": "Ikut serta dalam perusakan karena dorongan teman-teman Anda.",
+          "score": 1
+        },
+        {
+          "key": "E",
+          "text": "Tidak ikut tetapi juga tidak berkomentar apa pun mengenai ajakan itu.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** A (5): menolak kekerasan dan menjaga ketertiban. B (4): menolak dan melapor. E (3): pasif. C (2): mendukung secara tidak langsung. D (1): tindakan melawan hukum. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-anti-radikalisme-prac-002",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "anti-radikalisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Anda mengelola grup pesan kantor, lalu seorang anggota baru mengunggah konten yang menghina agama lain. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membiarkan agar tidak menimbulkan keributan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menghapus konten saja tanpa menegur anggota yang mengunggahnya.",
+          "score": 3
+        },
+        {
+          "key": "C",
+          "text": "Menghapus konten, menegur anggota secara pribadi, dan menjelaskan aturan grup.",
+          "score": 5
+        },
+        {
+          "key": "D",
+          "text": "Menegur dengan keras di grup tanpa menghapus konten.",
+          "score": 2
+        },
+        {
+          "key": "E",
+          "text": "Menghapus konten tersebut dan menegur anggota baru itu secara terbuka di dalam grup.",
+          "score": 4
+        }
+      ],
+      "explanation": "**Urutan bobot:** C (5): tegas, bijak, dan melindungi kerukunan. E (4): tegas. B (3): tanpa pembinaan. D (2): konten tetap tersebar. A (1): abai. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    },
+    {
+      "id": "tkp-anti-radikalisme-prac-003",
+      "exam": "skd",
+      "section": "tkp",
+      "subtopic": "anti-radikalisme",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Seusai pelatihan, dalam diskusi santai seorang peserta menyatakan siap mendukung kelompok yang memakai kekerasan atas nama agama. Sikap Anda adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Membenarkan dengan alasan membela keyakinan.",
+          "score": 1
+        },
+        {
+          "key": "B",
+          "text": "Menganggapnya sekadar opini pribadi.",
+          "score": 2
+        },
+        {
+          "key": "C",
+          "text": "Membantah dengan santun dan menegaskan bahwa kekerasan atas nama apa pun tidak dibenarkan.",
+          "score": 4
+        },
+        {
+          "key": "D",
+          "text": "Membantah dengan santun berdasarkan hukum dan Pancasila, menegaskan kekerasan tidak dibenarkan, dan melapor ke penyelenggara.",
+          "score": 5
+        },
+        {
+          "key": "E",
+          "text": "Menjauhi peserta itu sesudah pelatihan tanpa menyampaikan pendapat Anda kepadanya.",
+          "score": 3
+        }
+      ],
+      "explanation": "**Urutan bobot:** D (5): tegas pada prinsip dan menempuh jalur resmi. C (4): meluruskan, tanpa pelaporan. E (3): menghindar. B (2): abai. A (1): mendukung kekerasan. **Tips:** pilih sikap yang paling proaktif, sesuai aturan, dan berorientasi pada kepentingan publik/organisasi sesuai nilai BerAKHLAK."
+    }
+  ]
+}

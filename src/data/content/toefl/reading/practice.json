@@ -1,0 +1,314 @@
+{
+  "passages": [
+    {
+      "id": "toefl-read-p-001",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "The Formation of Volcanic Islands",
+      "text": "Volcanic islands rise from the ocean floor when magma escapes through cracks in the crust and piles up as lava. Most begin as undersea mountains, called seamounts, that grow for hundreds of thousands of years before they ever reach the surface. Because seawater cools the lava quickly, it often hardens into rounded masses known as pillow basalt, and eruptions can continue for a very long time without any visible sign above the waves.\n\nTwo settings account for most of these islands. Some form where one tectonic plate slides beneath another, producing arcs of volcanoes such as those found in the western Pacific. Others, like the Hawaiian chain, form over a hot spot, a fixed region of unusually hot rock deep in the mantle. As the plate above drifts slowly, the volcano built over the hot spot is carried away from its source, and a new volcano begins to grow behind it. The result is a line of islands that grow progressively older and more eroded in the direction the plate is moving.\n\nOnce an island emerges, it is immediately attacked by wind, waves, and rain. Over millions of years, erosion wears down the volcanic cone, and the island slowly sinks as the cooling crust beneath it contracts. In warm, shallow water, corals may build a reef around the shrinking summit. When the summit finally disappears beneath the surface, the reef can remain as a ring-shaped atoll enclosing a calm lagoon.\n\nVolcanic islands are also valuable to scientists for reasons beyond geology. Their isolation means that plants and animals that arrive by chance, perhaps on floating debris or carried by wind, can evolve in unusual ways with few competitors. Naturalists have long used such islands as living laboratories, and the fertile soil that weathered lava produces has also drawn farmers and settlers despite the danger of future eruptions.",
+      "pool": "practice"
+    }
+  ],
+  "questions": [
+    {
+      "id": "toefl-read-prac-001",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "What does the passage mainly discuss?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Why volcanoes erupt far more often beneath the ocean than they do on dry land"
+        },
+        {
+          "key": "B",
+          "text": "How coral reefs protect islands from erosion and waves"
+        },
+        {
+          "key": "C",
+          "text": "How volcanic islands form, wear away, and become valuable to science"
+        },
+        {
+          "key": "D",
+          "text": "Why settlers prefer to live close to active volcanoes"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Passage mengikuti pembentukan pulau (paragraf 1-2), pengikisannya (3), dan nilai ilmiahnya (4). Opsi lain hanya menyentuh detail kecil atau tidak dibahas. **Tips:** ide utama harus mencakup seluruh paragraf, bukan satu detail."
+    },
+    {
+      "id": "toefl-read-prac-002",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "According to paragraph 1, why do many undersea eruptions go unnoticed at the surface?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Seawater prevents magma from rising through the crust."
+        },
+        {
+          "key": "B",
+          "text": "The volcanoes grow for a very long time before reaching the surface."
+        },
+        {
+          "key": "C",
+          "text": "Layers of pillow basalt completely hide the vents from every satellite."
+        },
+        {
+          "key": "D",
+          "text": "Scientists have no instruments that can detect them."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Paragraf 1 menyatakan seamount tumbuh ratusan ribu tahun sebelum mencapai permukaan, sehingga erupsinya tidak terlihat. Pilihan lain tidak disebut: air laut tidak mencegah magma naik, dan satelit maupun instrumen tidak dibahas. **Tips:** untuk soal detail, cari kalimat yang diparafrase di teks."
+    },
+    {
+      "id": "toefl-read-prac-003",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "The word \"progressively\" in paragraph 2 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "gradually"
+        },
+        {
+          "key": "B",
+          "text": "suddenly"
+        },
+        {
+          "key": "C",
+          "text": "rarely"
+        },
+        {
+          "key": "D",
+          "text": "unpredictably"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dalam konteks \"grow progressively older ... in the direction the plate is moving\", artinya bertahap atau *gradually*. *suddenly* dan *unpredictably* bertentangan dengan pola teratur, *rarely* tidak cocok sebagai keterangan. **Tips:** ganti kata dengan opsi dan baca ulang kalimatnya."
+    },
+    {
+      "id": "toefl-read-prac-004",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "According to the passage, all of the following are true of hot spot island chains EXCEPT",
+      "options": [
+        {
+          "key": "A",
+          "text": "The hot spot itself stays in one place."
+        },
+        {
+          "key": "B",
+          "text": "The moving plate gradually carries each volcano away from the hot spot."
+        },
+        {
+          "key": "C",
+          "text": "A new volcano forms behind an older one."
+        },
+        {
+          "key": "D",
+          "text": "The islands become younger in the direction the plate moves."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Teks menyatakan pulau makin **tua** searah gerak lempeng, jadi pernyataan \"makin muda\" salah dan itulah jawaban soal EXCEPT. Tiga opsi lain benar menurut paragraf 2. **Tips:** pada soal EXCEPT, tiga opsi ada di teks dan satu bertentangan atau tidak disebut."
+    },
+    {
+      "id": "toefl-read-prac-005",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "The word \"those\" in paragraph 2 refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "tectonic plates"
+        },
+        {
+          "key": "B",
+          "text": "arcs of volcanoes"
+        },
+        {
+          "key": "C",
+          "text": "western regions"
+        },
+        {
+          "key": "D",
+          "text": "the Hawaiian islands"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kalimatnya: \"producing arcs of volcanoes such as those found in the western Pacific\", sehingga *those* menggantikan *arcs of volcanoes*. Opsi lain bukan benda yang ditemukan di Pasifik barat dalam kalimat itu. **Tips:** pronomina menunjuk kata benda terdekat yang jamaknya cocok."
+    },
+    {
+      "id": "toefl-read-prac-006",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "What can be inferred about the atoll mentioned in paragraph 3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is usually the oldest and largest island in a hot spot chain."
+        },
+        {
+          "key": "B",
+          "text": "It forms only where two plates collide."
+        },
+        {
+          "key": "C",
+          "text": "It marks the place where a volcanic island once stood."
+        },
+        {
+          "key": "D",
+          "text": "It is made entirely of cooled pillow basalt."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Atol adalah cincin terumbu yang tersisa setelah puncak pulau tenggelam, sehingga menandai bekas pulau vulkanik. Teks tidak menyebut atol sebagai pulau tertua, hanya muncul di tumbukan lempeng, atau terbuat dari pillow basalt. **Tips:** kesimpulan harus didukung teks, bukan sekadar masuk akal."
+    },
+    {
+      "id": "toefl-read-prac-007",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "Why does the author mention coral reefs in paragraph 3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To explain what can remain after an island sinks"
+        },
+        {
+          "key": "B",
+          "text": "To show that living corals are what cause nearby volcanic eruptions"
+        },
+        {
+          "key": "C",
+          "text": "To compare reefs with seamounts"
+        },
+        {
+          "key": "D",
+          "text": "To argue that erosion is harmless"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Terumbu disebut untuk menjelaskan bentuk atol yang tersisa saat pulau tenggelam. Karang tidak menyebabkan erupsi, tidak dibandingkan dengan seamount, dan erosi justru digambarkan merusak. **Tips:** tanyakan fungsi contoh dalam alur paragraf."
+    },
+    {
+      "id": "toefl-read-prac-008",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "The word \"fertile\" in paragraph 4 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "dangerous"
+        },
+        {
+          "key": "B",
+          "text": "ancient"
+        },
+        {
+          "key": "C",
+          "text": "unproductive"
+        },
+        {
+          "key": "D",
+          "text": "productive"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Soil yang menarik petani adalah tanah yang subur, yaitu *productive*. *dangerous* dan *ancient* tidak menjelaskan alasan petani datang, dan *unproductive* adalah kebalikan makna. **Tips:** gunakan akibat dalam kalimat (menarik petani) sebagai petunjuk."
+    },
+    {
+      "id": "toefl-read-prac-009",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "Which statement would the author most likely agree with?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Islands located near continents hold the most unusual species of all."
+        },
+        {
+          "key": "B",
+          "text": "Volcanic soil is too risky to farm."
+        },
+        {
+          "key": "C",
+          "text": "Isolated islands can reveal how species change over time."
+        },
+        {
+          "key": "D",
+          "text": "Evolution cannot happen on small landmasses."
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paragraf 4 menyebut isolasi memungkinkan evolusi unik dan pulau menjadi laboratorium alami. Opsi lain bertentangan dengan teks (jauh dari benua, bukan dekat) atau tidak didukung. **Tips:** hindari opsi dengan kata mutlak seperti *cannot*."
+    },
+    {
+      "id": "toefl-read-prac-010",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 3,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "stem": "How is the passage organized?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It compares two theories and rejects one of them."
+        },
+        {
+          "key": "B",
+          "text": "It moves from how islands form to how they decline and why they matter."
+        },
+        {
+          "key": "C",
+          "text": "It lists the islands of the Pacific Ocean in alphabetical order by size."
+        },
+        {
+          "key": "D",
+          "text": "It describes one famous eruption in careful detail from start to finish."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Paragraf 1-2 tentang pembentukan, 3 tentang pengikisan dan penurunan, 4 tentang nilai ilmiah dan sosial. Teks tidak membandingkan teori, tidak mengurutkan pulau, dan tidak berfokus pada satu erupsi. **Tips:** ringkas fungsi tiap paragraf untuk melihat pola."
+    }
+  ]
+}

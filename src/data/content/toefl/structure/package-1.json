@@ -1,0 +1,1324 @@
+{
+  "questions": [
+    {
+      "id": "toefl-struct-p1-001",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "structure",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The museum, ____ in 1925, attracts thousands of visitors every year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "that opened"
+        },
+        {
+          "key": "B",
+          "text": "which opened"
+        },
+        {
+          "key": "C",
+          "text": "it opened"
+        },
+        {
+          "key": "D",
+          "text": "what opened"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: which opened.** Anak kalimat nonrestriktif (diapit koma) butuh *which* sebagai subjek sekaligus penghubung. *that* tidak dipakai setelah koma, *it opened* menambah subjek kedua tanpa konjungsi, dan *what* tidak punya antecedent. **Tips:** setelah koma, relative pronoun benda adalah *which*, bukan *that*."
+    },
+    {
+      "id": "toefl-struct-p1-002",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "____ the rainfall was unusually heavy, the river stayed within its banks.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because of"
+        },
+        {
+          "key": "B",
+          "text": "In spite"
+        },
+        {
+          "key": "C",
+          "text": "Nevertheless"
+        },
+        {
+          "key": "D",
+          "text": "Although"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: Although.** Dua klausa berlawanan makna (hujan deras, tetapi sungai tidak meluap) dan perlu konjungsi subordinatif. *Because of* dan *In spite* hanya diikuti frasa benda, sedangkan *Nevertheless* adalah adverbia penghubung yang tidak membuka anak kalimat. **Tips:** cek apakah yang mengikuti kata hubung berupa klausa (S+V) atau frasa."
+    },
+    {
+      "id": "toefl-struct-p1-003",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "structure",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Researchers have discovered a fossil ____ the oldest known example of its kind.",
+      "options": [
+        {
+          "key": "A",
+          "text": "that may be"
+        },
+        {
+          "key": "B",
+          "text": "it may be"
+        },
+        {
+          "key": "C",
+          "text": "what may be"
+        },
+        {
+          "key": "D",
+          "text": "may be"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: that may be.** Kalimat sudah punya subjek dan verb (*have discovered*), jadi *a fossil* perlu klausa relatif: *that may be*. *it may be* dan *may be* menambah verb tanpa penghubung, sedangkan *what* tidak dapat menerangkan benda yang sudah disebut. **Tips:** hitung verb; dua verb utama tanpa konjungsi berarti ada yang salah."
+    },
+    {
+      "id": "toefl-struct-p1-004",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "structure",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "By the time the lecture ended, most students ____ their notes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "have taken"
+        },
+        {
+          "key": "B",
+          "text": "took"
+        },
+        {
+          "key": "C",
+          "text": "had taken"
+        },
+        {
+          "key": "D",
+          "text": "would take"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: had taken.** *By the time* + simple past menuntut past perfect untuk kejadian yang lebih dulu selesai. *have taken* adalah present perfect, *took* tidak menunjukkan urutan, dan *would take* berarti masa depan dalam konteks lampau. **Tips:** *by the time* + past tense biasanya berpasangan dengan *had* + V3."
+    },
+    {
+      "id": "toefl-struct-p1-005",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The professor insisted that every student ____ the safety form before entering the laboratory.",
+      "options": [
+        {
+          "key": "A",
+          "text": "signs"
+        },
+        {
+          "key": "B",
+          "text": "signed"
+        },
+        {
+          "key": "C",
+          "text": "sign"
+        },
+        {
+          "key": "D",
+          "text": "will sign"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: sign.** Setelah verb seperti *insist, suggest, recommend, demand*, klausa *that* memakai bentuk dasar verb (subjunctive) untuk semua subjek. *signs* dan *signed* mengikuti tense biasa, *will sign* tidak dipakai dalam pola ini. **Tips:** hafal daftar verb pemicu subjunctive; hilangkan -s pada subjek tunggal."
+    },
+    {
+      "id": "toefl-struct-p1-006",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "structure",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The collection of ancient coins ____ displayed on the second floor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "have been"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: is.** Subjek sebenarnya adalah *collection* (tunggal); *of ancient coins* hanya keterangan. Karena itu verb tunggal *is*. Pilihan lain berbentuk jamak. **Tips:** coret frasa *of + noun* di antara subjek dan verb sebelum memeriksa kesesuaian."
+    },
+    {
+      "id": "toefl-struct-p1-007",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Neither the mayor nor the council members ____ willing to approve the budget.",
+      "options": [
+        {
+          "key": "A",
+          "text": "was"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "has been"
+        },
+        {
+          "key": "D",
+          "text": "were"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: were.** Pada pola *neither ... nor*, verb mengikuti subjek yang paling dekat, yaitu *council members* (jamak). Jadi *were*. *was, is,* dan *has been* semuanya tunggal. **Tips:** untuk *or / nor / either / neither*, lihat subjek terdekat dengan verb."
+    },
+    {
+      "id": "toefl-struct-p1-008",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "parallelism",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The new program is designed to reduce costs, improve efficiency, and ____ employee satisfaction.",
+      "options": [
+        {
+          "key": "A",
+          "text": "increasing"
+        },
+        {
+          "key": "B",
+          "text": "increase"
+        },
+        {
+          "key": "C",
+          "text": "increased"
+        },
+        {
+          "key": "D",
+          "text": "the increase of"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: increase.** Tiga hal dalam daftar harus sejajar: *reduce, improve, increase* (bentuk dasar setelah *to*). *increasing, increased,* dan *the increase of* mematahkan paralelisme. **Tips:** samakan bentuk elemen terakhir dengan elemen pertama dalam deret."
+    },
+    {
+      "id": "toefl-struct-p1-009",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "comparison",
+      "part": "structure",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The Mississippi is one of the ____ rivers in North America.",
+      "options": [
+        {
+          "key": "A",
+          "text": "longest"
+        },
+        {
+          "key": "B",
+          "text": "longer"
+        },
+        {
+          "key": "C",
+          "text": "most long"
+        },
+        {
+          "key": "D",
+          "text": "length"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: longest.** Setelah *one of the* diperlukan superlatif; adjektiva pendek membentuknya dengan *-est*. *longer* adalah komparatif, *most long* salah bentuk, *length* adalah kata benda. **Tips:** *one of the* hampir selalu diikuti superlatif + noun jamak."
+    },
+    {
+      "id": "toefl-struct-p1-010",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "comparison",
+      "part": "structure",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The more carefully the data are analyzed, ____ the conclusions become.",
+      "options": [
+        {
+          "key": "A",
+          "text": "more reliably"
+        },
+        {
+          "key": "B",
+          "text": "the most reliable"
+        },
+        {
+          "key": "C",
+          "text": "the more reliable"
+        },
+        {
+          "key": "D",
+          "text": "most reliable"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: the more reliable.** Pola *the + komparatif, the + komparatif* menuntut *the* di kedua klausa; *become* diikuti adjektiva, bukan adverbia. *more reliably* adalah adverbia, sedangkan dua pilihan lain superlatif. **Tips:** lihat apakah klausa pertama diawali *the more/-er*; klausa kedua harus sama."
+    },
+    {
+      "id": "toefl-struct-p1-011",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "word-form",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Dr. Alvarez gave a ____ explanation of how glaciers shape valleys.",
+      "options": [
+        {
+          "key": "A",
+          "text": "thoroughly"
+        },
+        {
+          "key": "B",
+          "text": "thorough"
+        },
+        {
+          "key": "C",
+          "text": "thoroughness"
+        },
+        {
+          "key": "D",
+          "text": "more thoroughly"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: thorough.** Di depan kata benda *explanation* diperlukan adjektiva. *thoroughly* dan *more thoroughly* adalah adverbia, *thoroughness* kata benda. **Tips:** kata antara *a* dan noun biasanya adjektiva; adverbia menerangkan verb atau adjektiva lain."
+    },
+    {
+      "id": "toefl-struct-p1-012",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "pronoun-article-preposition",
+      "part": "structure",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "She has been studying architecture ____ three years.",
+      "options": [
+        {
+          "key": "A",
+          "text": "since"
+        },
+        {
+          "key": "B",
+          "text": "during"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "for"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: for.** *For* dipakai dengan lama waktu (three years) bersama perfect progressive. *since* butuh titik awal, *during* dipakai dengan peristiwa atau periode bernama, dan *on* untuk tanggal atau hari. **Tips:** lama waktu = *for*, titik awal = *since*."
+    },
+    {
+      "id": "toefl-struct-p1-013",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "pronoun-article-preposition",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The council could not agree on ____ should be responsible for maintaining the park.",
+      "options": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "whom"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "whomever"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: who.** Kata tanya berfungsi sebagai subjek *should be responsible*, jadi bentuk subjektif *who*. *whom* adalah bentuk objek, *whose* menyatakan kepemilikan, dan *whomever* juga bentuk objek. **Tips:** ganti dengan *he/she*; jika cocok, pakai *who*."
+    },
+    {
+      "id": "toefl-struct-p1-014",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "inversion-special",
+      "part": "structure",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Rarely ____ such a dramatic change in public opinion.",
+      "options": [
+        {
+          "key": "A",
+          "text": "there has been"
+        },
+        {
+          "key": "B",
+          "text": "been there has"
+        },
+        {
+          "key": "C",
+          "text": "has there been"
+        },
+        {
+          "key": "D",
+          "text": "there been"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: has there been.** Adverbia negatif (*rarely, seldom, never*) di awal kalimat memicu inversi auxiliary sebelum subjek: *has there been*. Tiga pilihan lain tidak membalik urutan atau tidak lengkap. **Tips:** kata negatif di awal kalimat berarti auxiliary mendahului subjek."
+    },
+    {
+      "id": "toefl-struct-p1-015",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "inversion-special",
+      "part": "structure",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Only after the results were verified ____ the findings.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the team published"
+        },
+        {
+          "key": "B",
+          "text": "did the team publish"
+        },
+        {
+          "key": "C",
+          "text": "the team did publish"
+        },
+        {
+          "key": "D",
+          "text": "published the team"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: did the team publish.** *Only after ...* di awal kalimat memicu inversi pada klausa utama: *did* + subjek + verb dasar. Pilihan lain tetap berurutan normal atau mengacak kata. **Tips:** *Only + keterangan waktu/syarat* di depan klausa utama selalu diikuti inversi."
+    },
+    {
+      "id": "toefl-struct-p1-016",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The experiment it} {B:was conducted} {C:by two} {D:graduate students} last spring.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The experiment it"
+        },
+        {
+          "key": "B",
+          "text": "was conducted"
+        },
+        {
+          "key": "C",
+          "text": "by two"
+        },
+        {
+          "key": "D",
+          "text": "graduate students"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: *The experiment it* menyalin subjek dua kali. Seharusnya *The experiment was conducted ...*. B, C, dan D sudah benar (pasif dengan pelaku). **Tips:** curigai kata ganti yang muncul tepat setelah subjek berupa kata benda."
+    },
+    {
+      "id": "toefl-struct-p1-017",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Despite} {B:the heavy snow}, the roads {C:remained} {D:although open} for emergency vehicles.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Despite"
+        },
+        {
+          "key": "B",
+          "text": "the heavy snow"
+        },
+        {
+          "key": "C",
+          "text": "remained"
+        },
+        {
+          "key": "D",
+          "text": "although open"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: *although* tidak dapat berada di situ dan tidak diikuti klausa. Yang benar *remained open*. *Despite the heavy snow* (A, B) dan *remained* (C) sudah benar. **Tips:** *although* membuka klausa, sedangkan *despite* membuka frasa benda; periksa kata hubung yang tersasar."
+    },
+    {
+      "id": "toefl-struct-p1-018",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "sentence-structure",
+      "part": "written-expression",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The theory} {B:that it} {C:explains} the origin of species {D:was proposed} by Darwin.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The theory"
+        },
+        {
+          "key": "B",
+          "text": "that it"
+        },
+        {
+          "key": "C",
+          "text": "explains"
+        },
+        {
+          "key": "D",
+          "text": "was proposed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: *that it explains* menggandakan subjek karena *that* sudah berfungsi sebagai subjek klausa relatif. Seharusnya *that explains*. A, C, D benar. **Tips:** relative pronoun subjek tidak boleh diikuti kata ganti lagi."
+    },
+    {
+      "id": "toefl-struct-p1-019",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Yesterday}, {B:the committee} {C:has approved} {D:the new regulations}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yesterday"
+        },
+        {
+          "key": "B",
+          "text": "the committee"
+        },
+        {
+          "key": "C",
+          "text": "has approved"
+        },
+        {
+          "key": "D",
+          "text": "the new regulations"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: keterangan waktu lampau *yesterday* tidak boleh dipasangkan dengan present perfect; seharusnya *approved*. A, B, D benar. **Tips:** waktu lampau yang pasti (*yesterday, last year, in 1990*) = simple past."
+    },
+    {
+      "id": "toefl-struct-p1-020",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "If Maria {A:had known} {B:about} the deadline, she would {C:submitted} {D:the form} earlier.",
+      "options": [
+        {
+          "key": "A",
+          "text": "had known"
+        },
+        {
+          "key": "B",
+          "text": "about"
+        },
+        {
+          "key": "C",
+          "text": "submitted"
+        },
+        {
+          "key": "D",
+          "text": "the form"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: conditional tipe 3 memakai *would have + V3*, jadi *would have submitted*. *had known* (A) sudah tepat dan B, D benar. **Tips:** *if + had + V3* harus dibalas *would have + V3*."
+    },
+    {
+      "id": "toefl-struct-p1-021",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The old bridge {A:was building} in 1932 and {B:has carried} traffic {C:ever} {D:since}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "was building"
+        },
+        {
+          "key": "B",
+          "text": "has carried"
+        },
+        {
+          "key": "C",
+          "text": "ever"
+        },
+        {
+          "key": "D",
+          "text": "since"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: jembatan adalah objek yang dibangun, jadi diperlukan pasif *was built*. *has carried ... ever since* (B, C, D) benar. **Tips:** benda tidak melakukan aksi membangun; cek apakah subjek penerima aksi (pasif) atau pelaku."
+    },
+    {
+      "id": "toefl-struct-p1-022",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "verb-forms",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The instructor} suggested that the class {B:meet} in {C:the auditorium} and {D:brings} laptops.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The instructor"
+        },
+        {
+          "key": "B",
+          "text": "meet"
+        },
+        {
+          "key": "C",
+          "text": "the auditorium"
+        },
+        {
+          "key": "D",
+          "text": "brings"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: setelah *suggested that*, kedua verb harus bentuk dasar sejajar: *meet ... and bring*. A, B, C benar. **Tips:** pola subjunctive berlaku untuk semua verb yang bergabung dengan *and*."
+    },
+    {
+      "id": "toefl-struct-p1-023",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The books} on the shelf {B:belongs} {C:to the} {D:librarian}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The books"
+        },
+        {
+          "key": "B",
+          "text": "belongs"
+        },
+        {
+          "key": "C",
+          "text": "to the"
+        },
+        {
+          "key": "D",
+          "text": "librarian"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: subjek *The books* jamak, jadi *belong*. Frasa *on the shelf* bukan subjek. A, C, D benar. **Tips:** pasangkan verb dengan kata benda inti sebelum preposisi."
+    },
+    {
+      "id": "toefl-struct-p1-024",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The cost} of {B:the new} textbooks {C:are} {D:rising}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The cost"
+        },
+        {
+          "key": "B",
+          "text": "the new"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        },
+        {
+          "key": "D",
+          "text": "rising"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: subjek *The cost* tunggal, sehingga *is rising*. *textbooks* hanya bagian frasa preposisi. A, B, D benar. **Tips:** kata benda jamak terdekat sering menjadi pengecoh agreement."
+    },
+    {
+      "id": "toefl-struct-p1-025",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Mathematics are} {B:a required} subject, {C:but} {D:physics is optional}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mathematics are"
+        },
+        {
+          "key": "B",
+          "text": "a required"
+        },
+        {
+          "key": "C",
+          "text": "but"
+        },
+        {
+          "key": "D",
+          "text": "physics is optional"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: nama mata kuliah berakhiran -s (*mathematics, physics, economics*) bersifat tunggal: *Mathematics is*. B, C, D benar. **Tips:** nama bidang ilmu berakhiran -ics memakai verb tunggal."
+    },
+    {
+      "id": "toefl-struct-p1-026",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "agreement",
+      "part": "written-expression",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Both of} the applicants {B:have} submitted forms, but {C:neither} of them {D:have} been interviewed.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both of"
+        },
+        {
+          "key": "B",
+          "text": "have"
+        },
+        {
+          "key": "C",
+          "text": "neither"
+        },
+        {
+          "key": "D",
+          "text": "have"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: *neither of them* memakai verb tunggal, jadi *has been interviewed*. *Both of ... have* (A, B) benar. **Tips:** *both* jamak, tetapi *neither/each/either of* tunggal."
+    },
+    {
+      "id": "toefl-struct-p1-027",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "parallelism",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The park is popular for {A:hiking}, {B:fishing}, and {C:to swim} {D:in the lake}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "hiking"
+        },
+        {
+          "key": "B",
+          "text": "fishing"
+        },
+        {
+          "key": "C",
+          "text": "to swim"
+        },
+        {
+          "key": "D",
+          "text": "in the lake"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: daftar *hiking, fishing, ...* harus gerund, jadi *swimming in the lake*. A, B benar. **Tips:** samakan bentuk elemen daftar (gerund dengan gerund)."
+    },
+    {
+      "id": "toefl-struct-p1-028",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "parallelism",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The grant will be used {A:to purchase} equipment, {B:hiring} new staff, {C:and} {D:to train} volunteers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to purchase"
+        },
+        {
+          "key": "B",
+          "text": "hiring"
+        },
+        {
+          "key": "C",
+          "text": "and"
+        },
+        {
+          "key": "D",
+          "text": "to train"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: sejajar dengan *to purchase* dan *to train*, bentuknya *to hire* (atau *hire*). A, C, D benar. **Tips:** cari elemen yang bentuknya berbeda sendiri dalam deret tiga."
+    },
+    {
+      "id": "toefl-struct-p1-029",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "parallelism",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Both the dean or the provost} {B:were} {C:invited} to {D:the ceremony}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both the dean or the provost"
+        },
+        {
+          "key": "B",
+          "text": "were"
+        },
+        {
+          "key": "C",
+          "text": "invited"
+        },
+        {
+          "key": "D",
+          "text": "the ceremony"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: pasangan korelatif *both ... and*, jadi *Both the dean and the provost*. B, C, D benar. **Tips:** hafal pasangan: both-and, either-or, neither-nor, not only-but also."
+    },
+    {
+      "id": "toefl-struct-p1-030",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "comparison",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:This laptop} is {B:much} {C:more expensive} {D:that} the old one.",
+      "options": [
+        {
+          "key": "A",
+          "text": "This laptop"
+        },
+        {
+          "key": "B",
+          "text": "much"
+        },
+        {
+          "key": "C",
+          "text": "more expensive"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: perbandingan memakai *than*, bukan *that*. A, B, C benar. **Tips:** adjektiva komparatif selalu dipasangkan dengan *than*."
+    },
+    {
+      "id": "toefl-struct-p1-031",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "comparison",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The higher} the altitude, {B:the thin} {C:the air} {D:becomes}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The higher"
+        },
+        {
+          "key": "B",
+          "text": "the thin"
+        },
+        {
+          "key": "C",
+          "text": "the air"
+        },
+        {
+          "key": "D",
+          "text": "becomes"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: pola *the + komparatif, the + komparatif* menuntut *the thinner*. A, C, D benar. **Tips:** kedua sisi pola korelatif harus sama-sama komparatif."
+    },
+    {
+      "id": "toefl-struct-p1-032",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "comparison",
+      "part": "written-expression",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Of the two candidates, {A:the younger} {B:was} {C:the most} {D:experienced}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the younger"
+        },
+        {
+          "key": "B",
+          "text": "was"
+        },
+        {
+          "key": "C",
+          "text": "the most"
+        },
+        {
+          "key": "D",
+          "text": "experienced"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: hanya dua kandidat, jadi komparatif *the more experienced*. A, B, D benar. **Tips:** dua hal = komparatif; tiga atau lebih = superlatif."
+    },
+    {
+      "id": "toefl-struct-p1-033",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "word-form",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "Heavy rain made {A:the trip} {B:extremely} {C:hard} and {D:danger}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the trip"
+        },
+        {
+          "key": "B",
+          "text": "extremely"
+        },
+        {
+          "key": "C",
+          "text": "hard"
+        },
+        {
+          "key": "D",
+          "text": "danger"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: setelah *and* sejajar dengan adjektiva *hard*, diperlukan adjektiva *dangerous*. A, B, C benar. **Tips:** *danger* adalah noun; pakai suffix adjektiva (-ous, -ful, -ive) untuk menerangkan sifat."
+    },
+    {
+      "id": "toefl-struct-p1-034",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "word-form",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The room was not {A:enough large} to {B:hold} {C:all} {D:the guests}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "enough large"
+        },
+        {
+          "key": "B",
+          "text": "hold"
+        },
+        {
+          "key": "C",
+          "text": "all"
+        },
+        {
+          "key": "D",
+          "text": "the guests"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: *enough* ditempatkan setelah adjektiva: *large enough*. B, C, D benar. **Tips:** adjektiva/adverbia + *enough*, tetapi *enough* + noun."
+    },
+    {
+      "id": "toefl-struct-p1-035",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "word-form",
+      "part": "written-expression",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The {A:scientist} gave a {B:detail} {C:description} of {D:the process}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "scientist"
+        },
+        {
+          "key": "B",
+          "text": "detail"
+        },
+        {
+          "key": "C",
+          "text": "description"
+        },
+        {
+          "key": "D",
+          "text": "the process"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: di depan noun *description* diperlukan adjektiva *detailed*. A, C, D benar. **Tips:** perhatikan kata benda yang dipakai sebagai pengganti adjektiva (*detail* vs *detailed*)."
+    },
+    {
+      "id": "toefl-struct-p1-036",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "pronoun-article-preposition",
+      "part": "written-expression",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "The professor {A:is} {B:responsible} {C:of} {D:grading} the exams.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is"
+        },
+        {
+          "key": "B",
+          "text": "responsible"
+        },
+        {
+          "key": "C",
+          "text": "of"
+        },
+        {
+          "key": "D",
+          "text": "grading"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: kolokasinya *responsible for*. A, B, D benar. **Tips:** hafalkan pasangan adjektiva + preposisi (responsible for, interested in, capable of)."
+    },
+    {
+      "id": "toefl-struct-p1-037",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "pronoun-article-preposition",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:An university} {B:degree} {C:is} {D:required} for the position.",
+      "options": [
+        {
+          "key": "A",
+          "text": "An university"
+        },
+        {
+          "key": "B",
+          "text": "degree"
+        },
+        {
+          "key": "C",
+          "text": "is"
+        },
+        {
+          "key": "D",
+          "text": "required"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Bagian A salah: *university* diawali bunyi konsonan /y/, jadi *a university*. B, C, D benar. **Tips:** pilih *a/an* berdasarkan bunyi, bukan huruf."
+    },
+    {
+      "id": "toefl-struct-p1-038",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "pronoun-article-preposition",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:The students} {B:finished} {C:the project} {D:by theirselves}.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The students"
+        },
+        {
+          "key": "B",
+          "text": "finished"
+        },
+        {
+          "key": "C",
+          "text": "the project"
+        },
+        {
+          "key": "D",
+          "text": "by theirselves"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Bagian D salah: bentuk reflektif yang benar adalah *themselves*. A, B, C benar. **Tips:** *-selves* dipakai tanpa bentuk kepemilikan (hindari *hisself, theirselves*)."
+    },
+    {
+      "id": "toefl-struct-p1-039",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "inversion-special",
+      "part": "written-expression",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Hardly} had {B:the lecture} {C:begin} {D:when} the fire alarm sounded.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hardly"
+        },
+        {
+          "key": "B",
+          "text": "the lecture"
+        },
+        {
+          "key": "C",
+          "text": "begin"
+        },
+        {
+          "key": "D",
+          "text": "when"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bagian C salah: *had* membutuhkan past participle *begun*, bukan *begin*. A, B, D benar (pola *hardly ... when*). **Tips:** setelah *had* selalu V3, termasuk dalam kalimat inversi."
+    },
+    {
+      "id": "toefl-struct-p1-040",
+      "exam": "toefl",
+      "section": "structure",
+      "subtopic": "inversion-special",
+      "part": "written-expression",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "{A:Not only} {B:the company lost} money, {C:but} {D:it also} lost its reputation.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Not only"
+        },
+        {
+          "key": "B",
+          "text": "the company lost"
+        },
+        {
+          "key": "C",
+          "text": "but"
+        },
+        {
+          "key": "D",
+          "text": "it also"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Bagian B salah: *Not only* di awal memicu inversi: *did the company lose*. A, C, D benar. **Tips:** *Not only* di awal kalimat + auxiliary sebelum subjek."
+    }
+  ]
+}

@@ -1,0 +1,776 @@
+{
+  "questions": [
+    {
+      "id": "toefl-listen-prac-001",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Have you picked a topic for the history essay?"
+          },
+          {
+            "speaker": "woman",
+            "text": "I'm leaning toward the Industrial Revolution, but I haven't made up my mind."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She has not made a final choice."
+        },
+        {
+          "key": "B",
+          "text": "She has already started writing."
+        },
+        {
+          "key": "C",
+          "text": "She dislikes the Industrial Revolution."
+        },
+        {
+          "key": "D",
+          "text": "She chose a different topic."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"I haven't made up my mind\" berarti belum memutuskan; ia hanya condong ke satu topik. Ia belum mulai menulis, tidak membenci topiknya, dan tidak memilih topik lain. **Tips:** *make up one's mind* = memutuskan; *lean toward* hanya kecenderungan, bukan keputusan."
+    },
+    {
+      "id": "toefl-listen-prac-002",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Is this seat taken?"
+          },
+          {
+            "speaker": "woman",
+            "text": "No, but my friend is coming, so I'll have to give it up in a minute."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The seat belongs to her friend."
+        },
+        {
+          "key": "B",
+          "text": "The seat is free for now."
+        },
+        {
+          "key": "C",
+          "text": "She wants the man to leave."
+        },
+        {
+          "key": "D",
+          "text": "She is saving the seat for good."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"No\" menjawab bahwa kursinya tidak ditempati; ia hanya akan menyerahkan kursinya saat temannya tiba, jadi kursinya kosong untuk sementara. Kursi bukan milik temannya dan ia tidak mengusir pria. **Tips:** jawaban 'No' pada 'Is this seat taken?' berarti kursi kosong, jangan terkecoh oleh kata 'No'."
+    },
+    {
+      "id": "toefl-listen-prac-003",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "What does the man suggest the woman do?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I'm worried about my chemistry grade."
+          },
+          {
+            "speaker": "man",
+            "text": "Why not see the teaching assistant? She holds extra help sessions on Thursdays."
+          }
+        ],
+        "questionSpoken": "What does the man suggest the woman do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Drop the chemistry class."
+        },
+        {
+          "key": "B",
+          "text": "Study alone on Thursdays."
+        },
+        {
+          "key": "C",
+          "text": "Get help from the teaching assistant."
+        },
+        {
+          "key": "D",
+          "text": "Ask the professor for a higher grade."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"Why not see the teaching assistant?\" adalah saran menemui asisten pengajar yang membuka sesi bantuan. Keluar dari kelas atau meminta nilai tidak disarankan; Thursday hanya hari sesinya. **Tips:** *Why not...?* sama dengan *Why don't you...?*, yaitu saran."
+    },
+    {
+      "id": "toefl-listen-prac-004",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Did you enjoy the guest lecture on architecture?"
+          },
+          {
+            "speaker": "woman",
+            "text": "It was fine, I suppose. I've heard the same examples in two other classes."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The lecture was the best she has attended."
+        },
+        {
+          "key": "B",
+          "text": "She has never studied architecture."
+        },
+        {
+          "key": "C",
+          "text": "She was late to the lecture."
+        },
+        {
+          "key": "D",
+          "text": "The lecture was not very new to her."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"It was fine, I suppose\" dan \"I've heard the same examples\" berarti kuliah itu kurang baru baginya dan pujiannya hanya setengah hati. Ia tidak menyebut 'the best', sudah pernah mendengar contoh serupa (jadi pernah belajar topiknya), dan keterlambatan tidak disebut. **Tips:** \"fine, I suppose\" tanpa antusiasme biasanya pujian lemah; lanjutannya menjelaskan alasan."
+    },
+    {
+      "id": "toefl-listen-prac-005",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Would you like to go to the concert with us on Saturday?"
+          },
+          {
+            "speaker": "man",
+            "text": "I'd love to, but I'm on call at the hospital that evening."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He is excited about the hospital."
+        },
+        {
+          "key": "B",
+          "text": "He cannot go because of work."
+        },
+        {
+          "key": "C",
+          "text": "He will go if the concert is free."
+        },
+        {
+          "key": "D",
+          "text": "He already bought tickets."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"I'd love to, but I'm on call at the hospital\" berarti ia ingin ikut tetapi harus siaga bekerja di rumah sakit. Ia tidak membahas harga tiket dan belum membeli tiket. **Tips:** *I'd love to, but...* menandakan penolakan sopan; alasan ada setelah *but*."
+    },
+    {
+      "id": "toefl-listen-prac-006",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I'm going to stay up all night to finish this project."
+          },
+          {
+            "speaker": "woman",
+            "text": "Take it from me, that's a bad idea. I tried it last term and failed the exam."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Staying up all night can backfire."
+        },
+        {
+          "key": "B",
+          "text": "She finished her project quickly."
+        },
+        {
+          "key": "C",
+          "text": "She passed the exam without studying."
+        },
+        {
+          "key": "D",
+          "text": "The project is not important."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"Take it from me, that's a bad idea\" dan pengalamannya gagal ujian menyiratkan begadang bisa berakibat buruk. Ia tidak lulus tanpa belajar, tidak menyelesaikan proyek dengan cepat, dan tidak meremehkan proyek. **Tips:** *Take it from me* = percayalah pada pengalaman saya."
+    },
+    {
+      "id": "toefl-listen-prac-007",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Do you know when the registration period ends?"
+          },
+          {
+            "speaker": "man",
+            "text": "It closes today at five, so you'd better not put it off."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The woman has plenty of time."
+        },
+        {
+          "key": "B",
+          "text": "Registration ended yesterday, so it is too late."
+        },
+        {
+          "key": "C",
+          "text": "He will register for her."
+        },
+        {
+          "key": "D",
+          "text": "The woman should register immediately."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"It closes today at five\" dan \"you'd better not put it off\" berarti wanita harus segera mendaftar. Waktunya tinggal sedikit, belum berakhir, dan pria tidak menawarkan mendaftarkan. **Tips:** *put off* = menunda; *had better not put it off* = jangan tunda."
+    },
+    {
+      "id": "toefl-listen-prac-008",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Why didn't you come to the review session?"
+          },
+          {
+            "speaker": "woman",
+            "text": "I didn't realize it was today. Nobody posted a reminder."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She forgot to study."
+        },
+        {
+          "key": "B",
+          "text": "She did not want to attend because the session was too long."
+        },
+        {
+          "key": "C",
+          "text": "She was not informed of the session."
+        },
+        {
+          "key": "D",
+          "text": "She posted the reminder."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"I didn't realize it was today. Nobody posted a reminder\" menyiratkan ia tidak diberi tahu soal sesi tersebut. Ia tidak menyebut lupa belajar atau menolak datang, dan bukan dia yang memposting pengingat. **Tips:** pembicara yang membela diri biasanya menyalahkan kurangnya informasi."
+    },
+    {
+      "id": "toefl-listen-prac-009",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Can I borrow your highlighter?"
+          },
+          {
+            "speaker": "man",
+            "text": "Sure, as long as you promise to give it back this time."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The woman has not returned things before."
+        },
+        {
+          "key": "B",
+          "text": "He does not own a highlighter."
+        },
+        {
+          "key": "C",
+          "text": "He wants to borrow a highlighter."
+        },
+        {
+          "key": "D",
+          "text": "The woman should buy a new one."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"This time\" menyiratkan pada kesempatan lain wanita tidak mengembalikan barang yang dipinjam. Ia punya stabilo, bukan sedang meminjam, dan tidak menyuruh wanita membeli. **Tips:** keterangan waktu seperti *this time* dan *again* sering membawa implikasi tentang kejadian lampau."
+    },
+    {
+      "id": "toefl-listen-prac-010",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I heard the new cafe on campus is pretty good."
+          },
+          {
+            "speaker": "woman",
+            "text": "I wouldn't know. The line is always around the corner."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She likes waiting in long lines."
+        },
+        {
+          "key": "B",
+          "text": "She has not tried it because it is so crowded."
+        },
+        {
+          "key": "C",
+          "text": "The cafe is not open yet."
+        },
+        {
+          "key": "D",
+          "text": "She tried the cafe yesterday and found the line too long."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"I wouldn't know\" berarti ia belum pernah mencobanya, dan \"The line is always around the corner\" menjelaskan antreannya terlalu panjang. Kafe sudah buka (ada antrean) dan ia tidak suka antre. **Tips:** \"I wouldn't know\" = saya tidak tahu karena belum mencoba."
+    },
+    {
+      "id": "toefl-listen-prac-101",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-listen-b-001",
+      "stem": "Why does the woman visit the lab?",
+      "audio": {
+        "questionSpoken": "Why does the woman visit the lab?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She needs to meet Dr. Park."
+        },
+        {
+          "key": "B",
+          "text": "She wants to join the physics class."
+        },
+        {
+          "key": "C",
+          "text": "She wants to take a microscope home."
+        },
+        {
+          "key": "D",
+          "text": "She lost her student card."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Wanita berkata ia perlu \"borrow a microscope for the weekend\", yaitu membawanya pulang. Dr. Park adalah dosennya (tidak ditemui), ia sudah di kelas fisika, dan kartu mahasiswa baru disebut belakangan. **Tips:** tujuan kunjungan ada di kalimat pertama."
+    },
+    {
+      "id": "toefl-listen-prac-102",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-listen-b-001",
+      "stem": "Why can the woman not use the lab on Friday evening?",
+      "audio": {
+        "questionSpoken": "Why can the woman not use the lab on Friday evening?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "It is reserved for professors."
+        },
+        {
+          "key": "B",
+          "text": "The microscopes are broken."
+        },
+        {
+          "key": "C",
+          "text": "A form has not been signed."
+        },
+        {
+          "key": "D",
+          "text": "It closes at six."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"The lab closes at six on Friday\" membuat ia tidak sempat menyelesaikan slide. Mikroskop tidak dikatakan rusak (hanya rapuh), dan formulir hanya perlu jika menetap lebih dari tiga jam. **Tips:** hati-hati pengecoh yang memakai kata dari bagian lain percakapan."
+    },
+    {
+      "id": "toefl-listen-prac-103",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-listen-b-001",
+      "stem": "What does the technician suggest the woman do?",
+      "audio": {
+        "questionSpoken": "What does the technician suggest the woman do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Use the lab on Saturday morning."
+        },
+        {
+          "key": "B",
+          "text": "Reserve a microscope for Monday."
+        },
+        {
+          "key": "C",
+          "text": "Ask the professor for a longer deadline."
+        },
+        {
+          "key": "D",
+          "text": "Buy a small microscope."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"The lab is open on Saturday from nine to noon for exactly this reason.\" Ia tidak menyarankan memesan untuk Senin, meminta perpanjangan, atau membeli mikroskop. **Tips:** saran teknisi tersirat dari informasi 'well, the lab is open...'."
+    },
+    {
+      "id": "toefl-listen-prac-104",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-listen-b-001",
+      "stem": "What will the woman probably bring on Saturday?",
+      "audio": {
+        "questionSpoken": "What will the woman probably bring on Saturday?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "A signed form from her professor."
+        },
+        {
+          "key": "B",
+          "text": "A flash drive and her student card."
+        },
+        {
+          "key": "C",
+          "text": "Her own microscope."
+        },
+        {
+          "key": "D",
+          "text": "A friend from physics class."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Wanita akan membawa flash drive (\"bring a flash drive for the pictures\") dan teknisi mengingatkan membawa kartu mahasiswa untuk dipindai di pintu. Formulir hanya diperlukan jika lebih dari tiga jam, padahal ia hanya butuh dua. **Tips:** gabungkan semua benda yang disebut menjelang akhir percakapan."
+    },
+    {
+      "id": "toefl-listen-prac-201",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-listen-c-001",
+      "stem": "What is the lecture mainly about?",
+      "audio": {
+        "questionSpoken": "What is the lecture mainly about?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Why leaves change color in autumn."
+        },
+        {
+          "key": "B",
+          "text": "How trees produce sunlight."
+        },
+        {
+          "key": "C",
+          "text": "Why carrots are orange."
+        },
+        {
+          "key": "D",
+          "text": "How plants grow in the spring."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Dosen membuka dengan \"Today I want to explain why\" daun berubah warna di musim gugur. Wortel hanya contoh karotenoid, dan musim semi hanya disebut sebagai periode hijau. **Tips:** gagasan utama = pertanyaan yang dijawab sepanjang kuliah."
+    },
+    {
+      "id": "toefl-listen-prac-202",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-listen-c-001",
+      "stem": "According to the lecturer, what causes yellow and orange colors?",
+      "audio": {
+        "questionSpoken": "According to the lecturer, what causes yellow and orange colors?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Pigments made from trapped sugars."
+        },
+        {
+          "key": "B",
+          "text": "Pigments that were in the leaf all along."
+        },
+        {
+          "key": "C",
+          "text": "A drop in the tree's water supply during dry summers."
+        },
+        {
+          "key": "D",
+          "text": "A new pigment produced in autumn."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Karotenoid \"were in the leaf all along\" dan tampak ketika klorofil memudar. Pigmen dari gula yang terperangkap adalah antosianin untuk warna merah, bukan kuning. **Tips:** bedakan dua jenis pigmen dan kapan masing-masing muncul."
+    },
+    {
+      "id": "toefl-listen-prac-203",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-listen-c-001",
+      "stem": "Why does the brightness of red autumn colors vary?",
+      "audio": {
+        "questionSpoken": "Why does the brightness of red autumn colors vary?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Some trees are older than others."
+        },
+        {
+          "key": "B",
+          "text": "Trees lose chlorophyll at different speeds."
+        },
+        {
+          "key": "C",
+          "text": "The amount of sugar depends on the weather."
+        },
+        {
+          "key": "D",
+          "text": "Carotenoids are not always present."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Hari cerah dengan malam sejuk menghasilkan lebih banyak gula sehingga merah lebih terang, sementara musim gugur mendung dan hangat menghasilkan warna lebih pudar. Umur pohon, kecepatan hilangnya klorofil, dan keberadaan karotenoid tidak dijadikan alasan. **Tips:** soal 'why vary' dijawab dari kalimat 'That is why...' dan penjelasannya."
+    },
+    {
+      "id": "toefl-listen-prac-204",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 3,
+      "pool": "practice",
+      "passageId": "toefl-listen-c-001",
+      "stem": "What does the lecturer say some scientists believe about red pigment?",
+      "audio": {
+        "questionSpoken": "What does the lecturer say some scientists believe about red pigment?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "It attracts insects to the tree."
+        },
+        {
+          "key": "B",
+          "text": "It keeps the leaf green longer."
+        },
+        {
+          "key": "C",
+          "text": "It prevents the tree from losing nutrients."
+        },
+        {
+          "key": "D",
+          "text": "It protects the leaf like sunscreen."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Some scientists believe the red pigment acts like sunscreen, protecting the leaf while the tree recovers nutrients.\" Opsi pertama tidak disebut, daun tidak tetap hijau, dan yang dipulihkan pohon adalah nutrisi, bukan pigmen yang mencegah kehilangannya. **Tips:** perhatikan peran pigmen yang diparafrase menjadi 'protects'."
+    }
+  ],
+  "passages": [
+    {
+      "id": "toefl-listen-b-001",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "B",
+      "title": "Borrowing Lab Equipment",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to a conversation between a student and a lab technician."
+        },
+        {
+          "speaker": "woman",
+          "text": "Hi, I'm in Dr. Park's physics class, and I need to borrow a microscope for the weekend."
+        },
+        {
+          "speaker": "man",
+          "text": "Sorry, but we don't let students take the microscopes out of the building. They're too fragile."
+        },
+        {
+          "speaker": "woman",
+          "text": "Oh. My project is due Monday, and I can't finish the slides in the lab because it closes at six on Friday."
+        },
+        {
+          "speaker": "man",
+          "text": "Well, the lab is open on Saturday from nine to noon for exactly this reason. Many students come then."
+        },
+        {
+          "speaker": "woman",
+          "text": "I didn't know that. Do I need an appointment?"
+        },
+        {
+          "speaker": "man",
+          "text": "Not for the lab, but you should ask your professor to sign a form if you want to stay longer than the three hours."
+        },
+        {
+          "speaker": "woman",
+          "text": "I think I'll only need two. I'll come on Saturday morning and bring a flash drive for the pictures."
+        },
+        {
+          "speaker": "man",
+          "text": "Good idea. And bring your student card, because you have to scan it at the door."
+        },
+        {
+          "speaker": "woman",
+          "text": "Thanks. That solves my problem."
+        }
+      ],
+      "pool": "practice"
+    },
+    {
+      "id": "toefl-listen-c-001",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "C",
+      "title": "Why Leaves Change Color",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to part of a lecture in a botany class."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Every autumn, forests in many parts of the world turn red, orange, and yellow. Today I want to explain why. During spring and summer, leaves are green because they contain large amounts of chlorophyll, the pigment that captures sunlight and turns it into energy for the tree. Chlorophyll is constantly broken down and rebuilt, but as the days grow shorter and cooler in autumn, the tree stops making new chlorophyll. The green fades, and other pigments that were hidden underneath become visible. Yellow and orange colors come from carotenoids. These pigments were in the leaf all along, and they are the same substances that give carrots their color. Red is different. Red pigments, called anthocyanins, are produced only in autumn from sugars that remain trapped in the leaf. That is why the brightness of a red autumn varies from year to year. Sunny days followed by cool nights produce more sugar and therefore more vivid reds, while a cloudy, warm fall tends to produce duller colors. Some scientists believe the red pigment acts like sunscreen, protecting the leaf while the tree recovers nutrients before the leaf falls. For next week, please read the chapter on plant hormones and be ready to discuss how trees decide when to drop their leaves."
+        }
+      ],
+      "pool": "practice"
+    }
+  ]
+}

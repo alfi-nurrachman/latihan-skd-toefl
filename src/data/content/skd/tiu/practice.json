@@ -1,0 +1,1003 @@
+{
+  "questions": [
+    {
+      "id": "tiu-silogisme-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "silogisme",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Premis 1: Semua mahasiswa penerima beasiswa berprestasi.\nPremis 2: Sebagian mahasiswa penerima beasiswa aktif berorganisasi.\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sebagian mahasiswa yang aktif berorganisasi berprestasi."
+        },
+        {
+          "key": "B",
+          "text": "Semua mahasiswa yang berprestasi aktif berorganisasi."
+        },
+        {
+          "key": "C",
+          "text": "Semua mahasiswa yang aktif berorganisasi menerima beasiswa."
+        },
+        {
+          "key": "D",
+          "text": "Tidak ada mahasiswa berprestasi yang aktif berorganisasi."
+        },
+        {
+          "key": "E",
+          "text": "Sebagian penerima beasiswa tidak berprestasi."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Penerima beasiswa yang aktif berorganisasi (premis 2) termasuk penerima beasiswa, sehingga berprestasi (premis 1). Maka ada mahasiswa yang aktif berorganisasi sekaligus berprestasi: **sebagian mahasiswa aktif berorganisasi berprestasi**. Opsi B dan C menggeneralisasi ke seluruh kelompok, opsi D bertentangan dengan hasil irisan, dan opsi E bertentangan dengan premis 1. **Tips:** bentuk 'semua' pada satu premis dan 'sebagian' pada premis lain menghasilkan kesimpulan 'sebagian'."
+    },
+    {
+      "id": "tiu-silogisme-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "silogisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Premis 1: Jika seorang pegawai lulus diklat, maka ia memperoleh sertifikat.\nPremis 2: Rudi tidak memperoleh sertifikat.\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rudi lulus diklat."
+        },
+        {
+          "key": "B",
+          "text": "Rudi tidak mengikuti diklat."
+        },
+        {
+          "key": "C",
+          "text": "Sertifikat Rudi hilang."
+        },
+        {
+          "key": "D",
+          "text": "Semua pegawai gagal diklat."
+        },
+        {
+          "key": "E",
+          "text": "Rudi tidak lulus diklat."
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Pola modus tollens: jika P maka Q, tidak Q, maka tidak P. Karena Rudi tidak memperoleh sertifikat, **Rudi tidak lulus diklat**. Opsi B terlalu jauh (Rudi bisa saja ikut tetapi gagal), C dan D menambah fakta atau menggeneralisasi tanpa dasar, dan A menyangkal premis. **Tips:** dari 'tidak akibat' hanya boleh menarik 'tidak sebab', tidak lebih."
+    },
+    {
+      "id": "tiu-silogisme-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "silogisme",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Premis 1: Semua ikan bernapas dengan insang.\nPremis 2: Paus tidak bernapas dengan insang.\nKesimpulan yang tepat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paus adalah mamalia."
+        },
+        {
+          "key": "B",
+          "text": "Sebagian ikan adalah paus."
+        },
+        {
+          "key": "C",
+          "text": "Semua hewan laut bernapas dengan insang."
+        },
+        {
+          "key": "D",
+          "text": "Paus bukan ikan."
+        },
+        {
+          "key": "E",
+          "text": "Semua yang bernapas dengan insang adalah ikan."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Ikan termasuk kelompok pernapasan insang; paus berada di luar kelompok itu, sehingga **paus bukan ikan**. 'Paus adalah mamalia' benar menurut pengetahuan umum tetapi tidak dapat disimpulkan dari premis. Opsi B bertentangan dengan hasil, C terlalu luas, dan E membalik premis 1 (kepiting dan udang juga bernapas dengan insang). **Tips:** kesimpulan harus berasal dari premis, bukan dari pengetahuan di luar soal."
+    },
+    {
+      "id": "tiu-penalaran-induktif-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "penalaran-induktif",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Sendok : makan = gunting : ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "kertas"
+        },
+        {
+          "key": "B",
+          "text": "tajam"
+        },
+        {
+          "key": "C",
+          "text": "kain"
+        },
+        {
+          "key": "D",
+          "text": "memotong"
+        },
+        {
+          "key": "E",
+          "text": "bengkel"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Sendok adalah alat yang fungsinya untuk **makan**, jadi gunting adalah alat yang fungsinya untuk **memotong**. 'Kertas' dan 'kain' adalah benda yang dipotong (objek), 'tajam' adalah sifat gunting, dan 'bengkel' tidak berkaitan. **Tips:** bedakan hubungan alat dengan fungsi dan hubungan alat dengan objek."
+    },
+    {
+      "id": "tiu-penalaran-induktif-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "penalaran-induktif",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Selama 10 hari berturut-turut, setiap kali awan gelap muncul sebelum pukul 14.00, hujan turun pada sore harinya. Hari ini awan gelap muncul pukul 13.00. Kesimpulan yang paling kuat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sore ini pasti hujan turun."
+        },
+        {
+          "key": "B",
+          "text": "Sore ini kemungkinan besar hujan turun."
+        },
+        {
+          "key": "C",
+          "text": "Hujan tidak akan turun hari ini."
+        },
+        {
+          "key": "D",
+          "text": "Awan gelap adalah penyebab satu-satunya hujan."
+        },
+        {
+          "key": "E",
+          "text": "Setiap hari hujan turun pada sore hari."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Pola 10 hari memberi dasar untuk dugaan yang berkekuatan sedang: **kemungkinan besar** hujan turun sore ini. Kata 'pasti' dan 'satu-satunya penyebab' terlalu mutlak untuk pengamatan terbatas, 'setiap hari hujan' tidak sesuai data (yang diamati hanya hari berawan gelap), dan 'tidak akan hujan' bertentangan dengan pola. **Tips:** pilih kesimpulan yang tingkat kepastiannya setara dengan kekuatan data."
+    },
+    {
+      "id": "tiu-penalaran-induktif-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "penalaran-induktif",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Seorang petugas mengambil 50 apel secara acak dari kebun X, dan seluruhnya terasa manis. Kesimpulan yang paling kuat adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Semua apel di dunia manis."
+        },
+        {
+          "key": "B",
+          "text": "Setiap apel di kebun X dijamin manis."
+        },
+        {
+          "key": "C",
+          "text": "Kebun lain pasti menghasilkan apel manis."
+        },
+        {
+          "key": "D",
+          "text": "Apel kebun X tidak mungkin asam."
+        },
+        {
+          "key": "E",
+          "text": "Apel dari kebun X kemungkinan besar manis."
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Sampel acak 50 apel yang semuanya manis mendukung generalisasi terbatas: **apel kebun X kemungkinan besar manis**. Kesimpulan tentang 'semua apel di dunia' atau 'kebun lain' melampaui populasi yang disampel, sedangkan 'dijamin' dan 'tidak mungkin asam' terlalu mutlak karena masih ada apel yang tidak diuji. **Tips:** generalisasi hanya sah untuk populasi yang diwakili sampel."
+    },
+    {
+      "id": "tiu-analitis-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "analitis",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Lima presentasi (Dara, Eka, Fajar, Gita, Hadi) dijadwalkan satu per hari pada Senin sampai Jumat. Diketahui:\n(1) Fajar presentasi hari Rabu.\n(2) Gita presentasi tepat sehari sebelum Hadi.\n(3) Dara presentasi sebelum Eka.\n(4) Dara tidak presentasi hari Senin.\nSiapa yang presentasi pada hari Kamis?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eka"
+        },
+        {
+          "key": "B",
+          "text": "Gita"
+        },
+        {
+          "key": "C",
+          "text": "Hadi"
+        },
+        {
+          "key": "D",
+          "text": "Fajar"
+        },
+        {
+          "key": "E",
+          "text": "Dara"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Fajar di Rabu. Pasangan Gita-Hadi berurutan hanya bisa pada (Senin,Selasa) atau (Kamis,Jumat) karena Rabu terisi. Jika Gita Senin dan Hadi Selasa, Dara dan Eka mengisi Kamis dan Jumat dengan Dara lebih dahulu, yaitu Dara Kamis dan Eka Jumat (syarat 4 terpenuhi). Jika Gita Kamis dan Hadi Jumat, Dara dan Eka di Senin dan Selasa, dan Dara harus Senin, yang dilarang syarat 4. Jadi urutan tunggal: Gita-Hadi-Fajar-Dara-Eka, sehingga Kamis adalah **Dara**. **Tips:** pasangan berurutan hanya punya sedikit posisi; coba semuanya."
+    },
+    {
+      "id": "tiu-analitis-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "analitis",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Tiga orang (Alif, Bintang, Cahya) masing-masing berprofesi sebagai guru, dokter, atau pilot (tiap profesi satu orang). Diketahui:\n(1) Alif bukan dokter.\n(2) Cahya bukan guru dan bukan pilot.\n(3) Bintang bukan pilot.\nApa profesi Alif?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pilot"
+        },
+        {
+          "key": "B",
+          "text": "Guru"
+        },
+        {
+          "key": "C",
+          "text": "Dokter"
+        },
+        {
+          "key": "D",
+          "text": "Guru atau dokter"
+        },
+        {
+          "key": "E",
+          "text": "Tidak dapat ditentukan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Cahya bukan guru dan bukan pilot, jadi Cahya **dokter**. Bintang bukan pilot dan dokter sudah dipakai Cahya, sehingga Bintang guru. Tersisa pilot untuk Alif. Cek syarat 1: Alif bukan dokter, sesuai. Maka profesi Alif adalah **pilot**. **Tips:** mulai dari orang yang syaratnya paling membatasi (Cahya), lalu eliminasi."
+    },
+    {
+      "id": "tiu-analitis-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "analitis",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Tiga pegawai (Xena, Yudi, Zaki) masing-masing selalu jujur atau selalu berbohong. Pernyataan mereka:\nXena: \"Yudi berbohong.\"\nYudi: \"Zaki berbohong.\"\nZaki: \"Xena dan Yudi sama-sama berbohong.\"\nSiapakah yang selalu jujur?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanya Xena"
+        },
+        {
+          "key": "B",
+          "text": "Hanya Yudi"
+        },
+        {
+          "key": "C",
+          "text": "Hanya Zaki"
+        },
+        {
+          "key": "D",
+          "text": "Xena dan Zaki"
+        },
+        {
+          "key": "E",
+          "text": "Ketiganya"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Uji tiap kemungkinan. Jika Xena jujur, Yudi berbohong, maka Zaki jujur (karena kebalikan pernyataan Yudi), tetapi Zaki jujur berarti Xena berbohong (bertentangan). Jadi Xena berbohong, dan akibatnya Yudi jujur (kebalikan pernyataan Xena). Karena Yudi jujur, Zaki berbohong, dan pernyataan Zaki 'keduanya berbohong' memang salah (karena Yudi jujur), konsisten. Maka **hanya Yudi** yang jujur. **Tips:** asumsikan satu orang jujur, ikuti akibatnya, dan cari kontradiksi."
+    },
+    {
+      "id": "tiu-berhitung-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "berhitung",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "2,5 x 48 - 36 : 0,9 = ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "78"
+        },
+        {
+          "key": "B",
+          "text": "84"
+        },
+        {
+          "key": "C",
+          "text": "90"
+        },
+        {
+          "key": "D",
+          "text": "120"
+        },
+        {
+          "key": "E",
+          "text": "80"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Kerjakan kali dan bagi dahulu: 2,5 x 48 = 120 dan 36 : 0,9 = 40. Maka 120 - 40 = **80**. Opsi 120 muncul jika suku pembagian terlupa, dan 84 jika 36 dikurangkan langsung tanpa dibagi 0,9. **Tips:** 36 : 0,9 sama dengan 360 : 9 untuk menghindari desimal."
+    },
+    {
+      "id": "tiu-berhitung-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "berhitung",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "5/6 : 2/3 + 1/4 = ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "1"
+        },
+        {
+          "key": "B",
+          "text": "5/4"
+        },
+        {
+          "key": "C",
+          "text": "3/2"
+        },
+        {
+          "key": "D",
+          "text": "7/4"
+        },
+        {
+          "key": "E",
+          "text": "2"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Pembagian pecahan diubah menjadi perkalian kebalikan: 5/6 x 3/2 = 15/12 = 5/4. Lalu 5/4 + 1/4 = 6/4 = **3/2**. Hasil 5/4 adalah hasil antara yang belum ditambah 1/4, sedangkan 1 dan 7/4 muncul dari salah membagi atau menambah. **Tips:** 'bagi pecahan' sama dengan 'kali kebalikannya'."
+    },
+    {
+      "id": "tiu-berhitung-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "berhitung",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "4 pangkat 3 + akar kuadrat dari 144 - 5 x 6 = ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "36"
+        },
+        {
+          "key": "B",
+          "text": "56"
+        },
+        {
+          "key": "C",
+          "text": "76"
+        },
+        {
+          "key": "D",
+          "text": "46"
+        },
+        {
+          "key": "E",
+          "text": "106"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** 4 pangkat 3 = 64 dan akar 144 = 12. Maka 64 + 12 - (5 x 6) = 76 - 30 = **46**. Opsi 76 muncul jika 5 x 6 terlupa, 106 jika 30 ditambahkan, 56 dan 36 dari salah menghitung pangkat atau akar. **Tips:** hitung pangkat dan akar lebih dahulu, kemudian kali, baru tambah dan kurang."
+    },
+    {
+      "id": "tiu-deret-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "deret",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Tentukan angka berikutnya: 2, 6, 18, 54, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "108"
+        },
+        {
+          "key": "B",
+          "text": "162"
+        },
+        {
+          "key": "C",
+          "text": "144"
+        },
+        {
+          "key": "D",
+          "text": "156"
+        },
+        {
+          "key": "E",
+          "text": "216"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Setiap suku = 3 x suku sebelumnya, sehingga suku berikutnya 54 x 3 = **162**. Opsi 108 hasil 54 x 2, 216 hasil 54 x 4, dan 144 serta 156 hasil kesalahan penjumlahan. **Tips:** bila hasil bagi dua suku berurutan tetap, polanya perkalian (deret geometri)."
+    },
+    {
+      "id": "tiu-deret-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "deret",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Tentukan angka berikutnya: 100, 91, 83, 76, 70, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "60"
+        },
+        {
+          "key": "B",
+          "text": "62"
+        },
+        {
+          "key": "C",
+          "text": "65"
+        },
+        {
+          "key": "D",
+          "text": "64"
+        },
+        {
+          "key": "E",
+          "text": "66"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Selisih antarsuku: -9, -8, -7, -6, sehingga selisih berikutnya -5 dan suku berikutnya 70 - 5 = **65**. Opsi 66 muncul jika selisih dikira -4, dan 64 jika selisih dikira -6 (tidak berubah). **Tips:** perhatikan tanda selisih pada deret menurun."
+    },
+    {
+      "id": "tiu-deret-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "deret",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Tentukan angka berikutnya: 3, 4, 7, 11, 18, 29, ...",
+      "options": [
+        {
+          "key": "A",
+          "text": "40"
+        },
+        {
+          "key": "B",
+          "text": "44"
+        },
+        {
+          "key": "C",
+          "text": "47"
+        },
+        {
+          "key": "D",
+          "text": "45"
+        },
+        {
+          "key": "E",
+          "text": "52"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Setiap suku adalah jumlah dua suku sebelumnya: 3 + 4 = 7, 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29. Maka suku berikutnya 18 + 29 = **47**. Opsi lain tidak mengikuti pola jumlah dua suku sebelumnya. **Tips:** bila selisih mengulang deret itu sendiri, polanya mirip Fibonacci."
+    },
+    {
+      "id": "tiu-perbandingan-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "perbandingan",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Manakah bilangan berikut yang nilainya paling besar?",
+      "options": [
+        {
+          "key": "A",
+          "text": "7/15"
+        },
+        {
+          "key": "B",
+          "text": "0,46"
+        },
+        {
+          "key": "C",
+          "text": "9/20"
+        },
+        {
+          "key": "D",
+          "text": "47%"
+        },
+        {
+          "key": "E",
+          "text": "6/13"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Ubah ke desimal: 7/15 = 0,467; 0,46; 47% = 0,47; 9/20 = 0,45; 6/13 = 0,462. Nilai terbesar adalah 0,47, yaitu **47%**. Selisih antaropsi sangat tipis, sehingga perhitungan desimal harus sampai dua atau tiga angka di belakang koma. **Tips:** untuk pecahan yang sulit, ubah ke desimal dengan membagi pembilang dengan penyebut."
+    },
+    {
+      "id": "tiu-perbandingan-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "perbandingan",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Bandingkan kuantitas berikut.\nP = 35% dari 80\nQ = 2/7 dari 105\nHubungan yang benar antara P dan Q adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q"
+        },
+        {
+          "key": "B",
+          "text": "P < Q"
+        },
+        {
+          "key": "C",
+          "text": "P = Q"
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q"
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** P = 0,35 x 80 = 28, sedangkan Q = 2/7 x 105 = 30. Karena 28 < 30, maka **P < Q**. Hubungan P = 2Q salah karena 28 bukan dua kali 30, dan 'tidak dapat ditentukan' keliru karena keduanya dapat dihitung pasti. **Tips:** bila kedua kuantitas bersifat numerik tetap, selalu hitung keduanya."
+    },
+    {
+      "id": "tiu-perbandingan-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "perbandingan",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Diketahui a dan b adalah bilangan real dengan a > b > 0.\nP = a/b\nQ = b/a\nHubungan yang benar antara P dan Q adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "P > Q"
+        },
+        {
+          "key": "B",
+          "text": "P < Q"
+        },
+        {
+          "key": "C",
+          "text": "P = Q"
+        },
+        {
+          "key": "D",
+          "text": "P = 2Q"
+        },
+        {
+          "key": "E",
+          "text": "Hubungan P dan Q tidak dapat ditentukan"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Karena a > b > 0, a/b lebih besar dari 1 sedangkan b/a lebih kecil dari 1. Contoh a = 6, b = 3: P = 2 dan Q = 0,5, jadi **P > Q**, dan hal ini berlaku untuk semua a > b > 0. **Tips:** pecahan dengan pembilang lebih besar dari penyebut bernilai lebih dari 1, dan kebalikannya kurang dari 1."
+    },
+    {
+      "id": "tiu-soal-cerita-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "soal-cerita",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Sebuah baju didiskon 20% sehingga dijual dengan harga Rp160.000. Harga baju sebelum diskon adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp200.000"
+        },
+        {
+          "key": "B",
+          "text": "Rp180.000"
+        },
+        {
+          "key": "C",
+          "text": "Rp192.000"
+        },
+        {
+          "key": "D",
+          "text": "Rp208.000"
+        },
+        {
+          "key": "E",
+          "text": "Rp220.000"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Harga setelah diskon adalah 80% dari harga awal. Maka harga awal = 160.000 : 0,8 = **Rp200.000**. Opsi Rp192.000 muncul jika 160.000 ditambah 20% dari 160.000, dan Rp180.000 jika hanya ditambah Rp20.000. Periksa: 20% dari 200.000 = 40.000 dan 200.000 - 40.000 = 160.000 (cocok). **Tips:** diskon dihitung dari harga awal, jadi balikkan dengan pembagian, bukan menambah persen dari harga akhir."
+    },
+    {
+      "id": "tiu-soal-cerita-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "soal-cerita",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Rata-rata nilai 8 siswa adalah 75. Setelah dua siswa baru bergabung, rata-rata nilai 10 siswa menjadi 78. Rata-rata nilai kedua siswa baru adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "78"
+        },
+        {
+          "key": "B",
+          "text": "84"
+        },
+        {
+          "key": "C",
+          "text": "90"
+        },
+        {
+          "key": "D",
+          "text": "88"
+        },
+        {
+          "key": "E",
+          "text": "96"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Jumlah nilai 8 siswa = 8 x 75 = 600. Jumlah nilai 10 siswa = 10 x 78 = 780. Jumlah nilai dua siswa baru = 780 - 600 = 180, sehingga rata-ratanya 180 : 2 = **90**. Opsi 78 hanya mengulang rata-rata baru. **Tips:** ubah rata-rata menjadi jumlah (rata-rata x banyak data) sebelum menghitung selisih."
+    },
+    {
+      "id": "tiu-soal-cerita-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "soal-cerita",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Uang Ana dibanding uang Budi adalah 3 : 5. Selisih uang mereka Rp60.000. Jumlah uang mereka berdua adalah...",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rp150.000"
+        },
+        {
+          "key": "B",
+          "text": "Rp240.000"
+        },
+        {
+          "key": "C",
+          "text": "Rp180.000"
+        },
+        {
+          "key": "D",
+          "text": "Rp300.000"
+        },
+        {
+          "key": "E",
+          "text": "Rp360.000"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Selisih perbandingan 5 - 3 = 2 bagian = Rp60.000, sehingga 1 bagian = Rp30.000. Jumlah = 3 + 5 = 8 bagian = 8 x 30.000 = **Rp240.000**. Uang Ana Rp90.000 dan Budi Rp150.000. Opsi Rp150.000 hanyalah uang Budi saja. **Tips:** cari nilai satu bagian dari selisih, lalu kalikan dengan jumlah bagian."
+    },
+    {
+      "id": "tiu-figural-serial-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-serial",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melanjutkan serial berikut?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><g transform=\"rotate(90 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><g transform=\"rotate(180 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(90 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(180 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(270 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100 0) scale(-1 1)\"><g transform=\"rotate(270 50 50)\"><path d=\"M30,15 L30,75 L65,75\" fill=\"none\"/></g></g></svg>"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Bentuk siku diputar 90 derajat searah jarum jam pada tiap langkah (0, 90, 180), sehingga berikutnya diputar **270 derajat**. Opsi tanpa putaran, 90 derajat, dan 180 derajat mengulang langkah sebelumnya, sedangkan opsi bayangan cermin mengubah bentuk. **Tips:** perhatikan sisi panjang siku untuk melacak arah putarannya."
+    },
+    {
+      "id": "tiu-figural-serial-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-serial",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melanjutkan serial berikut?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"currentColor\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><rect x=\"22\" y=\"22\" width=\"56\" height=\"56\" fill=\"none\"/></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"currentColor\"/></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"currentColor\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"22\" width=\"56\" height=\"56\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"30\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"22\" y=\"22\" width=\"56\" height=\"56\" fill=\"currentColor\"/></svg>"
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Ada dua aturan. Bentuk berganti dengan urutan segitiga, persegi, lingkaran, lalu kembali ke segitiga. Isi berganti selang-seling hitam, kosong, hitam, sehingga berikutnya kosong. Hasilnya **segitiga kosong**. Segitiga hitam melanggar aturan isi, sedangkan persegi atau lingkaran melanggar aturan bentuk. **Tips:** pisahkan atribut yang berubah dan tuliskan pola masing-masing."
+    },
+    {
+      "id": "tiu-figural-serial-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-serial",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melanjutkan serial berikut?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"15\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"39\" width=\"20\" height=\"20\" fill=\"currentColor\"/><rect x=\"39\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"39\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"15\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"39\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/><rect x=\"63\" y=\"63\" width=\"20\" height=\"20\" fill=\"none\"/></svg>"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Kotak hitam bergeser satu petak ke kanan pada tiap langkah, dan setelah mencapai ujung baris ia pindah ke awal baris berikutnya. Kotak berada di posisi 1, 2, 3 (baris atas), sehingga berikutnya di **posisi 4 (kiri tengah)**. Posisi 3 tidak bergerak, sedangkan posisi 5, 6, dan 7 melompat lebih dari satu petak. **Tips:** beri nomor petak 1 sampai 9 dan catat deret nomor yang diisi."
+    },
+    {
+      "id": "tiu-figural-analogi-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-analogi",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Perhatikan hubungan gambar pertama dan kedua, lalu tentukan gambar yang tepat untuk menggantikan tanda tanya.",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><rect x=\"12\" y=\"12\" width=\"76\" height=\"76\" fill=\"none\"/><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"none\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"none\"/></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><polygon points=\"50,16.8 88.1,82.8 11.9,82.8\" fill=\"none\"/><rect x=\"38\" y=\"44\" width=\"24\" height=\"24\" fill=\"none\"/></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,16.8 88.1,82.8 11.9,82.8\" fill=\"none\"/><rect x=\"38\" y=\"44\" width=\"24\" height=\"24\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\"/><polygon points=\"50,40 63,62.5 37,62.5\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"12\" width=\"76\" height=\"76\" fill=\"none\"/><polygon points=\"50,40 63,62.5 37,62.5\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"12\" y=\"12\" width=\"76\" height=\"76\" fill=\"none\"/><circle cx=\"50\" cy=\"50\" r=\"13\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,16.8 88.1,82.8 11.9,82.8\" fill=\"none\"/><polygon points=\"50,46 63,68.5 37,68.5\" fill=\"none\"/></svg>"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Dari gambar 1 ke 2, bentuk luar dan bentuk dalam saling bertukar tempat (persegi berisi lingkaran menjadi lingkaran berisi persegi). Segitiga berisi persegi, setelah bertukar, menjadi **persegi berisi segitiga**. Opsi segitiga berisi persegi tidak berubah, sedangkan opsi lainnya memakai kombinasi bentuk yang salah. **Tips:** untuk bentuk bersarang, cek mana yang di luar dan mana yang di dalam."
+    },
+    {
+      "id": "tiu-figural-analogi-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-analogi",
+      "difficulty": 1,
+      "pool": "practice",
+      "stem": "Perhatikan hubungan gambar pertama dan kedua, lalu tentukan gambar yang tepat untuk menggantikan tanda tanya.",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"none\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\"/></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><polygon points=\"50,36 67.3,66 32.7,66\" fill=\"none\"/></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,18.4 86.4,81.4 13.6,81.4\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,36 67.3,66 32.7,66\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"15\" y=\"15\" width=\"70\" height=\"70\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,18.4 86.4,81.4 13.6,81.4\" fill=\"currentColor\"/></svg>"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Dari gambar 1 ke 2, bentuk sama tetapi ukurannya menjadi jauh lebih besar (lingkaran kecil menjadi lingkaran besar). Segitiga kecil menjadi **segitiga besar** dengan isi tetap kosong. Segitiga kecil tidak berubah, persegi dan lingkaran besar mengganti bentuk, dan segitiga hitam mengubah isi. **Tips:** bila bentuk tetap dan ukuran berubah, samakan perbandingan ukurannya."
+    },
+    {
+      "id": "tiu-figural-analogi-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-analogi",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Perhatikan hubungan gambar pertama dan kedua, lalu tentukan gambar yang tepat untuk menggantikan tanda tanya.",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"220\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 2) scale(0.460)\" stroke-width=\"6\"><path d=\"M20,80 L20,62 L38,62 L38,44 L56,44 L56,26 L74,26\" fill=\"none\"/></g><rect x=\"52\" y=\"2\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(52 2) scale(0.460)\" stroke-width=\"6\"><g transform=\"translate(100 0) scale(-1 1)\"><path d=\"M20,80 L20,62 L38,62 L38,44 L56,44 L56,26 L74,26\" fill=\"none\"/></g></g><rect x=\"2\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><g transform=\"translate(2 52) scale(0.460)\" stroke-width=\"6\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g><rect x=\"52\" y=\"52\" width=\"46\" height=\"46\" stroke-width=\"1.2\" opacity=\".45\"/><text x=\"75\" y=\"85.1\" font-size=\"32.2\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100 0) scale(-1 1)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(0 100) scale(1 -1)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(180 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(90 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Gambar 2 adalah bayangan cermin horizontal dari gambar 1 (anak tangga yang naik ke kanan menjadi naik ke kiri). Bendera dengan kain di sisi kanan tiang, jika dicerminkan secara horizontal, menjadi **bendera dengan kain di sisi kiri tiang pada ketinggian yang sama**. Pencerminan vertikal membalik atas-bawah, putaran 180 derajat membalik keduanya, dan putaran 90 derajat memutar tiang menjadi mendatar. **Tips:** bedakan pencerminan dan rotasi dengan melacak satu titik ciri, misalnya ujung bendera."
+    },
+    {
+      "id": "tiu-figural-matriks-prac-001",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-matriks",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melengkapi matriks 3 x 3 berikut (menggantikan tanda tanya)?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 2.5) scale(0.313)\" stroke-width=\"8\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"none\"/></g><rect x=\"36.3\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 2.5) scale(0.313)\" stroke-width=\"8\"><line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"78\"/><line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\"/></g><rect x=\"70.1\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 2.5) scale(0.313)\" stroke-width=\"8\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"none\"/><line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"78\"/><line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\"/></g><rect x=\"2.5\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 36.3) scale(0.313)\" stroke-width=\"8\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\"/></g><rect x=\"36.3\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 36.3) scale(0.313)\" stroke-width=\"8\"><line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\"/></g><rect x=\"70.1\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 36.3) scale(0.313)\" stroke-width=\"8\"><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"none\"/><line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\"/></g><rect x=\"2.5\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 70.1) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"none\"/></g><rect x=\"36.3\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 70.1) scale(0.313)\" stroke-width=\"8\"><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"currentColor\"/></g><rect x=\"70.1\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><text x=\"85.8\" y=\"92.6\" font-size=\"21.9\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"currentColor\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"none\"/><circle cx=\"50\" cy=\"60\" r=\"7\" fill=\"currentColor\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,24.8 79.4,75.8 20.6,75.8\" fill=\"none\"/><line x1=\"50\" y1=\"22\" x2=\"50\" y2=\"78\"/><line x1=\"22\" y1=\"50\" x2=\"78\" y2=\"50\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"25\" y=\"25\" width=\"50\" height=\"50\" fill=\"none\"/><circle cx=\"50\" cy=\"50\" r=\"7\" fill=\"currentColor\"/></svg>"
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Gambar pada kolom ketiga adalah gabungan (tumpuk) gambar kolom pertama dan kolom kedua pada baris yang sama. Baris 3 berisi segitiga (kolom 1) dan satu titik hitam (kolom 2), sehingga sel kosong adalah **segitiga dengan titik hitam di dalamnya**. Segitiga saja atau titik saja hanya memuat salah satu unsur, sedangkan opsi lain memuat unsur yang tidak ada pada baris itu. **Tips:** bila kolom ketiga tampak 'berisi' unsur dua kolom lain, aturannya penumpukan."
+    },
+    {
+      "id": "tiu-figural-matriks-prac-002",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-matriks",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melengkapi matriks 3 x 3 berikut (menggantikan tanda tanya)?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 2.5) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(0 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"36.3\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 2.5) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(90 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"70.1\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 2.5) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(180 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"2.5\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 36.3) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(90 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"36.3\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 36.3) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(180 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"70.1\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 36.3) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(270 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"2.5\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 70.1) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(180 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"36.3\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 70.1) scale(0.313)\" stroke-width=\"8\"><g transform=\"rotate(270 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></g><rect x=\"70.1\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><text x=\"85.8\" y=\"92.6\" font-size=\"21.9\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(90 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(180 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"rotate(270 50 50)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(100 0) scale(-1 1)\"><path d=\"M35,85 L35,15 L75,32 L35,50\" fill=\"none\"/></g></svg>"
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Bendera pada sel baris ke-r dan kolom ke-k diputar 90 derajat x (r + k - 2) searah jarum jam: baris 1 berisi 0, 90, 180 derajat; baris 2 berisi 90, 180, 270; baris 3 berisi 180, 270, dan sel kosong 360 derajat, yang sama dengan **posisi awal (0 derajat)**. Opsi 90, 180, dan 270 derajat ada pada sel lain di matriks, sedangkan bayangan cermin bukan hasil rotasi. **Tips:** 360 derajat sama dengan 0 derajat, jadi gambar kembali ke bentuk awal."
+    },
+    {
+      "id": "tiu-figural-matriks-prac-003",
+      "exam": "skd",
+      "section": "tiu",
+      "subtopic": "figural-matriks",
+      "difficulty": 3,
+      "pool": "practice",
+      "stem": "Gambar manakah yang melengkapi matriks 3 x 3 berikut (menggantikan tanda tanya)?",
+      "figure": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"240\" height=\"240\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 2.5) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 82.9,69 17.1,69\" fill=\"none\"/></g><rect x=\"36.3\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 2.5) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 88,50 50,88 12,50\" fill=\"none\"/></g><rect x=\"70.1\" y=\"2.5\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 2.5) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 86.1,38.3 72.3,80.7 27.7,80.7 13.9,38.3\" fill=\"none\"/></g><rect x=\"2.5\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 36.3) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 88,50 50,88 12,50\" fill=\"none\"/></g><rect x=\"36.3\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 36.3) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 86.1,38.3 72.3,80.7 27.7,80.7 13.9,38.3\" fill=\"none\"/></g><rect x=\"70.1\" y=\"36.3\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(70.1 36.3) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31\" fill=\"none\"/></g><rect x=\"2.5\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(2.5 70.1) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 86.1,38.3 72.3,80.7 27.7,80.7 13.9,38.3\" fill=\"none\"/></g><rect x=\"36.3\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><g transform=\"translate(36.3 70.1) scale(0.313)\" stroke-width=\"8\"><polygon points=\"50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31\" fill=\"none\"/></g><rect x=\"70.1\" y=\"70.1\" width=\"31.3\" height=\"31.3\" stroke-width=\"1\" opacity=\".45\"/><text x=\"85.8\" y=\"92.6\" font-size=\"21.9\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text></svg>",
+      "options": [
+        {
+          "key": "A",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,12 82.9,31 82.9,69 50,88 17.1,69 17.1,31\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "B",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,12 76.9,23.1 88,50 76.9,76.9 50,88 23.1,76.9 12,50 23.1,23.1\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "C",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,12 86.1,38.3 72.3,80.7 27.7,80.7 13.9,38.3\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "D",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,12 88,50 50,88 12,50\" fill=\"none\"/></svg>"
+        },
+        {
+          "key": "E",
+          "svg": "<svg viewBox=\"0 0 100 100\" xmlns=\"http://www.w3.org/2000/svg\" width=\"96\" height=\"96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"50,12 79.7,26.3 87,58.5 66.5,84.2 33.5,84.2 13,58.5 20.3,26.3\" fill=\"none\"/></svg>"
+        }
+      ],
+      "answer": "E",
+      "explanation": "**Jawaban: E.** Banyak sisi bangun pada sel baris ke-r dan kolom ke-k sama dengan r + k + 1: baris 1 berisi segitiga, segi empat, segi lima; baris 2 berisi segi empat, segi lima, segi enam; baris 3 berisi segi lima, segi enam, dan sel kosong berisi **segi tujuh**. Segi enam dan segi delapan berdekatan dan mudah tertukar, jadi hitung sisinya dengan teliti. **Tips:** hitung jumlah sisi tiap sel, lalu temukan pola penambahan per baris dan kolom."
+    }
+  ]
+}

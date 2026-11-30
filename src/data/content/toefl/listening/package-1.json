@@ -1,0 +1,2307 @@
+{
+  "questions": [
+    {
+      "id": "toefl-listen-p1-001",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Are you coming to the study group tonight?"
+          },
+          {
+            "speaker": "woman",
+            "text": "I wish I could, but my paper is due at nine tomorrow morning."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She has to work on her paper."
+        },
+        {
+          "key": "B",
+          "text": "She will arrive late to the group."
+        },
+        {
+          "key": "C",
+          "text": "She has already finished the paper."
+        },
+        {
+          "key": "D",
+          "text": "She dislikes studying with others."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Wanita berkata \"I wish I could, but my paper is due at nine tomorrow morning\": ia ingin ikut tetapi harus mengerjakan makalah. Opsi tentang datang terlambat tidak disebut, makalah belum selesai (bukan sudah selesai), dan ia tidak menyatakan tidak suka belajar kelompok. **Tips:** pola \"I wish I could, but...\" selalu berarti menolak dengan alasan setelah *but*."
+    },
+    {
+      "id": "toefl-listen-p1-002",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What will the man probably do?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Did you hear that the cafeteria is closing early today?"
+          },
+          {
+            "speaker": "man",
+            "text": "Then I'd better grab dinner right after class."
+          }
+        ],
+        "questionSpoken": "What will the man probably do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Skip dinner tonight."
+        },
+        {
+          "key": "B",
+          "text": "Eat soon after his class ends."
+        },
+        {
+          "key": "C",
+          "text": "Go to the cafeteria before class."
+        },
+        {
+          "key": "D",
+          "text": "Ask the woman when it closes."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Kalimat \"I'd better grab dinner right after class\" berarti ia akan makan segera setelah kelas selesai, karena kafetaria tutup lebih awal. Melewatkan makan malam dan makan sebelum kelas bertentangan dengan 'right after class'; jam tutup sudah diberitahu. **Tips:** untuk soal 'will probably do', fokus pada rencana yang diucapkan di kalimat terakhir."
+    },
+    {
+      "id": "toefl-listen-p1-003",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "How did you like the economics lecture this morning?"
+          },
+          {
+            "speaker": "woman",
+            "text": "Let's just say I spent most of it watching the clock."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She arrived late to the lecture."
+        },
+        {
+          "key": "B",
+          "text": "She enjoyed the lecture a great deal."
+        },
+        {
+          "key": "C",
+          "text": "The lecture was boring to her."
+        },
+        {
+          "key": "D",
+          "text": "She lost her watch during class."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"Let's just say I spent most of it watching the clock\" adalah cara halus mengatakan kuliahnya membosankan sehingga ia terus menunggu waktu selesai. Opsi 'enjoyed' berlawanan, 'arrived late' dan 'lost her watch' hanya memakai kata terkait waktu (clock/watch). **Tips:** jawaban tidak langsung (\"Let's just say...\") biasanya menyiratkan penilaian negatif."
+    },
+    {
+      "id": "toefl-listen-p1-004",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Could you lend me your notes from Monday's class?"
+          },
+          {
+            "speaker": "man",
+            "text": "I would, but I left my notebook at the library."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He did not attend Monday's class."
+        },
+        {
+          "key": "B",
+          "text": "He will buy her a new notebook."
+        },
+        {
+          "key": "C",
+          "text": "He wants to study with her at the library tonight."
+        },
+        {
+          "key": "D",
+          "text": "He cannot give her the notes right now."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Pria berkata \"I would, but I left my notebook at the library\": ia mau, tetapi catatannya tertinggal sehingga belum bisa meminjamkan saat ini. Ia tidak mengatakan absen, tidak menawarkan membeli buku, dan perpustakaan hanya tempat bukunya tertinggal. **Tips:** \"I would, but...\" adalah penolakan sopan; alasannya ada setelah *but*."
+    },
+    {
+      "id": "toefl-listen-p1-005",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I heard you won the research scholarship."
+          },
+          {
+            "speaker": "woman",
+            "text": "I'm still waiting to hear. The committee hasn't announced anything yet."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She declined the scholarship."
+        },
+        {
+          "key": "B",
+          "text": "The result has not been made public."
+        },
+        {
+          "key": "C",
+          "text": "She lost the competition."
+        },
+        {
+          "key": "D",
+          "text": "She is unhappy with how the committee treated her."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"The committee hasn't announced anything yet\" berarti hasilnya belum diumumkan, jadi kabar pria hanya desas-desus. Menolak beasiswa atau kalah tidak disebut, dan ia tidak mengeluh soal panitia. **Tips:** kata 'yet' menandakan sesuatu belum terjadi tetapi diharapkan."
+    },
+    {
+      "id": "toefl-listen-p1-006",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Is that your final draft?"
+          },
+          {
+            "speaker": "man",
+            "text": "Hardly. I haven't even started the conclusion."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "His paper is still unfinished."
+        },
+        {
+          "key": "B",
+          "text": "His paper is ready to submit."
+        },
+        {
+          "key": "C",
+          "text": "He wrote only the conclusion."
+        },
+        {
+          "key": "D",
+          "text": "He plans to rewrite the whole paper."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"Hardly\" di sini berarti 'sama sekali bukan', dan ia menambahkan belum menulis kesimpulan, sehingga makalah belum selesai. Opsi 'ready to submit' berlawanan; hanya kesimpulan yang belum ditulis, bukan satu-satunya yang ditulis. **Tips:** *Hardly* dalam jawaban pendek sering berarti penyangkalan, bukan 'hampir tidak'."
+    },
+    {
+      "id": "toefl-listen-p1-007",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Do you think Professor Garcia will extend the deadline?"
+          },
+          {
+            "speaker": "woman",
+            "text": "She has never made an exception before."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Professor Garcia has recently changed her late policy."
+        },
+        {
+          "key": "B",
+          "text": "The deadline was already extended."
+        },
+        {
+          "key": "C",
+          "text": "The man should ask someone else."
+        },
+        {
+          "key": "D",
+          "text": "The deadline will probably stay the same."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"She has never made an exception before\" menyiratkan profesor tidak akan memperpanjang tenggat kali ini juga. Opsi 'changed her policy' bertentangan dengan 'never'; perpanjangan belum terjadi; saran bertanya ke orang lain tidak muncul. **Tips:** pengalaman masa lalu (\"never... before\") dipakai untuk memprediksi hasil sekarang."
+    },
+    {
+      "id": "toefl-listen-p1-008",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man suggest the woman do?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "The printer on the second floor is out of order again."
+          },
+          {
+            "speaker": "man",
+            "text": "Why don't you try the one in the library across the quad?"
+          }
+        ],
+        "questionSpoken": "What does the man suggest the woman do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Report the broken printer."
+        },
+        {
+          "key": "B",
+          "text": "Wait until the printer is repaired."
+        },
+        {
+          "key": "C",
+          "text": "Use a printer in another building."
+        },
+        {
+          "key": "D",
+          "text": "Print her work at home."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"Why don't you try the one in the library across the quad?\" adalah saran memakai printer di perpustakaan di seberang halaman, yaitu gedung lain. Melaporkan kerusakan, menunggu perbaikan, atau mencetak di rumah tidak disarankan. **Tips:** \"Why don't you...?\" = saran, jadi jawabannya tindakan setelah frasa itu."
+    },
+    {
+      "id": "toefl-listen-p1-009",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I'm thinking about dropping chemistry."
+          },
+          {
+            "speaker": "woman",
+            "text": "You can't be serious. You got the highest score on the midterm!"
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He is already failing the course."
+        },
+        {
+          "key": "B",
+          "text": "She wants to take chemistry with him."
+        },
+        {
+          "key": "C",
+          "text": "He should reconsider his decision."
+        },
+        {
+          "key": "D",
+          "text": "She earned the highest score."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Wanita berkata \"You can't be serious\" lalu menyebut nilai tertinggi pria di ujian tengah semester: ia menyarankan pria memikirkan ulang keputusannya. Nilai tertinggi adalah milik pria, bukan wanita, sehingga ia tidak sedang gagal. Wanita juga tidak mengajak mengambil kelas bersama. **Tips:** perhatikan siapa yang punya 'highest score' sebelum memilih opsi yang memindahkan subjek."
+    },
+    {
+      "id": "toefl-listen-p1-010",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Would you mind if I opened the window?"
+          },
+          {
+            "speaker": "man",
+            "text": "Go ahead. It's a bit stuffy in here."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He wants the window kept closed."
+        },
+        {
+          "key": "B",
+          "text": "He feels the room is too cold."
+        },
+        {
+          "key": "C",
+          "text": "He will open the window himself after the class."
+        },
+        {
+          "key": "D",
+          "text": "He agrees the room needs fresh air."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Go ahead\" adalah izin, dan \"stuffy\" berarti pengap, jadi ia setuju ruangan butuh udara segar. Menolak atau merasa dingin bertentangan, dan ia tidak berencana membukanya sendiri. **Tips:** \"Would you mind if...\" dijawab \"Go ahead\" berarti boleh, bukan menolak."
+    },
+    {
+      "id": "toefl-listen-p1-011",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I can't believe how many people showed up at the career fair."
+          },
+          {
+            "speaker": "woman",
+            "text": "You can say that again. I could barely move."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She agrees the fair was very crowded."
+        },
+        {
+          "key": "B",
+          "text": "She did not attend the fair."
+        },
+        {
+          "key": "C",
+          "text": "She wants to say something else."
+        },
+        {
+          "key": "D",
+          "text": "She found the fair empty."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Idiom \"You can say that again\" berarti 'benar sekali, saya setuju', dan \"I could barely move\" menegaskan betapa ramainya. Opsi 'wants to say something else' menafsirkan idiom secara harfiah; 'empty' bertentangan. **Tips:** hafalkan idiom persetujuan: *you can say that again, tell me about it, no kidding*."
+    },
+    {
+      "id": "toefl-listen-p1-012",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Are you taking biology with Dr. Chen next semester?"
+          },
+          {
+            "speaker": "man",
+            "text": "If I can get a seat. That class fills up in no time."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He dislikes Dr. Chen's teaching style and workload."
+        },
+        {
+          "key": "B",
+          "text": "Registering for the class may be difficult."
+        },
+        {
+          "key": "C",
+          "text": "The class is held at night."
+        },
+        {
+          "key": "D",
+          "text": "He has already registered."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"If I can get a seat\" dan \"fills up in no time\" menyiratkan kelasnya cepat penuh sehingga mendaftar bisa sulit. Ia tidak menilai pengajarnya, tidak menyebut jam kelas, dan belum tentu sudah terdaftar karena kata 'if'. **Tips:** kata *if* menandakan ketidakpastian; waspadai opsi yang menganggapnya sudah pasti."
+    },
+    {
+      "id": "toefl-listen-p1-013",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Did you ever get your bike fixed?"
+          },
+          {
+            "speaker": "woman",
+            "text": "I'm taking it to the shop as soon as I get paid on Friday."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She repaired the bike herself."
+        },
+        {
+          "key": "B",
+          "text": "She sold the bike on Friday."
+        },
+        {
+          "key": "C",
+          "text": "She works at the bike shop on weekends and Fridays."
+        },
+        {
+          "key": "D",
+          "text": "She will have it repaired after payday."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"As soon as I get paid on Friday\" berarti sepedanya akan diperbaiki setelah ia menerima gaji. Ia belum memperbaikinya, tidak menjualnya, dan 'shop' hanyalah tujuan servis, bukan tempat kerjanya. **Tips:** 'as soon as' menunjukkan urutan waktu: tindakan kedua baru terjadi setelah yang pertama."
+    },
+    {
+      "id": "toefl-listen-p1-014",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I'm heading to the bookstore. Do you need anything?"
+          },
+          {
+            "speaker": "man",
+            "text": "Now that you mention it, I'm almost out of notebooks."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He plans to go to the bookstore with her."
+        },
+        {
+          "key": "B",
+          "text": "He wants to return his notebooks."
+        },
+        {
+          "key": "C",
+          "text": "He would like her to buy some notebooks."
+        },
+        {
+          "key": "D",
+          "text": "He has too many notebooks."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"Now that you mention it, I'm almost out of notebooks\" adalah cara tidak langsung meminta wanita membelikan buku catatan. Ia tidak mengajak ikut, tidak mengembalikan buku, dan stok miliknya justru hampir habis. **Tips:** jawaban atas tawaran bantuan hampir selalu merupakan permintaan terselubung."
+    },
+    {
+      "id": "toefl-listen-p1-015",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Did the lab results come out the way you expected?"
+          },
+          {
+            "speaker": "woman",
+            "text": "They couldn't have been better."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The results were disappointing."
+        },
+        {
+          "key": "B",
+          "text": "The results were excellent."
+        },
+        {
+          "key": "C",
+          "text": "The experiment must be repeated."
+        },
+        {
+          "key": "D",
+          "text": "She expected worse results."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"Couldn't have been better\" berarti hasilnya sangat bagus, tidak mungkin lebih baik lagi. Opsi 'disappointing' menafsirkan kebalikannya; mengulang percobaan dan 'expected worse' tidak didukung. **Tips:** *couldn't have been better/worse* adalah bentuk negatif yang bermakna superlatif positif/negatif."
+    },
+    {
+      "id": "toefl-listen-p1-016",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I didn't think the movie would be so long."
+          },
+          {
+            "speaker": "man",
+            "text": "Neither did I. I missed the last bus home because of it."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He had trouble getting home after the movie."
+        },
+        {
+          "key": "B",
+          "text": "He liked the movie very much."
+        },
+        {
+          "key": "C",
+          "text": "He thought the film was short."
+        },
+        {
+          "key": "D",
+          "text": "He drove the woman home."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"Neither did I\" menyatakan ia juga tak menyangka filmnya panjang, dan \"I missed the last bus home\" menunjukkan ia kesulitan pulang. Pria tidak menyukai filmnya dan tidak mengantar wanita. **Tips:** \"Neither did I\" = saya juga tidak; gabungkan dengan kalimat tambahannya untuk menyimpulkan akibatnya."
+    },
+    {
+      "id": "toefl-listen-p1-017",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What will the speakers probably do?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Why don't we split the cost of the textbook?"
+          },
+          {
+            "speaker": "woman",
+            "text": "Good idea. We only need it for one semester anyway."
+          }
+        ],
+        "questionSpoken": "What will the speakers probably do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Share the purchase of one book."
+        },
+        {
+          "key": "B",
+          "text": "Buy separate copies of the book."
+        },
+        {
+          "key": "C",
+          "text": "Borrow the book from the library."
+        },
+        {
+          "key": "D",
+          "text": "Take the class in a later semester."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"Split the cost\" disetujui wanita (\"Good idea\"), sehingga mereka akan patungan membeli satu buku. Membeli dua buku, meminjam di perpustakaan, atau menunda kelas bertentangan dengan 'split the cost'. **Tips:** *split the cost* = patungan; ini frasa yang sering muncul dalam percakapan mahasiswa."
+    },
+    {
+      "id": "toefl-listen-p1-018",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "My roommate's alarm goes off at five every morning."
+          },
+          {
+            "speaker": "man",
+            "text": "No wonder you look so tired."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He also wakes up at five."
+        },
+        {
+          "key": "B",
+          "text": "The alarm explains why she seems tired."
+        },
+        {
+          "key": "C",
+          "text": "He thinks she should buy an alarm clock."
+        },
+        {
+          "key": "D",
+          "text": "She looks well rested."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"No wonder...\" berarti 'pantas saja', jadi alarm teman sekamar menjelaskan mengapa wanita tampak lelah. Pria tidak berbicara tentang dirinya, tidak menyarankan membeli jam, dan tidak mengatakan ia segar. **Tips:** *no wonder* menghubungkan sebab (kalimat sebelumnya) dengan akibat yang sudah terlihat."
+    },
+    {
+      "id": "toefl-listen-p1-019",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Are you going to apply for the research assistant position?"
+          },
+          {
+            "speaker": "woman",
+            "text": "I'd be crazy not to."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She thinks the job is crazy."
+        },
+        {
+          "key": "B",
+          "text": "She is unsure about applying."
+        },
+        {
+          "key": "C",
+          "text": "She will definitely apply."
+        },
+        {
+          "key": "D",
+          "text": "She already has the position."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"I'd be crazy not to\" berarti 'saya gila kalau tidak melamar', yakni ia pasti akan melamar. Opsi 'unsure' bertentangan, dan ia belum memegang posisinya. **Tips:** pernyataan negatif seperti *I'd be crazy not to* bermakna positif kuat."
+    },
+    {
+      "id": "toefl-listen-p1-020",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man suggest?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I just realized I left my ID card in the lab."
+          },
+          {
+            "speaker": "man",
+            "text": "You'd better go back before they lock up."
+          }
+        ],
+        "questionSpoken": "What does the man suggest?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Asking for a new ID card."
+        },
+        {
+          "key": "B",
+          "text": "Leaving the card there overnight."
+        },
+        {
+          "key": "C",
+          "text": "Locking the lab door."
+        },
+        {
+          "key": "D",
+          "text": "Returning to the lab right away."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"You'd better go back before they lock up\" adalah saran kembali ke laboratorium sebelum dikunci. Meminta kartu baru atau membiarkannya semalaman tidak disarankan, dan 'lock up' dilakukan petugas, bukan wanita. **Tips:** *had better* = sebaiknya (nada mendesak)."
+    },
+    {
+      "id": "toefl-listen-p1-021",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "The advisor says I need two more courses to graduate."
+          },
+          {
+            "speaker": "woman",
+            "text": "Count yourself lucky. I still need four."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She will graduate before the man."
+        },
+        {
+          "key": "B",
+          "text": "She wants to count the man's courses."
+        },
+        {
+          "key": "C",
+          "text": "She has more courses left than the man."
+        },
+        {
+          "key": "D",
+          "text": "She needs exactly two more courses."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"Count yourself lucky. I still need four\" berarti ia butuh empat mata kuliah lagi, lebih banyak daripada pria yang butuh dua. Karena itu ia tidak lulus lebih dulu, dan 'count' adalah bagian idiom bukan perintah menghitung. **Tips:** bandingkan angka kedua pembicara sebelum membaca opsi."
+    },
+    {
+      "id": "toefl-listen-p1-022",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Do you want to practice our presentation now?"
+          },
+          {
+            "speaker": "man",
+            "text": "Give me a minute. I haven't had a bite since breakfast."
+          }
+        ],
+        "questionSpoken": "What does the man mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He has just finished breakfast."
+        },
+        {
+          "key": "B",
+          "text": "He wants to skip the presentation."
+        },
+        {
+          "key": "C",
+          "text": "He will bite into an apple."
+        },
+        {
+          "key": "D",
+          "text": "He needs to eat before practicing."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Haven't had a bite since breakfast\" berarti belum makan apa pun sejak sarapan, jadi ia ingin makan dulu. Ia tidak baru sarapan dan tidak berniat melewatkan presentasi; 'bite' dipakai sebagai 'sedikit makanan', bukan menggigit. **Tips:** waspadai kata benda umum (bite) yang punya arti idiomatik."
+    },
+    {
+      "id": "toefl-listen-p1-023",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I thought you were allergic to cats."
+          },
+          {
+            "speaker": "woman",
+            "text": "I am, which is why I'm only staying a few minutes."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She will not stay long."
+        },
+        {
+          "key": "B",
+          "text": "She wants to adopt a cat."
+        },
+        {
+          "key": "C",
+          "text": "She is not allergic any more."
+        },
+        {
+          "key": "D",
+          "text": "She plans to stay all evening."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"I'm only staying a few minutes\" menyiratkan ia singkat berkunjung karena alergi kucing. Opsi adopsi, 'not allergic', dan menginap semalaman bertentangan. **Tips:** kalimat setelah 'which is why' adalah akibat; ia kunci kesimpulan."
+    },
+    {
+      "id": "toefl-listen-p1-024",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Professor Walker looked upset after class."
+          },
+          {
+            "speaker": "man",
+            "text": "Half the students hadn't done the reading."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The professor was upset about the length of the reading."
+        },
+        {
+          "key": "B",
+          "text": "The professor was upset about unprepared students."
+        },
+        {
+          "key": "C",
+          "text": "He did not do the reading himself."
+        },
+        {
+          "key": "D",
+          "text": "The class was cancelled."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Pria menyebut separuh mahasiswa belum membaca bacaan, yang menjadi alasan profesor kesal. Profesor tidak kesal pada bacaannya, pria tidak mengaku belum membaca, dan kelas tidak dibatalkan. **Tips:** pembicara kedua sering memberi alasan; bedakan 'kesal pada X' dan 'kesal karena orang tidak mengerjakan X'."
+    },
+    {
+      "id": "toefl-listen-p1-025",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman mean?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Is the exam going to cover the whole book?"
+          },
+          {
+            "speaker": "woman",
+            "text": "Only the first six chapters, thank goodness."
+          }
+        ],
+        "questionSpoken": "What does the woman mean?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She has read the whole book."
+        },
+        {
+          "key": "B",
+          "text": "She is relieved the exam is limited."
+        },
+        {
+          "key": "C",
+          "text": "She dislikes the first six chapters."
+        },
+        {
+          "key": "D",
+          "text": "She is worried about the exam."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"Only the first six chapters, thank goodness\" mengungkapkan lega karena cakupan ujian terbatas. Ia tidak berkata sudah membaca seluruh buku, tidak mengkritik bab tertentu, dan 'thank goodness' justru menandakan lega, bukan cemas. **Tips:** *thank goodness* = ungkapan lega."
+    },
+    {
+      "id": "toefl-listen-p1-026",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I'd like to join the hiking club, but I've never been on a long hike."
+          },
+          {
+            "speaker": "man",
+            "text": "Neither had most of the members when they started."
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "She should hike alone first."
+        },
+        {
+          "key": "B",
+          "text": "Most members are expert hikers."
+        },
+        {
+          "key": "C",
+          "text": "The club only accepts beginners."
+        },
+        {
+          "key": "D",
+          "text": "She need not worry about being inexperienced."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Neither had most of the members when they started\" berarti sebagian besar anggota juga pemula pada awalnya, jadi kurangnya pengalaman tidak masalah. Menyuruh berlatih sendiri tidak disebut, 'expert hikers' bertentangan, dan klub tidak dikatakan hanya menerima pemula. **Tips:** pola 'Neither had...' menyamakan kondisi dua pihak; simpulkan pesan menenangkannya."
+    },
+    {
+      "id": "toefl-listen-p1-027",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman suggest?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "Do you know where I can find a cheap used laptop?"
+          },
+          {
+            "speaker": "woman",
+            "text": "My cousin just upgraded. He might sell his old one."
+          }
+        ],
+        "questionSpoken": "What does the woman suggest?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Asking her cousin about his laptop."
+        },
+        {
+          "key": "B",
+          "text": "Buying a brand-new laptop."
+        },
+        {
+          "key": "C",
+          "text": "Upgrading the man's laptop."
+        },
+        {
+          "key": "D",
+          "text": "Selling her laptop to the man."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"He might sell his old one\" menyiratkan pria sebaiknya menanyakan laptop lama sepupunya. Laptop baru bertentangan dengan 'cheap used', yang di-upgrade adalah laptop sepupu, bukan miliknya, dan ia tidak menawarkan laptop sendiri. **Tips:** kata 'might' memberi saran halus, bukan kepastian."
+    },
+    {
+      "id": "toefl-listen-p1-028",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "I'm surprised the museum was so empty today."
+          },
+          {
+            "speaker": "man",
+            "text": "It's the middle of exam week. Who has time?"
+          }
+        ],
+        "questionSpoken": "What does the man imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The museum is usually crowded."
+        },
+        {
+          "key": "B",
+          "text": "Students are too busy studying to visit."
+        },
+        {
+          "key": "C",
+          "text": "The museum is closed during the whole exam week."
+        },
+        {
+          "key": "D",
+          "text": "He has plenty of free time."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Pertanyaan retoris \"Who has time?\" pada \"middle of exam week\" berarti mahasiswa terlalu sibuk belajar. Museumnya tidak ditutup, dan 'plenty of free time' berlawanan. **Tips:** pertanyaan retoris sering berarti jawabannya 'tidak ada seorang pun'."
+    },
+    {
+      "id": "toefl-listen-p1-029",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the woman imply?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "man",
+            "text": "I've been meaning to return those library books."
+          },
+          {
+            "speaker": "woman",
+            "text": "They're already two weeks overdue, so you might want to hurry before the fines add up."
+          }
+        ],
+        "questionSpoken": "What does the woman imply?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The books are not due yet."
+        },
+        {
+          "key": "B",
+          "text": "He should keep the books longer."
+        },
+        {
+          "key": "C",
+          "text": "The library is closing soon."
+        },
+        {
+          "key": "D",
+          "text": "He may have to pay a fine."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Two weeks overdue\" berarti terlambat dua minggu, sehingga pria mungkin harus membayar denda dan sebaiknya segera mengembalikan. Opsi 'not due yet' dan 'keep longer' bertentangan; perpustakaan tutup tidak disebut. **Tips:** kata *overdue* hampir selalu berkaitan dengan denda."
+    },
+    {
+      "id": "toefl-listen-p1-030",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "short-dialog",
+      "part": "A",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "stem": "What does the man imply about the CV?",
+      "audio": {
+        "script": [
+          {
+            "speaker": "woman",
+            "text": "Did you get a chance to look at my CV?"
+          },
+          {
+            "speaker": "man",
+            "text": "I only skimmed it, but the layout could use some work."
+          }
+        ],
+        "questionSpoken": "What does the man imply about the CV?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "It contains many spelling errors."
+        },
+        {
+          "key": "B",
+          "text": "It was written very well."
+        },
+        {
+          "key": "C",
+          "text": "Its design should be improved."
+        },
+        {
+          "key": "D",
+          "text": "He read it carefully."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** \"The layout could use some work\" berarti tata letak perlu diperbaiki. Pria hanya 'skimmed' (membaca sekilas), jadi ia tidak membaca dengan teliti, dan ia tidak menyebut salah ketik atau menilainya sangat baik. **Tips:** *could use some work* = perlu perbaikan, kritik halus."
+    },
+    {
+      "id": "toefl-listen-p1-101",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-001",
+      "stem": "What is the main purpose of the woman's visit?",
+      "audio": {
+        "questionSpoken": "What is the main purpose of the woman's visit?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "To ask for an extension on her paper."
+        },
+        {
+          "key": "B",
+          "text": "To discuss a topic for her research project."
+        },
+        {
+          "key": "C",
+          "text": "To borrow equipment from the ecology department office."
+        },
+        {
+          "key": "D",
+          "text": "To drop the ecology class."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Wanita membuka dengan \"I wanted to talk about the research project\" dan membahas topiknya sepanjang percakapan. Perpanjangan waktu dan keluar kelas tidak disebut; alat hanya dibahas belakangan. **Tips:** tujuan utama biasanya muncul di 1-2 kalimat pertama mahasiswa. Pilih yang mencakup seluruh percakapan, bukan satu detail."
+    },
+    {
+      "id": "toefl-listen-p1-102",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-001",
+      "stem": "Why is the professor concerned about the woman's original idea?",
+      "audio": {
+        "questionSpoken": "Why is the professor concerned about the woman's original idea?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Highway noise is difficult to measure."
+        },
+        {
+          "key": "B",
+          "text": "The birds near campus are rare."
+        },
+        {
+          "key": "C",
+          "text": "The project is too easy for an advanced ecology class."
+        },
+        {
+          "key": "D",
+          "text": "She may not have enough time to collect data."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Profesor menyebut nesting season berakhir bulan Juni sedangkan proyek jatuh tempo Mei, \"You'd have only about six weeks of useful observations\", sehingga waktu pengamatan terbatas. Alat ukur bukan masalah (tersedia), burung tidak disebut langka, dan proyeknya tidak dibilang terlalu mudah. **Tips:** kata *concern* ditandai dengan 'honestly, the timing is a concern'; catat alasan setelah kata itu."
+    },
+    {
+      "id": "toefl-listen-p1-103",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-001",
+      "stem": "What does the professor suggest the woman do?",
+      "audio": {
+        "questionSpoken": "What does the professor suggest the woman do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Study one kind of bird."
+        },
+        {
+          "key": "B",
+          "text": "Choose a completely different project."
+        },
+        {
+          "key": "C",
+          "text": "Observe birds only at night."
+        },
+        {
+          "key": "D",
+          "text": "Work with a graduate student."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"You might focus on a single species, like the robins\" adalah saran mempersempit ke satu jenis burung. Ia tidak menyuruh mengganti proyek total, robin aktif pagi hari (bukan malam), dan mahasiswa pascasarjana hanya disebut sebagai pengguna alat. **Tips:** kata kerja saran (*you could, you might*) menandai jawaban untuk soal 'suggest'."
+    },
+    {
+      "id": "toefl-listen-p1-104",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-001",
+      "stem": "What will the woman probably do next?",
+      "audio": {
+        "questionSpoken": "What will the woman probably do next?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Email an outline to the professor today."
+        },
+        {
+          "key": "B",
+          "text": "Study the robins' nesting habits in June."
+        },
+        {
+          "key": "C",
+          "text": "Reserve a sound meter."
+        },
+        {
+          "key": "D",
+          "text": "Ask a graduate student for advice."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Wanita berkata \"I'll reserve one today\" mengenai sound meter. Outline harus dikirim Jumat, bukan hari ini, dan pengamatan mulai Senin; nesting season bulan Juni justru terlalu lambat. **Tips:** soal 'next' dijawab dari rencana terakhir yang diucapkan dan perhatikan penanda waktu (today vs Friday)."
+    },
+    {
+      "id": "toefl-listen-p1-105",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-002",
+      "stem": "Why did the man go to the housing office?",
+      "audio": {
+        "questionSpoken": "Why did the man go to the housing office?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "He needs to pay the housing deposit before Friday."
+        },
+        {
+          "key": "B",
+          "text": "He wants to change roommates."
+        },
+        {
+          "key": "C",
+          "text": "His application was marked incomplete."
+        },
+        {
+          "key": "D",
+          "text": "His room in Maple Hall is noisy."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Pria berkata \"I received an email saying my housing application is incomplete\". Deposit sudah dibayar, ia tidak berencana mengganti teman sekamar, dan keributan tidak disebut. **Tips:** alasan datang biasanya diutarakan dalam kalimat pertama; jangan tertipu detail yang muncul belakangan."
+    },
+    {
+      "id": "toefl-listen-p1-106",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-002",
+      "stem": "What was missing from the man's application?",
+      "audio": {
+        "questionSpoken": "What was missing from the man's application?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "A roommate preference sheet."
+        },
+        {
+          "key": "B",
+          "text": "The deposit payment."
+        },
+        {
+          "key": "C",
+          "text": "His name on the form."
+        },
+        {
+          "key": "D",
+          "text": "A signature from his advisor."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Staf berkata \"there's no roommate preference sheet\". Formulir dan deposit sudah ada, dan tanda tangan penasihat tidak disebut. **Tips:** soal 'what was missing' dijawab dari kata *no/missing/without* dalam skrip."
+    },
+    {
+      "id": "toefl-listen-p1-107",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-002",
+      "stem": "According to the woman, what is a consequence of not submitting the sheet?",
+      "audio": {
+        "questionSpoken": "According to the woman, what is a consequence of not submitting the sheet?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The man will lose his deposit and his place in line."
+        },
+        {
+          "key": "B",
+          "text": "The man may be assigned to a different building."
+        },
+        {
+          "key": "C",
+          "text": "The man must wait until next semester."
+        },
+        {
+          "key": "D",
+          "text": "The man will be placed on a waiting list."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"You could still get a room, but it might be in a different building\" menjelaskan akibatnya. Deposit tidak hilang, ia tidak harus menunggu semester depan, dan daftar tunggu tidak disebut. **Tips:** pilih akibat yang diucapkan langsung, jangan menambah kejadian yang tidak disebut."
+    },
+    {
+      "id": "toefl-listen-p1-108",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "long-conversation",
+      "part": "B",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-b-p1-002",
+      "stem": "What will the man probably do?",
+      "audio": {
+        "questionSpoken": "What will the man probably do?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Apply to a different residence hall on the north campus."
+        },
+        {
+          "key": "B",
+          "text": "Return tomorrow at noon."
+        },
+        {
+          "key": "C",
+          "text": "Ask the woman to choose a roommate."
+        },
+        {
+          "key": "D",
+          "text": "Complete the sheet before his next class."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** Pria berkata \"I'll finish it before my next class\" setelah staf mencetak formulir. Ia ingin tetap di Maple Hall, batas waktunya besok siang (bukan jadwal ia kembali), dan tidak meminta staf memilihkan teman sekamar. **Tips:** pada soal 'will probably do', pilih rencana langsung dari kalimat penutup pembicara."
+    },
+    {
+      "id": "toefl-listen-p1-201",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-001",
+      "stem": "What is the main topic of the lecture?",
+      "audio": {
+        "questionSpoken": "What is the main topic of the lecture?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "How bees tell each other where food is."
+        },
+        {
+          "key": "B",
+          "text": "Why bees build honeycombs."
+        },
+        {
+          "key": "C",
+          "text": "How bees make nectar into honey."
+        },
+        {
+          "key": "D",
+          "text": "Why bees dislike the sun."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Dosen menyebut waggle dance sebagai bentuk komunikasi hewan yang menyampaikan arah dan jarak sumber nektar. Pembuatan sarang dan pengolahan madu tidak dibahas, dan lebah tidak dikatakan membenci matahari. **Tips:** kalimat pembuka lecture (\"I'd like to talk about...\") memuat topik utama."
+    },
+    {
+      "id": "toefl-listen-p1-202",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-001",
+      "stem": "According to the lecturer, what does the angle of the dance indicate?",
+      "audio": {
+        "questionSpoken": "According to the lecturer, what does the angle of the dance indicate?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The distance to the flowers."
+        },
+        {
+          "key": "B",
+          "text": "The direction of the food compared to the sun."
+        },
+        {
+          "key": "C",
+          "text": "The time of day when the bee left the hive to fly."
+        },
+        {
+          "key": "D",
+          "text": "The number of bees that should follow."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"The angle of the dance relative to straight up tells the other bees the direction of the flowers compared to the sun.\" Jarak ditentukan oleh lama bergoyang, bukan sudut, dan dua opsi lain tidak disebut. **Tips:** pasangkan setiap informasi dengan ciri penandanya (angle -> direction, length -> distance)."
+    },
+    {
+      "id": "toefl-listen-p1-203",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-001",
+      "stem": "Why do the bees change the angle of their dance during the day?",
+      "audio": {
+        "questionSpoken": "Why do the bees change the angle of their dance during the day?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The flowers move through the day."
+        },
+        {
+          "key": "B",
+          "text": "The hive gets warmer in the afternoon."
+        },
+        {
+          "key": "C",
+          "text": "Younger bees begin to dance."
+        },
+        {
+          "key": "D",
+          "text": "The sun changes its position."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"The bees adjust their dance during the day because the sun moves across the sky.\" Bunga berada di tempat yang sama (\"even if the flowers are in exactly the same place\"), dan suhu sarang atau lebah muda tidak disebut. **Tips:** cari kata *because* untuk soal 'why'."
+    },
+    {
+      "id": "toefl-listen-p1-204",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-001",
+      "stem": "What can be inferred about a bee that waggles for three seconds?",
+      "audio": {
+        "questionSpoken": "What can be inferred about a bee that waggles for three seconds?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Its food is directly above the hive."
+        },
+        {
+          "key": "B",
+          "text": "Its food is closer than one found after a one-second waggle."
+        },
+        {
+          "key": "C",
+          "text": "Its food is farther away than one found after a one-second waggle."
+        },
+        {
+          "key": "D",
+          "text": "It has found no food at all."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Dosen mengatakan semakin lama bergoyang, semakin jauh makanan (kira-kira satu kilometer per detik), sehingga tiga detik berarti lebih jauh daripada satu detik. 'Closer' berlawanan, arah 'directly above' berkaitan dengan sudut, bukan durasi, dan tiga detik menunjukkan ada makanan. **Tips:** soal inferensi sering mengubah informasi menjadi perbandingan; terapkan aturan angkanya."
+    },
+    {
+      "id": "toefl-listen-p1-205",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-002",
+      "stem": "What is the main purpose of the announcement?",
+      "audio": {
+        "questionSpoken": "What is the main purpose of the announcement?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "To explain a new recycling system."
+        },
+        {
+          "key": "B",
+          "text": "To ask students to buy water bottles."
+        },
+        {
+          "key": "C",
+          "text": "To introduce a new dining hall."
+        },
+        {
+          "key": "D",
+          "text": "To close several campus buildings."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** Pengumuman dibuka dengan \"changes to our campus recycling program\" dan menjelaskan sistem tiga tempat sampah. Botol minum hanya hadiah relawan, dining hall hanya lokasi relawan, dan tidak ada gedung ditutup. **Tips:** pada pengumuman, kalimat 'I have an important announcement about...' adalah kunci tujuan."
+    },
+    {
+      "id": "toefl-listen-p1-206",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-002",
+      "stem": "Why was the change made?",
+      "audio": {
+        "questionSpoken": "Why was the change made?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The old bins were too small."
+        },
+        {
+          "key": "B",
+          "text": "The center wanted to earn more money."
+        },
+        {
+          "key": "C",
+          "text": "Fewer students were recycling after the old bins were removed."
+        },
+        {
+          "key": "D",
+          "text": "Too many items were contaminated with food."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Nearly one out of every four items was contaminated with food, which means the whole load has to be thrown away.\" Ukuran tempat sampah, keuntungan, dan jumlah mahasiswa tidak dijadikan alasan. **Tips:** untuk alasan, cari frasa sebab seperti *reported that*, *because*, *which means*."
+    },
+    {
+      "id": "toefl-listen-p1-207",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-002",
+      "stem": "According to the speaker, what will students find above each bin?",
+      "audio": {
+        "questionSpoken": "According to the speaker, what will students find above each bin?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "A sign-up sheet."
+        },
+        {
+          "key": "B",
+          "text": "A colorful guide."
+        },
+        {
+          "key": "C",
+          "text": "A free water bottle."
+        },
+        {
+          "key": "D",
+          "text": "A volunteer."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** \"The office will place a brightly colored guide above every bin.\" Sign-up sheet ada di luar kantor layanan mahasiswa, botol diberikan kepada relawan, dan relawan berdiri dekat dining hall. **Tips:** pasangkan benda dengan lokasinya masing-masing; pengecoh memakai benda lain dari teks yang sama."
+    },
+    {
+      "id": "toefl-listen-p1-208",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-002",
+      "stem": "What can be inferred about the new bins?",
+      "audio": {
+        "questionSpoken": "What can be inferred about the new bins?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Food scraps are collected in all of them."
+        },
+        {
+          "key": "B",
+          "text": "Residence halls will keep the old system."
+        },
+        {
+          "key": "C",
+          "text": "Each bin is meant for a different kind of waste."
+        },
+        {
+          "key": "D",
+          "text": "Only paper can be recycled."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Pembicara menyebut satu tempat sampah untuk kertas dan kardus, satu untuk plastik dan logam, dan satu untuk sampah umum. Sisa makanan tidak boleh masuk daftar daur ulang, asrama juga berpindah ke sistem baru, dan yang didaur ulang tidak hanya kertas. **Tips:** soal inferensi bisa merangkum beberapa kalimat; periksa tiap opsi terhadap seluruh teks."
+    },
+    {
+      "id": "toefl-listen-p1-209",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-003",
+      "stem": "What problem does the lecture mainly discuss?",
+      "audio": {
+        "questionSpoken": "What problem does the lecture mainly discuss?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The speed of early trains."
+        },
+        {
+          "key": "B",
+          "text": "The confusion caused by many local times."
+        },
+        {
+          "key": "C",
+          "text": "Disagreements about clocks made of metal."
+        },
+        {
+          "key": "D",
+          "text": "The cost of building railroads."
+        }
+      ],
+      "answer": "B",
+      "explanation": "**Jawaban: B.** Dosen menjelaskan setiap kota memakai waktu sendiri sehingga jadwal kereta membingungkan. Kecepatan kereta dan biaya rel tidak dibahas, dan 'clocks made of metal' tidak disebut. **Tips:** gagasan utama merangkum seluruh talk; opsi yang hanya memuat satu detail biasanya salah."
+    },
+    {
+      "id": "toefl-listen-p1-210",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-003",
+      "stem": "Why did most people before the railroads not care about local times?",
+      "audio": {
+        "questionSpoken": "Why did most people before the railroads not care about local times?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "Travel was slow."
+        },
+        {
+          "key": "B",
+          "text": "Everyone owned a clock."
+        },
+        {
+          "key": "C",
+          "text": "Towns used the same time."
+        },
+        {
+          "key": "D",
+          "text": "Trains ran only at noon."
+        }
+      ],
+      "answer": "A",
+      "explanation": "**Jawaban: A.** \"For most people this didn't matter because travel was slow.\" Kota memakai waktu berbeda, bukan sama, dan tidak ada pernyataan semua orang punya jam atau kereta hanya jalan siang hari. **Tips:** kata *because* langsung memberi alasan."
+    },
+    {
+      "id": "toefl-listen-p1-211",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-003",
+      "stem": "According to the lecturer, who first created standard time?",
+      "audio": {
+        "questionSpoken": "According to the lecturer, who first created standard time?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "The national government."
+        },
+        {
+          "key": "B",
+          "text": "A group of scientists."
+        },
+        {
+          "key": "C",
+          "text": "Local town councils."
+        },
+        {
+          "key": "D",
+          "text": "Railroad companies."
+        }
+      ],
+      "answer": "D",
+      "explanation": "**Jawaban: D.** \"Standard time was created by private companies,\" yaitu perusahaan kereta, dan menjadi hukum nasional baru pada 1918. Pemerintah tidak memerintahkannya pada awalnya; ilmuwan dan dewan kota tidak disebut. **Tips:** bedakan siapa yang *menciptakan* dan siapa yang *mengesahkan* belakangan."
+    },
+    {
+      "id": "toefl-listen-p1-212",
+      "exam": "toefl",
+      "section": "listening",
+      "subtopic": "talk",
+      "part": "C",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-listen-c-p1-003",
+      "stem": "What can be inferred about the people who objected to standard time?",
+      "audio": {
+        "questionSpoken": "What can be inferred about the people who objected to standard time?"
+      },
+      "options": [
+        {
+          "key": "A",
+          "text": "They worked for the railroads and wanted higher wages."
+        },
+        {
+          "key": "B",
+          "text": "They wanted more time zones."
+        },
+        {
+          "key": "C",
+          "text": "They thought natural time was more appropriate."
+        },
+        {
+          "key": "D",
+          "text": "They had never seen a train."
+        }
+      ],
+      "answer": "C",
+      "explanation": "**Jawaban: C.** Mereka merasa \"the sun, and not a railroad schedule, should decide what time it is\", yaitu waktu alami lebih tepat. Mereka tidak bekerja di perusahaan kereta, tidak meminta lebih banyak zona waktu, dan tidak disebut belum pernah melihat kereta. **Tips:** untuk soal sikap pihak tertentu, cari kalimat 'They felt that...'."
+    }
+  ],
+  "passages": [
+    {
+      "id": "toefl-listen-b-p1-001",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "B",
+      "title": "Choosing a Research Project",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to a conversation between a student and her professor."
+        },
+        {
+          "speaker": "woman",
+          "text": "Professor Hayes, do you have a few minutes? I wanted to talk about the research project for your ecology class."
+        },
+        {
+          "speaker": "man",
+          "text": "Of course, Maria. Come in. Have you settled on a topic?"
+        },
+        {
+          "speaker": "woman",
+          "text": "Not exactly. I was thinking of studying how noise from the highway affects the birds near campus, but I'm not sure I can collect enough data in one semester."
+        },
+        {
+          "speaker": "man",
+          "text": "That's an interesting idea, and honestly, the timing is a concern. Bird nesting season ends in June, and your project is due in May. You'd have only about six weeks of useful observations."
+        },
+        {
+          "speaker": "woman",
+          "text": "I hadn't thought about the nesting season. What would you suggest instead?"
+        },
+        {
+          "speaker": "man",
+          "text": "You could narrow the question. Rather than studying all the birds, you might focus on a single species, like the robins. They are easy to spot and they're active in the early morning."
+        },
+        {
+          "speaker": "woman",
+          "text": "That makes sense. But would I still need special equipment to measure the noise?"
+        },
+        {
+          "speaker": "man",
+          "text": "Just a sound meter. The department has two, and you can sign one out at the front desk. Just be sure to reserve it a week ahead because the graduate students use them a lot."
+        },
+        {
+          "speaker": "woman",
+          "text": "Great. Then I'll reserve one today and start observing the robins on Monday."
+        },
+        {
+          "speaker": "man",
+          "text": "Good. Send me a short outline by Friday, and we'll go over it together."
+        }
+      ],
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-listen-b-p1-002",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "B",
+      "title": "A Housing Problem",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to a conversation between a student and a worker at the housing office."
+        },
+        {
+          "speaker": "man",
+          "text": "Hi. I received an email saying my housing application is incomplete, and I'm not sure what's missing."
+        },
+        {
+          "speaker": "woman",
+          "text": "Let me look it up. Name, please?"
+        },
+        {
+          "speaker": "man",
+          "text": "Daniel Ortiz. I applied for a room in Maple Hall."
+        },
+        {
+          "speaker": "woman",
+          "text": "I see it. You filled out the form and paid the deposit, but there's no roommate preference sheet."
+        },
+        {
+          "speaker": "man",
+          "text": "I thought that was optional. The website only listed it under additional information."
+        },
+        {
+          "speaker": "woman",
+          "text": "That confuses a lot of students. It's optional if you want a random assignment, but then the system gives priority to students who submitted one."
+        },
+        {
+          "speaker": "man",
+          "text": "So if I don't turn it in, I might not get Maple Hall?"
+        },
+        {
+          "speaker": "woman",
+          "text": "It's possible. Maple Hall is popular because of the quiet floors. You could still get a room, but it might be in a different building."
+        },
+        {
+          "speaker": "man",
+          "text": "I'd really prefer Maple Hall. Can I fill out the sheet now?"
+        },
+        {
+          "speaker": "woman",
+          "text": "Yes, and you can do it right here. The deadline is tomorrow at noon, so you're fine. I'll print one for you."
+        },
+        {
+          "speaker": "man",
+          "text": "Thanks. I'll finish it before my next class."
+        }
+      ],
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-listen-c-p1-001",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "C",
+      "title": "How Honeybees Communicate",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to part of a lecture in a biology class."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Today I'd like to talk about one of the most remarkable forms of animal communication, the waggle dance of honeybees. When a worker bee finds a good source of nectar, she returns to the hive and performs a short dance on the vertical surface of the honeycomb. Other bees gather around her and follow her movements very closely. The dance contains two key pieces of information. First, the angle of the dance relative to straight up tells the other bees the direction of the flowers compared to the sun. If the bee waggles straight up, the food lies directly toward the sun. If she waggles to the right of vertical, the food lies to the right of the sun. Second, the length of the waggling part tells the distance. The longer the bee waggles, the farther away the food is. In fact, researchers estimate that each second of waggling means roughly one kilometer. Interestingly, the bees adjust their dance during the day because the sun moves across the sky. A bee that dances at noon will change the angle in the afternoon, even if the flowers are in exactly the same place. The scientist who first decoded this system, Karl von Frisch, won a Nobel Prize in nineteen seventy-three for his discovery. For your next class, please read the chapter on insect behavior and think about how this system compares to human language."
+        }
+      ],
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-listen-c-p1-002",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "C",
+      "title": "Changes to Campus Recycling",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to an announcement made by a campus official."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Good afternoon, everyone. Before we begin today's session, I have an important announcement from the sustainability office about changes to our campus recycling program. Beginning next Monday, all residence halls and academic buildings will switch to a new three-bin system. In the past, we had separate bins only for paper and for everything else. From now on, there will be one bin for paper and cardboard, one for plastic and metal containers, and one for general waste. Food scraps will no longer go in the recycling bin. We made this change because our recycling center reported that nearly one out of every four items was contaminated with food, which means the whole load has to be thrown away. To help you adjust, the office will place a brightly colored guide above every bin showing exactly what belongs where. Student volunteers will also stand near the main dining hall during the first week to answer questions. If you'd like to volunteer, there is a sign-up sheet outside the student services office, and each volunteer will receive a free reusable water bottle. I'd also like to remind everyone that drinks should be emptied before the cup is placed in the bin. Thank you for helping us reduce waste on our campus."
+        }
+      ],
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-listen-c-p1-003",
+      "exam": "toefl",
+      "section": "listening",
+      "part": "C",
+      "title": "Standard Time",
+      "script": [
+        {
+          "speaker": "narrator",
+          "text": "Listen to part of a lecture in a history class."
+        },
+        {
+          "speaker": "narrator",
+          "text": "Today we'll look at a problem that seems strange to us now: before the late nineteenth century, there was no standard time. Each town set its clocks by the sun, so noon in one city could be several minutes different from noon in the next. For most people this didn't matter because travel was slow. But the railroads changed everything. A train traveling from one city to another passed through dozens of local times, and passengers and dispatchers had constant trouble reading schedules. In the eighteen eighties, some railroad companies were using more than fifty different times across North America. Accidents sometimes happened because two trains believed they were on different schedules. To solve this, railroad managers proposed dividing the continent into time zones, so that every town within a zone would use the same time. On November eighteenth, eighteen eighty-three, the railroads put the plan into effect, and many cities followed. Notice that the government did not order this change at first. Standard time was created by private companies, and it became national law only in nineteen eighteen. Some people objected strongly. They felt that the sun, and not a railroad schedule, should decide what time it is. Still, the benefits of a shared system were hard to ignore. In our next session, we'll discuss how standard time affected daily life."
+        }
+      ],
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    }
+  ]
+}
