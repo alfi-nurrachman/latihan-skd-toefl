@@ -74,6 +74,33 @@ describe('SKD TKP content', () => {
   });
 });
 
+describe('SKD TIU content', () => {
+  const pkgDist: Record<string, number> = {
+    silogisme: 4, 'penalaran-induktif': 4, analitis: 4, berhitung: 4, deret: 4,
+    perbandingan: 3, 'soal-cerita': 3, 'figural-serial': 3, 'figural-analogi': 3, 'figural-matriks': 3,
+  };
+  it('package 1 has 35 TIU questions', () => {
+    expect(packageQuestions('skd', 1).filter((q) => q.section === 'tiu')).toHaveLength(35);
+  });
+  for (const st of SUBTOPICS.tiu) {
+    it(`TIU ${st.id}: package 1 has ${pkgDist[st.id]} questions and practice has >= 3`, () => {
+      const pkg = packageQuestions('skd', 1).filter((q) => q.section === 'tiu' && q.subtopic === st.id);
+      expect(pkg).toHaveLength(pkgDist[st.id]);
+      const prac = practiceQuestions('skd', 'tiu', st.id);
+      expect(prac.length).toBeGreaterThanOrEqual(3);
+      expect(prac.every((q) => q.pool === 'practice' && !q.draft)).toBe(true);
+    });
+  }
+  it('figural questions use SVG options', () => {
+    const figs = allQuestions().filter((q) => q.section === 'tiu' && q.subtopic.startsWith('figural') && !q.draft);
+    expect(figs.length).toBeGreaterThanOrEqual(18);
+    for (const q of figs) {
+      expect(q.options.every((o) => !!o.svg)).toBe(true);
+      expect(new Set(q.options.map((o) => o.svg)).size).toBe(5);
+    }
+  });
+});
+
 describe('Materi (ringkasan materi)', () => {
   const cases: [Exam, Section, string][] = [];
   for (const exam of Object.keys(EXAM_SECTIONS) as Exam[]) {
