@@ -4,6 +4,8 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import Settings from './pages/Settings';
 import Placeholder from './pages/Placeholder';
+import StudyExam from './pages/StudyExam';
+import StudySubtopic from './pages/StudySubtopic';
 
 export default function App() {
   return (
@@ -12,8 +14,8 @@ export default function App() {
         <Layout>
           <Routes>
             <Route path="/" element={<Home />} />
-            <Route path="/belajar/:exam" element={<Placeholder title="Belajar" />} />
-            <Route path="/belajar/:exam/:section/:subtopic" element={<Placeholder title="Belajar" />} />
+            <Route path="/belajar/:exam" element={<StudyExam />} />
+            <Route path="/belajar/:exam/:section/:subtopic" element={<StudySubtopic />} />
             <Route path="/tryout/jalan" element={<Placeholder title="Tryout berjalan" />} />
             <Route path="/tryout/:exam" element={<Placeholder title="Tryout" />} />
             <Route path="/hasil/:attemptId" element={<Placeholder title="Hasil" />} />
