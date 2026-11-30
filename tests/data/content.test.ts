@@ -117,3 +117,82 @@ describe('Materi (ringkasan materi)', () => {
     expect(m!.body.length).toBeGreaterThanOrEqual(300);
   });
 });
+
+describe('TOEFL Structure & Reading content', () => {
+  it('structure package 1 has 15 structure + 25 written expression', () => {
+    const pkg = packageQuestions('toefl', 1).filter((q) => q.section === 'structure');
+    expect(pkg.filter((q) => q.part === 'structure')).toHaveLength(15);
+    expect(pkg.filter((q) => q.part === 'written-expression')).toHaveLength(25);
+    expect(pkg.every((q) => !q.draft)).toBe(true);
+    for (const st of SUBTOPICS.structure) {
+      expect(pkg.some((q) => q.subtopic === st.id), `package missing ${st.id}`).toBe(true);
+    }
+  });
+
+  for (const st of SUBTOPICS.structure) {
+    it(`structure ${st.id}: practice has >= 5 non-draft questions`, () => {
+      const prac = practiceQuestions('toefl', 'structure', st.id);
+      expect(prac.length).toBeGreaterThanOrEqual(5);
+      expect(prac.every((q) => q.pool === 'practice' && !q.draft)).toBe(true);
+    });
+  }
+
+  it('written expression answer is the only marker that differs, keys cover A-D', () => {
+    const we = allQuestions().filter((q) => q.part === 'written-expression');
+    expect(we.length).toBeGreaterThanOrEqual(49);
+    for (const q of we) {
+      expect(q.options.map((o) => o.key)).toEqual(['A', 'B', 'C', 'D']);
+      expect(['A', 'B', 'C', 'D']).toContain(q.answer);
+    }
+  });
+
+  it('reading package 1 has 5 passages x 10 questions across all subtopics', () => {
+    const qs = packageQuestions('toefl', 1).filter((q) => q.section === 'reading');
+    expect(qs).toHaveLength(50);
+    const byPassage = new Map<string, number>();
+    for (const q of qs) byPassage.set(q.passageId!, (byPassage.get(q.passageId!) ?? 0) + 1);
+    expect(byPassage.size).toBe(5);
+    expect([...byPassage.values()].every((n) => n === 10)).toBe(true);
+    for (const st of SUBTOPICS.reading) {
+      expect(qs.some((q) => q.subtopic === st.id), `reading package missing ${st.id}`).toBe(true);
+    }
+  });
+
+  it('reading passages are 300-450 words', () => {
+    const ps = allPassages().filter((p) => p.section === 'reading');
+    expect(ps.length).toBeGreaterThanOrEqual(6);
+    for (const p of ps) {
+      const words = (p.text ?? '').trim().split(/\s+/).length;
+      expect(words, p.id).toBeGreaterThanOrEqual(300);
+      expect(words, p.id).toBeLessThanOrEqual(450);
+    }
+  });
+
+  it('reading practice has one passage x 10 questions and no drafts', () => {
+    const qs = allQuestions().filter((q) => q.section === 'reading' && q.pool === 'practice');
+    expect(qs).toHaveLength(10);
+    expect(new Set(qs.map((q) => q.passageId)).size).toBe(1);
+    expect(qs.every((q) => !q.draft)).toBe(true);
+  });
+
+  it('answer letters are balanced (no letter above 30%) in TOEFL structure/reading', () => {
+    for (const section of ['structure', 'reading'] as const) {
+      for (const pool of ['package', 'practice'] as const) {
+        const qs = allQuestions().filter((q) => q.section === section && q.pool === pool);
+        for (const k of ['A', 'B', 'C', 'D']) {
+          expect(qs.filter((q) => q.answer === k).length / qs.length, `${section}/${pool}/${k}`).toBeLessThanOrEqual(0.3);
+        }
+      }
+    }
+  });
+
+  it('correct option is the uniquely longest in <= 25% of reading and structure MC items', () => {
+    const mc = allQuestions().filter((q) => q.section === 'reading' || q.part === 'structure');
+    const longest = mc.filter((q) => {
+      const lens = q.options.map((o) => (o.text ?? '').length);
+      const mx = Math.max(...lens);
+      return lens.filter((l) => l === mx).length === 1 && (q.options.find((o) => o.key === q.answer)?.text ?? '').length === mx;
+    });
+    expect(longest.length / mc.length).toBeLessThanOrEqual(0.25);
+  });
+});

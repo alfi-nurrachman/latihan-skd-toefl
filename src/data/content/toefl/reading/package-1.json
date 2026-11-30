@@ -1,0 +1,1711 @@
+{
+  "passages": [
+    {
+      "id": "toefl-read-p-002",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "The Dust Bowl",
+      "text": "During the 1930s, a vast stretch of the Great Plains in the United States suffered one of the worst environmental disasters in the nation's history. The region, which includes parts of Kansas, Oklahoma, Texas, Colorado, and New Mexico, experienced years of severe drought, and powerful winds lifted the dry topsoil into enormous dark clouds known as black blizzards. These storms buried farms, closed schools, and forced thousands of families to abandon their homes.\n\nThe causes were both natural and human. The southern plains had always been prone to periods of low rainfall, and the native grasses that covered the land were well adapted to them. Their deep roots held the soil in place even when the weather turned dry. However, during the 1910s and 1920s, high wheat prices and the arrival of gasoline-powered tractors encouraged farmers to plow millions of acres of grassland. When drought arrived in 1931, the exposed soil had nothing to anchor it, and the wind carried it away.\n\nThe federal government responded slowly at first, but the scale of the crisis eventually prompted action. In 1935, Congress created the Soil Conservation Service, an agency that taught farmers to rotate crops, to plow along the contours of hillsides rather than straight up and down, and to leave stubble in fields after harvest. Meanwhile, the government paid landowners to plant belts of trees, called shelterbelts, that slowed the wind across open fields. Many experts credit these measures with reducing erosion significantly in the following decade.\n\nThe human cost was considerable. Hundreds of thousands of residents left the plains, and many of them traveled west to California, hoping to find work on large farms. Their journey was documented by photographers and writers whose work shaped public opinion about the crisis. Not all the migrants found the opportunities they had imagined, and many faced hostility from the communities they entered.\n\nThe Dust Bowl remains a cautionary example of how agricultural practices can alter a landscape. When rains returned in the early 1940s, the plains recovered, yet the episode permanently changed how Americans think about the stewardship of farmland.",
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-read-p-003",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "Echolocation in Bats",
+      "text": "Most bats navigate and hunt in darkness, and they do so with a sensory system that human engineers have studied for decades. Echolocation works by emitting short bursts of high-frequency sound, usually beyond the range of human hearing, and then listening for the echoes that bounce back from nearby objects. From the delay and quality of these echoes, a bat builds a detailed picture of its surroundings, including the size, distance, and even the texture of its prey.\n\nThe calls bats produce vary according to the task at hand. While searching for insects in open air, a bat emits calls at a relatively slow rate, perhaps ten per second. When it detects a target and begins to pursue it, the rate rises sharply, and in the final moments before capture it may reach two hundred calls per second, a sequence researchers call the \"feeding buzz.\" This increase gives the animal an almost continuous stream of information about a rapidly moving insect.\n\nBats must also solve problems that arise from the sound itself. A call can be as loud as a smoke detector, and a bat's own cry would be deafening if the ear remained fully sensitive. To prevent this, tiny muscles in the middle ear contract just before each call, dampening the animal's hearing, and then relax in time to catch the faint returning echo. The process occurs so quickly that the bat is effectively deaf only for fractions of a second.\n\nSome insects have evolved defenses against this hunting strategy. Certain moths can detect bat calls and respond by diving toward the ground or flying in erratic loops. Others, such as the tiger moths, produce ultrasonic clicks of their own, which may warn the bat that the moth tastes unpleasant or may interfere with the bat's perception of the echoes. The competition between bats and moths has lasted for millions of years, and each side has repeatedly adapted to the strategies of the other.\n\nEcholocation has also inspired practical technology. Engineers have designed sonar systems and walking aids for people with visual impairments that rely on similar principles, and researchers continue to examine how bats process sound with brains smaller than a walnut.",
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-read-p-004",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "The Harlem Renaissance",
+      "text": "In the years following World War I, the New York City neighborhood of Harlem became the center of an extraordinary flowering of African American art, music, and literature. Historians call this period the Harlem Renaissance, and it lasted roughly from 1918 until the mid-1930s. Its writers and artists did not share a single style, but they were united by a desire to portray Black life with dignity and complexity rather than through the stereotypes that dominated popular culture.\n\nThe movement was made possible in part by the Great Migration, during which hundreds of thousands of African Americans left the rural South for northern cities in search of factory jobs and relief from legal segregation. Harlem, with its affordable housing and growing population, drew many of these newcomers, including aspiring poets, painters, and musicians. The concentration of so much talent in a few blocks encouraged collaboration and friendly rivalry, and magazines, theaters, and nightclubs supplied audiences eager for new work.\n\nLiterature was at the heart of the movement. Langston Hughes wrote poems that borrowed the rhythms of jazz and the blues, treating the speech of ordinary people as worthy of serious art. Zora Neale Hurston, trained as an anthropologist, drew on folklore she had collected in the rural South to write novels and stories in the dialect of her characters. Meanwhile, painters such as Aaron Douglas developed a distinctive style that combined geometric shapes with references to African art.\n\nMusic was equally important. Jazz, which had grown from the traditions of New Orleans and other southern cities, flourished in Harlem's clubs, where bandleaders such as Duke Ellington attracted large and diverse audiences. Although some venues admitted only white patrons, the music itself crossed racial boundaries and began to shape American popular culture as a whole.\n\nThe economic collapse of the Great Depression ended much of the financial support that had sustained the movement, and many artists left Harlem or turned to other work. Nevertheless, the Harlem Renaissance left a lasting legacy. It established that Black artists could define their own image, and it inspired later generations of writers and activists who looked back on the period as a source of pride and creative example.",
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-read-p-005",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "Urban Heat Islands",
+      "text": "Cities are often several degrees warmer than the rural areas that surround them, a phenomenon scientists call the urban heat island effect. The difference is most noticeable on calm, clear nights, when a city may remain five to ten degrees Fahrenheit warmer than nearby farmland. Although the effect may seem like a minor curiosity, it influences energy consumption, public health, and even local rainfall.\n\nThe primary cause is the replacement of natural surfaces with materials that absorb and store heat. Dark pavement and rooftops soak up sunlight during the day and release it slowly after sunset, while vegetation, which cools the air by shading the ground and releasing moisture, is scarce. Tall buildings also trap heat by blocking the wind and by reflecting sunlight back and forth between their walls. In addition, air conditioners, vehicles, and factories give off waste heat, which adds to the burden.\n\nThe consequences extend beyond discomfort. Higher temperatures increase electricity demand as residents run air conditioning for longer periods, and this demand can strain power systems during heat waves. Health officials also note that hot nights prevent the body from recovering from daytime heat, which raises the risk of illness among elderly people and those with chronic conditions. Moreover, warmer air can intensify thunderstorms downwind of large cities.\n\nPlanners have developed several strategies for reducing the effect. Cool roofs, coated with reflective materials, return more sunlight to the sky than dark roofs do. Cities can also plant trees and create parks, which lower temperatures both through shade and through evaporation. Some municipalities have experimented with pavements that allow water to pass through and cool the surface as it evaporates. Although no single measure eliminates the problem, studies suggest that combining these approaches can lower summer temperatures by several degrees in dense neighborhoods.\n\nSince most of the world's population is expected to live in urban areas in the coming decades, understanding heat islands has become increasingly important. Decisions about building materials and green space made today will shape the comfort and safety of city residents for generations.",
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    },
+    {
+      "id": "toefl-read-p-006",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "Free Public Libraries in America",
+      "text": "Before the late nineteenth century, most Americans had little access to free books. Libraries in the United States were largely subscription libraries, which required members to pay yearly fees, or they belonged to universities and private clubs. A working family might own a Bible and a few other volumes, but the idea that anyone could borrow books without charge was still new. The growth of public libraries over the next fifty years therefore marked a significant change in how the country thought about education.\n\nA major source of that growth was the steel manufacturer Andrew Carnegie, who had built a fortune in the 1870s and 1880s. Carnegie, who had educated himself as a boy by borrowing books from a local gentleman's private collection, believed that libraries allowed ambitious people to improve themselves. Between 1883 and 1919, his foundation helped fund the construction of more than 1,600 library buildings in American communities, many of them in small towns.\n\nCarnegie did not simply hand over money, however. He required each town to supply the land, to pledge a yearly sum for operating the library, and to ensure that the building would serve the public. These conditions meant that local residents became invested in the project and that the library would continue to function after construction was finished. Critics, though, pointed out that some towns struggled to meet the obligations, and others objected that the gifts came from a fortune that had been earned by paying factory workers low wages.\n\nThe buildings themselves reflected the aspirations of their communities. Many featured grand steps, tall windows, and classical columns that suggested that knowledge was a civic treasure. Inside, librarians began to organize collections on open shelves, allowing visitors to browse for themselves rather than ask a clerk to retrieve each book. This arrangement, then uncommon, became standard practice and encouraged casual reading.\n\nToday, many Carnegie libraries have been renovated and still serve their neighborhoods, while others have become museums, offices, or community centers. Their enduring presence reminds us that access to information is a public good that communities must actively choose to support.",
+      "pool": "package",
+      "packages": [
+        1
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "toefl-read-p1-001",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The development of gasoline-powered farm machinery in the 1920s"
+        },
+        {
+          "key": "B",
+          "text": "The long and difficult journey of farm families from the plains to California"
+        },
+        {
+          "key": "C",
+          "text": "The causes, effects, and remedies of a major environmental disaster"
+        },
+        {
+          "key": "D",
+          "text": "The life cycle of the native grasses that once covered the prairie"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Passage menelusuri penyebab (paragraf 2), tanggapan pemerintah (3), dan dampak bagi penduduk (4) dari bencana Dust Bowl. Opsi lain hanya satu detail: traktor, migrasi, atau rumput asli. **Tips:** pilih opsi yang mencakup sebagian besar paragraf."
+    },
+    {
+      "id": "toefl-read-p1-002",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "According to paragraph 2, what held the soil in place before the 1910s?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The deep roots of native grasses"
+        },
+        {
+          "key": "B",
+          "text": "Frequent heavy rainfall across the plains"
+        },
+        {
+          "key": "C",
+          "text": "Rows of trees planted by farmers"
+        },
+        {
+          "key": "D",
+          "text": "Layers of stubble left after harvest"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Paragraf 2 menyatakan akar rumput asli yang dalam menahan tanah walaupun cuaca kering. Hujan deras justru tidak sering, pohon dan sisa panen adalah solusi pemerintah pada tahun 1930-an (paragraf 3). **Tips:** perhatikan penanda waktu dalam soal agar tidak tertukar dengan solusi di paragraf lain."
+    },
+    {
+      "id": "toefl-read-p1-003",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "The word \"prone\" in paragraph 2 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "protected from"
+        },
+        {
+          "key": "B",
+          "text": "unconcerned about"
+        },
+        {
+          "key": "C",
+          "text": "unwilling to accept"
+        },
+        {
+          "key": "D",
+          "text": "likely to suffer"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"Prone to periods of low rainfall\" berarti cenderung mengalami kekeringan, yaitu *likely to suffer*. *protected from* adalah lawan makna, dan dua opsi lain tidak sesuai konteks. **Tips:** cek apakah kata bermuatan positif atau negatif dalam kalimat."
+    },
+    {
+      "id": "toefl-read-p1-004",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "According to paragraph 3, the Soil Conservation Service taught farmers all of the following practices EXCEPT",
+      "options": [
+        {
+          "key": "A",
+          "text": "rotating the crops from season to season in each field"
+        },
+        {
+          "key": "B",
+          "text": "irrigating fields with water from rivers"
+        },
+        {
+          "key": "C",
+          "text": "plowing along the contours of hillsides"
+        },
+        {
+          "key": "D",
+          "text": "leaving stubble in fields after harvest"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Tiga praktik pertama disebut eksplisit di paragraf 3; irigasi dengan air sungai tidak disebut sama sekali, sehingga itulah jawaban EXCEPT. **Tips:** coret opsi yang bisa Anda temukan di teks; sisanya jawaban."
+    },
+    {
+      "id": "toefl-read-p1-005",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "The word \"them\" in paragraph 4 refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "photographers"
+        },
+        {
+          "key": "B",
+          "text": "residents"
+        },
+        {
+          "key": "C",
+          "text": "farms"
+        },
+        {
+          "key": "D",
+          "text": "plains"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kalimat: \"Hundreds of thousands of residents left the plains, and many of them traveled west\", sehingga *them* menunjuk *residents*. *plains* adalah tempat yang ditinggalkan, bukan yang bepergian. **Tips:** tanyakan siapa yang melakukan aksi berikutnya (traveled)."
+    },
+    {
+      "id": "toefl-read-p1-006",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "The word \"significantly\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "temporarily"
+        },
+        {
+          "key": "B",
+          "text": "occasionally"
+        },
+        {
+          "key": "C",
+          "text": "slightly"
+        },
+        {
+          "key": "D",
+          "text": "considerably"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"Reducing erosion significantly\" berarti sangat banyak, yaitu *considerably*. *slightly* berarti sedikit dan bertentangan dengan pujian pakar; *temporarily* dan *occasionally* menyangkut waktu. **Tips:** perhatikan nada kalimat (pakar memuji)."
+    },
+    {
+      "id": "toefl-read-p1-007",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "It can be inferred from paragraph 2 that the plowing of grasslands",
+      "options": [
+        {
+          "key": "A",
+          "text": "left the soil more exposed to wind during dry years"
+        },
+        {
+          "key": "B",
+          "text": "was carried out mostly by workers paid by the federal government"
+        },
+        {
+          "key": "C",
+          "text": "caused rainfall to increase in the region"
+        },
+        {
+          "key": "D",
+          "text": "improved the strength of native grass roots"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Setelah rumput dibajak, tanah terbuka tidak punya penahan saat kekeringan 1931 sehingga mudah diterbangkan angin. Teks tidak menyebut pekerja pemerintah, kenaikan hujan, atau perbaikan akar. **Tips:** kesimpulan harus mengikuti hubungan sebab-akibat dalam teks."
+    },
+    {
+      "id": "toefl-read-p1-008",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "Why does the author mention photographers and writers in paragraph 4?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To criticize the way they portrayed the migrants to readers"
+        },
+        {
+          "key": "B",
+          "text": "To explain why families left the plains"
+        },
+        {
+          "key": "C",
+          "text": "To show how the crisis became known to the public"
+        },
+        {
+          "key": "D",
+          "text": "To suggest that farmers ignored their work"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Mereka disebut karena karya mereka membentuk opini publik tentang krisis, yaitu cara publik mengetahuinya. Teks tidak mengkritik mereka, tidak menjadikan mereka alasan keluarga pindah, dan tidak menyebut petani mengabaikan. **Tips:** tentukan fungsi contoh dengan membaca kalimat sesudahnya."
+    },
+    {
+      "id": "toefl-read-p1-009",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "What does the author suggest about the migrants who went to California?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Their expectations were often not met."
+        },
+        {
+          "key": "B",
+          "text": "They all found steady work on large farms."
+        },
+        {
+          "key": "C",
+          "text": "They were warmly welcomed by local residents."
+        },
+        {
+          "key": "D",
+          "text": "They returned to the plains within a year."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kalimat terakhir paragraf 4 menyebut tidak semua menemukan peluang yang dibayangkan dan banyak menghadapi permusuhan. Jadi harapan sering tidak terpenuhi. Opsi lain bertentangan dengan teks. **Tips:** waspadai opsi yang memakai kata *all* atau *warmly* yang berlawanan dengan teks."
+    },
+    {
+      "id": "toefl-read-p1-010",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-002",
+      "stem": "The final paragraph serves mainly to",
+      "options": [
+        {
+          "key": "A",
+          "text": "introduce a completely new cause of the disaster itself"
+        },
+        {
+          "key": "B",
+          "text": "describe the work of a government agency"
+        },
+        {
+          "key": "C",
+          "text": "place the events in a longer-term perspective"
+        },
+        {
+          "key": "D",
+          "text": "give exact figures for the recovery"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paragraf terakhir menyebut pemulihan setelah hujan kembali dan perubahan cara pandang jangka panjang, yaitu perspektif yang lebih luas. Penyebab baru, lembaga pemerintah, dan angka pemulihan tidak muncul. **Tips:** paragraf penutup biasanya menyimpulkan atau memberi pandangan jangka panjang."
+    },
+    {
+      "id": "toefl-read-p1-011",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "What is the main topic of the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Why bats are active only after the sun goes down"
+        },
+        {
+          "key": "B",
+          "text": "How bats use sound to find prey and the problems this creates"
+        },
+        {
+          "key": "C",
+          "text": "How the sense of hearing evolved over time in both humans and bats"
+        },
+        {
+          "key": "D",
+          "text": "How moths have learned to avoid every predator"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Seluruh paragraf membahas cara bat memakai bunyi untuk berburu (1-2), masalah suara itu sendiri (3), pertahanan serangga (4), dan penerapannya (5). Opsi lain terlalu sempit atau tidak dibahas. **Tips:** ide utama harus menaungi detail, bukan menjadi satu detail."
+    },
+    {
+      "id": "toefl-read-p1-012",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "According to paragraph 2, what happens to a bat's rate of calls as it closes in on a target?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It drops to a steady, low level."
+        },
+        {
+          "key": "B",
+          "text": "It stops completely before capture."
+        },
+        {
+          "key": "C",
+          "text": "Only the loudness changes, not the rate."
+        },
+        {
+          "key": "D",
+          "text": "It increases greatly."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Paragraf 2: ketika memburu target, laju panggilan naik tajam hingga sekitar dua ratus per detik (*feeding buzz*). Opsi lain bertentangan dengan teks. **Tips:** pada soal angka, bandingkan nilai awal dan akhir."
+    },
+    {
+      "id": "toefl-read-p1-013",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "The word \"erratic\" in paragraph 4 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "predictable"
+        },
+        {
+          "key": "B",
+          "text": "carefully planned"
+        },
+        {
+          "key": "C",
+          "text": "unpredictable"
+        },
+        {
+          "key": "D",
+          "text": "overwhelming"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Terbang berputar \"erratic\" untuk menghindari bat berarti tidak teratur atau tidak dapat diprediksi, yaitu *unpredictable*. *slow* dan *graceful* tidak membantu menghindar, dan *powerful* tidak terkait. **Tips:** pikirkan tujuan tindakan (menghindar) untuk memahami maknanya."
+    },
+    {
+      "id": "toefl-read-p1-014",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "According to paragraph 4, which of the following is NOT mentioned as a response of moths to bats?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hiding in dense vegetation throughout the day"
+        },
+        {
+          "key": "B",
+          "text": "Diving steeply toward the ground when a call is detected"
+        },
+        {
+          "key": "C",
+          "text": "Flying in loops"
+        },
+        {
+          "key": "D",
+          "text": "Producing ultrasonic clicks"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Paragraf 4 menyebut menyelam ke tanah, terbang berputar, dan mengeluarkan klik ultrasonik. Bersembunyi di semak sepanjang hari tidak disebut. **Tips:** pada soal NOT, cocokkan tiap opsi satu per satu dengan teks."
+    },
+    {
+      "id": "toefl-read-p1-015",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "The word \"this\" in paragraph 3 (\"To prevent this\") refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "a bat being deafened by its own call"
+        },
+        {
+          "key": "B",
+          "text": "the loudness of a smoke detector"
+        },
+        {
+          "key": "C",
+          "text": "the faint echo coming back"
+        },
+        {
+          "key": "D",
+          "text": "the contracting of the middle ear muscles"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Kalimat sebelumnya: tangisan bat akan memekakkan jika telinga tetap peka. \"To prevent this\" berarti mencegah kondisi itu, yaitu bat dibuat tuli oleh suaranya sendiri. Otot telinga adalah cara pencegahan, bukan yang dicegah. **Tips:** *this* biasanya merangkum gagasan kalimat sebelumnya."
+    },
+    {
+      "id": "toefl-read-p1-016",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "The word \"dampening\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "sharpening"
+        },
+        {
+          "key": "B",
+          "text": "recording"
+        },
+        {
+          "key": "C",
+          "text": "reducing"
+        },
+        {
+          "key": "D",
+          "text": "repeating"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Otot telinga menurunkan kepekaan pendengaran sebelum panggilan, jadi *dampening* = *reducing*. *sharpening* adalah kebalikannya. **Tips:** hubungkan dengan tujuan kalimat sebelumnya (mencegah suara yang memekakkan)."
+    },
+    {
+      "id": "toefl-read-p1-017",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "What can be inferred about the \"feeding buzz\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is the loudest and longest call that any bat can make."
+        },
+        {
+          "key": "B",
+          "text": "It helps a bat track a target that is moving quickly."
+        },
+        {
+          "key": "C",
+          "text": "It is used only to warn rival bats."
+        },
+        {
+          "key": "D",
+          "text": "It happens when no insects are nearby."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Teks menyebut peningkatan laju memberi aliran informasi hampir terus-menerus tentang serangga yang bergerak cepat. Jadi fungsinya membantu melacak target. Kekerasan suara dan peringatan rival tidak disebut. **Tips:** hubungkan fungsi dengan kalimat penjelasan sesudah istilah."
+    },
+    {
+      "id": "toefl-read-p1-018",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "Why does the author compare a bat's call to a smoke detector?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To suggest that humans can easily hear them"
+        },
+        {
+          "key": "B",
+          "text": "To explain how engineers copy bat calls"
+        },
+        {
+          "key": "C",
+          "text": "To show that the calls are unpleasant"
+        },
+        {
+          "key": "D",
+          "text": "To illustrate how loud the calls can be"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Perbandingan dipakai agar pembaca membayangkan kerasnya panggilan bat. Teks justru menyebut panggilan berada di luar jangkauan pendengaran manusia, dan tidak membahas kemiripan teknis atau rasa tidak nyaman. **Tips:** analogi sehari-hari biasanya dipakai untuk memperjelas ukuran atau intensitas."
+    },
+    {
+      "id": "toefl-read-p1-019",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "Which of the following can be inferred about the clicks of tiger moths?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Scientists are unsure exactly how the clicks protect the moths."
+        },
+        {
+          "key": "B",
+          "text": "The clicks are produced only by male moths."
+        },
+        {
+          "key": "C",
+          "text": "The clicks are far too faint for any bat to be able to detect them."
+        },
+        {
+          "key": "D",
+          "text": "The clicks always prevent a bat from attacking."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Teks memakai \"may warn ... or may interfere\", menandakan penjelasannya belum pasti. Teks tidak menyebut jenis kelamin, kekuatan klik, atau kepastian perlindungan. **Tips:** kata *may* dalam teks menandakan ketidakpastian yang dipakai untuk kesimpulan."
+    },
+    {
+      "id": "toefl-read-p1-020",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-003",
+      "stem": "The final paragraph mainly serves to",
+      "options": [
+        {
+          "key": "A",
+          "text": "summarize the competition between bats and moths"
+        },
+        {
+          "key": "B",
+          "text": "introduce an argument against earlier research"
+        },
+        {
+          "key": "C",
+          "text": "list the species of bats that use sound"
+        },
+        {
+          "key": "D",
+          "text": "point out applications inspired by echolocation"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Paragraf terakhir bicara sonar dan alat bantu jalan, yaitu aplikasi teknologi. Persaingan bat-moth dibahas di paragraf 4, sementara kritik penelitian dan daftar spesies tidak ada. **Tips:** lihat kata kunci paragraf (*inspired, engineers*) untuk menemukan fungsinya."
+    },
+    {
+      "id": "toefl-read-p1-021",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "What does the passage mainly discuss?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A movement in the arts and the conditions that shaped it"
+        },
+        {
+          "key": "B",
+          "text": "The career of one famous poet who lived in New York in the 1920s"
+        },
+        {
+          "key": "C",
+          "text": "The history of nightclubs in New York City"
+        },
+        {
+          "key": "D",
+          "text": "The economic effects of the Great Migration"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Passage menguraikan asal-usul (paragraf 1-2), karya sastra dan seni (3), musik (4), dan akhir serta warisan gerakan (5). Opsi lain terlalu sempit. **Tips:** ide utama harus mencakup awal sampai akhir pembahasan."
+    },
+    {
+      "id": "toefl-read-p1-022",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "According to paragraph 2, why did many African Americans move to northern cities?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To enroll in the many universities that were located in Harlem"
+        },
+        {
+          "key": "B",
+          "text": "To join established theater companies"
+        },
+        {
+          "key": "C",
+          "text": "To find factory jobs and escape legal segregation"
+        },
+        {
+          "key": "D",
+          "text": "To follow musicians who had left the South"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paragraf 2 menyebut Great Migration terjadi karena pencarian pekerjaan pabrik dan kebebasan dari segregasi hukum. Universitas, perusahaan teater, dan musisi bukan alasan yang disebut. **Tips:** cari frasa alasan (*in search of*) di kalimat terkait."
+    },
+    {
+      "id": "toefl-read-p1-023",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "The word \"distinctive\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "popular"
+        },
+        {
+          "key": "B",
+          "text": "unique"
+        },
+        {
+          "key": "C",
+          "text": "traditional"
+        },
+        {
+          "key": "D",
+          "text": "borrowed"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Gaya Douglas yang memadukan bentuk geometris dan seni Afrika adalah gaya yang khas, yaitu *unique*. *traditional* dan *borrowed* berlawanan dengan kesan baru, dan *popular* tidak disebut. **Tips:** perhatikan detail sesudah kata target sebagai penjelas."
+    },
+    {
+      "id": "toefl-read-p1-024",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "According to paragraph 3, all of the following are true EXCEPT",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hughes borrowed rhythms from jazz and the blues."
+        },
+        {
+          "key": "B",
+          "text": "Douglas combined geometric shapes with African art."
+        },
+        {
+          "key": "C",
+          "text": "Hurston used folklore collected in the rural South."
+        },
+        {
+          "key": "D",
+          "text": "Hurston began her career as a jazz performer."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Teks menyebut Hurston terlatih sebagai antropolog, bukan musisi jazz. Tiga opsi lain benar menurut paragraf 3. **Tips:** pada soal EXCEPT, cek detail profesi dan asal inspirasi secara teliti."
+    },
+    {
+      "id": "toefl-read-p1-025",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "The word \"Its\" in paragraph 1 refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "New York City"
+        },
+        {
+          "key": "B",
+          "text": "World War I"
+        },
+        {
+          "key": "C",
+          "text": "the Harlem Renaissance"
+        },
+        {
+          "key": "D",
+          "text": "American popular culture"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kalimat sebelumnya membicarakan periode yang disebut Harlem Renaissance; \"Its writers and artists\" berarti penulis dan seniman gerakan itu. **Tips:** pronomina kepemilikan menunjuk subjek yang dibahas kalimat sebelumnya."
+    },
+    {
+      "id": "toefl-read-p1-026",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "The word \"sustained\" in paragraph 5 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "supported"
+        },
+        {
+          "key": "B",
+          "text": "limited"
+        },
+        {
+          "key": "C",
+          "text": "criticized"
+        },
+        {
+          "key": "D",
+          "text": "interrupted"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Dukungan finansial yang \"sustained\" gerakan berarti menopang, yaitu *supported*; ketika dukungan hilang, gerakan melemah. *limited, criticized,* dan *interrupted* tidak cocok dengan konteks. **Tips:** uji kata pengganti dengan membaca ulang kalimat."
+    },
+    {
+      "id": "toefl-read-p1-027",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "Which statement about jazz is best supported by paragraph 4?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It was performed only in clubs that were open to people of all races."
+        },
+        {
+          "key": "B",
+          "text": "Its influence extended beyond its first audiences in Harlem."
+        },
+        {
+          "key": "C",
+          "text": "It began in Harlem during the 1920s."
+        },
+        {
+          "key": "D",
+          "text": "It was rarely played by well-known bandleaders."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Paragraf 4 menyebut musiknya melintasi batas ras dan memengaruhi budaya populer Amerika, sehingga pengaruhnya meluas. Jazz berasal dari New Orleans dan sebagian klub membatasi pengunjung, jadi dua opsi pertama salah; Ellington adalah bandleader terkenal. **Tips:** uji opsi dengan kata mutlak (*only, rarely*) terhadap teks."
+    },
+    {
+      "id": "toefl-read-p1-028",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "What can be inferred about the artists of the movement from paragraph 5?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Most of them had become wealthy well before the Depression began."
+        },
+        {
+          "key": "B",
+          "text": "They were unaffected by economic changes."
+        },
+        {
+          "key": "C",
+          "text": "They refused support from magazines and theaters."
+        },
+        {
+          "key": "D",
+          "text": "Many depended on support that shrank during the Depression."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Paragraf 5 menyatakan keruntuhan ekonomi mengakhiri dukungan finansial dan banyak seniman pergi atau bekerja di bidang lain; artinya mereka bergantung pada dukungan itu. **Tips:** hubungkan sebab (Depresi) dan akibat (seniman pergi) untuk menarik kesimpulan."
+    },
+    {
+      "id": "toefl-read-p1-029",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "Why does the author mention Duke Ellington in paragraph 4?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To show that jazz began in Harlem"
+        },
+        {
+          "key": "B",
+          "text": "To contrast his work with that of Langston Hughes"
+        },
+        {
+          "key": "C",
+          "text": "To argue that every club in Harlem welcomed patrons of every race"
+        },
+        {
+          "key": "D",
+          "text": "To give an example of a bandleader who drew diverse audiences"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Ellington disebut sebagai contoh bandleader yang menarik penonton beragam. Teks menyebut jazz berasal dari New Orleans, tidak membandingkannya dengan Hughes, dan justru menyebut sebagian klub membatasi pengunjung. **Tips:** nama orang dalam teks hampir selalu berfungsi sebagai contoh."
+    },
+    {
+      "id": "toefl-read-p1-030",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-004",
+      "stem": "The author's attitude toward the Harlem Renaissance can best be described as",
+      "options": [
+        {
+          "key": "A",
+          "text": "admiring"
+        },
+        {
+          "key": "B",
+          "text": "doubtful"
+        },
+        {
+          "key": "C",
+          "text": "indifferent"
+        },
+        {
+          "key": "D",
+          "text": "puzzled"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Nada teks positif: \"extraordinary flowering\", \"lasting legacy\", \"source of pride\". Tidak ada keraguan, ketidakpedulian, atau kebingungan. **Tips:** kumpulkan kata sifat dalam teks untuk menentukan sikap penulis."
+    },
+    {
+      "id": "toefl-read-p1-031",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "How tall buildings change local wind patterns"
+        },
+        {
+          "key": "B",
+          "text": "Why air conditioning is so rarely used in the countryside of most states"
+        },
+        {
+          "key": "C",
+          "text": "How thunderstorms form near large cities"
+        },
+        {
+          "key": "D",
+          "text": "Why cities grow warmer than their surroundings and how to reduce it"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Passage menjelaskan fenomena pulau panas (paragraf 1), penyebab (2), dampak (3), dan solusi (4). Pola angin, AC di desa, dan badai petir hanya detail atau tidak dibahas. **Tips:** ide utama menyatukan masalah dan solusi yang dibahas."
+    },
+    {
+      "id": "toefl-read-p1-032",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "According to paragraph 2, how does vegetation affect air temperature?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It traps heat near the ground during the afternoon."
+        },
+        {
+          "key": "B",
+          "text": "It cools the air through shade and moisture."
+        },
+        {
+          "key": "C",
+          "text": "It reflects sunlight onto nearby buildings."
+        },
+        {
+          "key": "D",
+          "text": "It blocks the wind that carries warm air."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Paragraf 2: vegetasi mendinginkan udara dengan menaungi tanah dan melepas uap air. Menjebak panas dan memantulkan sinar adalah efek bangunan dan permukaan gelap. **Tips:** hindari mencampur pelaku yang berbeda (vegetasi vs bangunan)."
+    },
+    {
+      "id": "toefl-read-p1-033",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "The word \"strain\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "put pressure on"
+        },
+        {
+          "key": "B",
+          "text": "replace completely"
+        },
+        {
+          "key": "C",
+          "text": "repair carefully"
+        },
+        {
+          "key": "D",
+          "text": "describe clearly"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Permintaan listrik tinggi saat gelombang panas membebani sistem, yaitu *put pressure on*. Tiga opsi lain tidak menggambarkan dampak negatif beban. **Tips:** pikirkan akibat (pemadaman) untuk menafsirkan kata kerja."
+    },
+    {
+      "id": "toefl-read-p1-034",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "According to paragraph 2, all of the following contribute to urban heat islands EXCEPT",
+      "options": [
+        {
+          "key": "A",
+          "text": "dark pavement and rooftops"
+        },
+        {
+          "key": "B",
+          "text": "tall buildings that block the wind"
+        },
+        {
+          "key": "C",
+          "text": "large areas of open farmland"
+        },
+        {
+          "key": "D",
+          "text": "waste heat from vehicles and factories"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Paragraf 2 menyebut permukaan gelap, bangunan tinggi, dan panas buangan sebagai penyebab. Lahan pertanian terbuka justru kondisi pedesaan yang lebih sejuk. **Tips:** pada soal EXCEPT, jawabannya sering kebalikan dari tema paragraf."
+    },
+    {
+      "id": "toefl-read-p1-035",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "The word \"which\" in paragraph 4 (\"which lower temperatures\") refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "cool roofs"
+        },
+        {
+          "key": "B",
+          "text": "reflective materials"
+        },
+        {
+          "key": "C",
+          "text": "dense neighborhoods"
+        },
+        {
+          "key": "D",
+          "text": "trees and parks"
+        }
+      ],
+      "answer": "D",
+      "explanation": "\"Cities can also plant trees and create parks, which lower temperatures\" menunjuk pohon dan taman yang menurunkan suhu melalui naungan dan penguapan. Cool roofs dibahas di kalimat sebelumnya. **Tips:** cari kata benda sebelum koma yang cocok secara makna dengan klausa relatif."
+    },
+    {
+      "id": "toefl-read-p1-036",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "What can be inferred about night temperatures in rural areas?",
+      "options": [
+        {
+          "key": "A",
+          "text": "They are higher than city temperatures."
+        },
+        {
+          "key": "B",
+          "text": "They usually fall lower than those in nearby cities."
+        },
+        {
+          "key": "C",
+          "text": "They are almost the same as the temperatures recorded in daytime."
+        },
+        {
+          "key": "D",
+          "text": "They are affected mainly by thunderstorms."
+        }
+      ],
+      "answer": "B",
+      "explanation": "Paragraf 1 menyebut kota tetap lebih hangat di malam hari dibanding lahan pertanian sekitarnya, berarti suhu malam di desa lebih rendah. **Tips:** balikkan perbandingan dalam teks untuk menarik kesimpulan."
+    },
+    {
+      "id": "toefl-read-p1-037",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "The word \"intensify\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "strengthen"
+        },
+        {
+          "key": "B",
+          "text": "delay"
+        },
+        {
+          "key": "C",
+          "text": "predict"
+        },
+        {
+          "key": "D",
+          "text": "weaken gradually"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Udara hangat dapat membuat badai petir lebih kuat, yaitu *strengthen*. *delay* dan *cool* tidak sesuai arah makna, dan *predict* bukan perubahan fisik. **Tips:** perhatikan arah akibat (lebih kuat atau lebih lemah)."
+    },
+    {
+      "id": "toefl-read-p1-038",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "Why does the author mention elderly people in paragraph 3?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To suggest older residents cause the heat island effect"
+        },
+        {
+          "key": "B",
+          "text": "To explain why electricity demand falls at night"
+        },
+        {
+          "key": "C",
+          "text": "To give an example of a group at greater risk"
+        },
+        {
+          "key": "D",
+          "text": "To argue that heat waves rarely affect cities"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Orang lanjut usia disebut sebagai kelompok yang risiko sakitnya meningkat akibat malam panas. Tidak ada klaim bahwa mereka menyebabkan fenomena ini, dan teks menyebut permintaan listrik naik. **Tips:** contoh kelompok dalam teks umumnya menunjukkan siapa yang terdampak."
+    },
+    {
+      "id": "toefl-read-p1-039",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "Which of the following would the author most likely support?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Requiring reflective roofs on new city buildings"
+        },
+        {
+          "key": "B",
+          "text": "Removing all parks to make room for pavement"
+        },
+        {
+          "key": "C",
+          "text": "Banning air conditioners in every city of the country"
+        },
+        {
+          "key": "D",
+          "text": "Moving residents out of urban areas entirely"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Paragraf 4 dan 5 mendukung keputusan material bangunan yang mengurangi panas, seperti cool roofs. Menghapus taman bertentangan dengan solusi, dan opsi lain ekstrem serta tidak didukung. **Tips:** pilih opsi yang selaras dengan solusi dalam teks."
+    },
+    {
+      "id": "toefl-read-p1-040",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-005",
+      "stem": "How does the author organize paragraphs 2 through 4?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By moving from solutions to causes to consequences"
+        },
+        {
+          "key": "B",
+          "text": "By comparing two cities and then contrasting them"
+        },
+        {
+          "key": "C",
+          "text": "By listing historical events in chronological order"
+        },
+        {
+          "key": "D",
+          "text": "By moving from causes to consequences to solutions"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Paragraf 2 menjelaskan penyebab, 3 dampak, dan 4 strategi pengurangan. Urutan lain tidak sesuai, dan teks tidak membandingkan dua kota atau menyusun peristiwa sejarah. **Tips:** beri label fungsi pada tiap paragraf untuk melihat urutannya."
+    },
+    {
+      "id": "toefl-read-p1-041",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "What is the passage mainly about?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The history of the steel industry in the late nineteenth century"
+        },
+        {
+          "key": "B",
+          "text": "The spread of free public libraries in America and the role Carnegie played in it"
+        },
+        {
+          "key": "C",
+          "text": "The design of classical buildings in small American towns"
+        },
+        {
+          "key": "D",
+          "text": "The way librarians choose which books to buy"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Passage membahas munculnya perpustakaan gratis (paragraf 1), peran Carnegie (2-3), bangunan dan susunan koleksi (4), serta warisannya (5). Industri baja dan desain bangunan hanya pendukung. **Tips:** ide utama adalah topik yang menaungi semua paragraf."
+    },
+    {
+      "id": "toefl-read-p1-042",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "According to paragraph 1, which of the following was true of American libraries before the late nineteenth century?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Many required members to pay yearly fees."
+        },
+        {
+          "key": "B",
+          "text": "Most were funded by the federal government."
+        },
+        {
+          "key": "C",
+          "text": "Almost every town owned one."
+        },
+        {
+          "key": "D",
+          "text": "They lent books to anyone without charge."
+        }
+      ],
+      "answer": "A",
+      "explanation": "Paragraf 1: perpustakaan umumnya berlangganan dengan iuran tahunan atau milik universitas dan klub. Pendanaan federal, kepemilikan di setiap kota, dan peminjaman gratis bertentangan dengan teks. **Tips:** waspadai opsi yang menyebut kebalikan dari kondisi \"baru\" dalam teks."
+    },
+    {
+      "id": "toefl-read-p1-043",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 1,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "The word \"pledge\" in paragraph 3 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "borrow"
+        },
+        {
+          "key": "B",
+          "text": "estimate"
+        },
+        {
+          "key": "C",
+          "text": "promise"
+        },
+        {
+          "key": "D",
+          "text": "deny"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Kota diwajibkan berkomitmen menyediakan dana tahunan, yaitu *promise*. *borrow, estimate,* dan *deny* tidak sesuai dengan syarat hibah. **Tips:** pikirkan peran kata dalam syarat (komitmen ke depan)."
+    },
+    {
+      "id": "toefl-read-p1-044",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "According to paragraph 3, which of the following was NOT required by Carnegie of a town?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hiring an architect chosen by his foundation"
+        },
+        {
+          "key": "B",
+          "text": "Providing the land for the building"
+        },
+        {
+          "key": "C",
+          "text": "Promising yearly funds to operate the library"
+        },
+        {
+          "key": "D",
+          "text": "Making sure the library would serve the public"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Tiga syarat pertama disebut jelas: menyediakan tanah, janji dana tahunan, dan melayani publik. Menunjuk arsitek dari yayasan tidak disebut. **Tips:** pada soal NOT, kerjakan dengan eliminasi."
+    },
+    {
+      "id": "toefl-read-p1-045",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "The phrase \"This arrangement\" in paragraph 4 refers to",
+      "options": [
+        {
+          "key": "A",
+          "text": "building grand steps and tall windows"
+        },
+        {
+          "key": "B",
+          "text": "having clerks bring each requested book to visitors at a desk"
+        },
+        {
+          "key": "C",
+          "text": "collecting donations from local residents"
+        },
+        {
+          "key": "D",
+          "text": "placing books on open shelves so visitors can browse"
+        }
+      ],
+      "answer": "D",
+      "explanation": "Kalimat sebelumnya menjelaskan koleksi disusun di rak terbuka agar pengunjung dapat menjelajah sendiri; itulah *arrangement* yang kemudian menjadi standar. Clerk mengambil buku adalah praktik lama. **Tips:** frasa \"this + noun\" menunjuk ide di kalimat sebelumnya."
+    },
+    {
+      "id": "toefl-read-p1-046",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "The word \"aspirations\" in paragraph 4 is closest in meaning to",
+      "options": [
+        {
+          "key": "A",
+          "text": "disagreements"
+        },
+        {
+          "key": "B",
+          "text": "budgets"
+        },
+        {
+          "key": "C",
+          "text": "ambitions"
+        },
+        {
+          "key": "D",
+          "text": "memories"
+        }
+      ],
+      "answer": "C",
+      "explanation": "Bangunan megah mencerminkan cita-cita komunitas, yaitu *ambitions*. Perselisihan, anggaran, dan kenangan tidak cocok dengan konteks. **Tips:** akar kata *aspire* berarti mencita-citakan."
+    },
+    {
+      "id": "toefl-read-p1-047",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "What can be inferred about libraries before open shelves became common?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Visitors were not allowed to read inside the building at all."
+        },
+        {
+          "key": "B",
+          "text": "Most libraries had no librarians."
+        },
+        {
+          "key": "C",
+          "text": "Collections were arranged by the size of the books."
+        },
+        {
+          "key": "D",
+          "text": "Visitors usually depended on staff to bring them books."
+        }
+      ],
+      "answer": "D",
+      "explanation": "Open shelves memungkinkan pengunjung menjelajah \"rather than ask a clerk to retrieve each book\", berarti sebelumnya pengunjung meminta staf. Opsi lain tidak disebut. **Tips:** bandingkan praktik baru dengan yang digantikannya."
+    },
+    {
+      "id": "toefl-read-p1-048",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "It can be inferred that some critics of Carnegie's gifts felt that",
+      "options": [
+        {
+          "key": "A",
+          "text": "libraries were never really important for public education"
+        },
+        {
+          "key": "B",
+          "text": "the money came from a source that deserved criticism"
+        },
+        {
+          "key": "C",
+          "text": "towns should have refused all outside funding"
+        },
+        {
+          "key": "D",
+          "text": "classical columns were too expensive"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Kritikus menyebut kekayaan itu berasal dari gaji rendah buruh pabrik, artinya mereka menganggap sumber uangnya patut dipersoalkan. Teks tidak menyebut keberatan terhadap pendidikan, bantuan luar, atau kolom. **Tips:** ambil inti keberatan dalam teks, bukan tambahan."
+    },
+    {
+      "id": "toefl-read-p1-049",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "Why does the author mention Carnegie's boyhood in paragraph 2?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To show that he disliked formal education"
+        },
+        {
+          "key": "B",
+          "text": "To explain his personal reason for supporting libraries"
+        },
+        {
+          "key": "C",
+          "text": "To prove that he built libraries in his hometown first"
+        },
+        {
+          "key": "D",
+          "text": "To criticize the private collection that he borrowed from as a boy"
+        }
+      ],
+      "answer": "B",
+      "explanation": "Masa kecilnya, ketika belajar mandiri lewat pinjaman buku, menjelaskan keyakinannya bahwa perpustakaan membantu orang berusaha maju. Teks tidak mengatakan ia membenci sekolah atau membangun di kota asalnya. **Tips:** latar belakang tokoh biasanya menjelaskan motivasinya."
+    },
+    {
+      "id": "toefl-read-p1-050",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 3,
+      "pool": "package",
+      "packages": [
+        1
+      ],
+      "passageId": "toefl-read-p-006",
+      "stem": "Paragraph 5 mainly serves to",
+      "options": [
+        {
+          "key": "A",
+          "text": "show that the libraries still matter and draw a lesson"
+        },
+        {
+          "key": "B",
+          "text": "introduce a new line of criticism of Carnegie's methods"
+        },
+        {
+          "key": "C",
+          "text": "explain in detail how the buildings were designed and built"
+        },
+        {
+          "key": "D",
+          "text": "compare libraries with museums"
+        }
+      ],
+      "answer": "A",
+      "explanation": "Paragraf 5 menyatakan banyak perpustakaan masih melayani dan menutup dengan pelajaran bahwa akses informasi adalah kebaikan publik. Kritik baru dan desain tidak muncul; museum hanya disebut sebagai penggunaan baru. **Tips:** kalimat terakhir sering memuat pesan umum penulis."
+    }
+  ]
+}
