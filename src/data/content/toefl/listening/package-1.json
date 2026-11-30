@@ -342,7 +342,7 @@
           },
           {
             "speaker": "man",
-            "text": "Why don't you try the one in the library?"
+            "text": "Why don't you try the one in the library across the quad?"
           }
         ],
         "questionSpoken": "What does the man suggest the woman do?"
@@ -366,7 +366,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "**Jawaban: C.** \"Why don't you try the one in the library?\" adalah saran memakai printer di perpustakaan, yaitu tempat lain. Melaporkan kerusakan, menunggu perbaikan, atau mencetak di rumah tidak disarankan. **Tips:** \"Why don't you...?\" = saran, jadi jawabannya tindakan setelah frasa itu."
+      "explanation": "**Jawaban: C.** \"Why don't you try the one in the library across the quad?\" adalah saran memakai printer di perpustakaan di seberang halaman, yaitu gedung lain. Melaporkan kerusakan, menunggu perbaikan, atau mencetak di rumah tidak disarankan. **Tips:** \"Why don't you...?\" = saran, jadi jawabannya tindakan setelah frasa itu."
     },
     {
       "id": "toefl-listen-p1-009",
@@ -1308,7 +1308,7 @@
           },
           {
             "speaker": "woman",
-            "text": "They're already two weeks overdue, so you might want to hurry."
+            "text": "They're already two weeks overdue, so you might want to hurry before the fines add up."
           }
         ],
         "questionSpoken": "What does the woman imply?"
@@ -1345,19 +1345,19 @@
       "packages": [
         1
       ],
-      "stem": "What does the man imply about the resume?",
+      "stem": "What does the man imply about the CV?",
       "audio": {
         "script": [
           {
             "speaker": "woman",
-            "text": "Did you get a chance to look at my resume?"
+            "text": "Did you get a chance to look at my CV?"
           },
           {
             "speaker": "man",
             "text": "I only skimmed it, but the layout could use some work."
           }
         ],
-        "questionSpoken": "What does the man imply about the resume?"
+        "questionSpoken": "What does the man imply about the CV?"
       },
       "options": [
         {
@@ -1563,7 +1563,7 @@
         }
       ],
       "answer": "C",
-      "explanation": "**Jawaban: C.** Pria berkata \"I received an email saying my housing application is incomplete\". Deposit sudah dibayar, ia belum punya teman sekamar yang ingin diganti, dan keributan tidak disebut. **Tips:** alasan datang biasanya diutarakan dalam kalimat pertama; jangan tertipu detail yang muncul belakangan."
+      "explanation": "**Jawaban: C.** Pria berkata \"I received an email saying my housing application is incomplete\". Deposit sudah dibayar, ia tidak berencana mengganti teman sekamar, dan keributan tidak disebut. **Tips:** alasan datang biasanya diutarakan dalam kalimat pertama; jangan tertipu detail yang muncul belakangan."
     },
     {
       "id": "toefl-listen-p1-106",
@@ -1633,11 +1633,11 @@
         },
         {
           "key": "D",
-          "text": "The man will receive a random roommate."
+          "text": "The man will be placed on a waiting list."
         }
       ],
       "answer": "B",
-      "explanation": "**Jawaban: B.** \"You could still get a room, but it might be in a different building\" menjelaskan akibatnya. Deposit tidak hilang, ia tidak harus menunggu semester depan, dan 'random' hanya dipakai untuk penugasan acak jika sheet opsional. **Tips:** hati-hati dengan kata yang disebut tetapi untuk konteks lain (random assignment)."
+      "explanation": "**Jawaban: B.** \"You could still get a room, but it might be in a different building\" menjelaskan akibatnya. Deposit tidak hilang, ia tidak harus menunggu semester depan, dan daftar tunggu tidak disebut. **Tips:** pilih akibat yang diucapkan langsung, jangan menambah kejadian yang tidak disebut."
     },
     {
       "id": "toefl-listen-p1-108",
