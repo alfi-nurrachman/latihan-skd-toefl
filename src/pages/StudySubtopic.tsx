@@ -103,7 +103,7 @@ function Session({ exam, section, subtopic }: { exam: 'skd' | 'toefl'; section: 
                 selected={selected}
                 onSelect={setSelected}
                 reveal={checked}
-                showTkpScores={section === 'tkp'}
+                showTkpScores={section === 'tkp' && checked}
               />
               <div className="mt-4">
                 {checked ? (
