@@ -1,0 +1,40 @@
+{
+  "questions": [
+    {
+      "id": "twk-pancasila-prac-001",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "pancasila",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Pancasila sebagai dasar negara memiliki makna bahwa seluruh pelaksanaan dan penyelenggaraan ketatanegaraan Indonesia harus bersumber pada nilai-nilai Pancasila. Sikap yang mencerminkan pengamalan sila pertama Pancasila dalam kehidupan berbangsa adalah...",
+      "options": [
+        { "key": "A", "text": "Membina kerukunan hidup di antara sesama umat beragama dan kepercayaan terhadap Tuhan Yang Maha Esa" },
+        { "key": "B", "text": "Menjunjung tinggi persamaan derajat, hak, dan kewajiban asasi setiap manusia tanpa membeda-bedakan" },
+        { "key": "C", "text": "Mengembangkan rasa cinta kepada tanah air dan bangsa melalui pelestarian kebudayaan daerah" },
+        { "key": "D", "text": "Mengutamakan musyawarah untuk mufakat dalam mengambil setiap keputusan bersama" },
+        { "key": "E", "text": "Menghormati hak-hak orang lain serta suka memberi pertolongan kepada kaum yang membutuhkan" }
+      ],
+      "answer": "A",
+      "explanation": "Pilihan A mencerminkan butir pengamalan Sila ke-1 (Ketuhanan Yang Maha Esa), yaitu membina kerukunan antarumat beragama. Pilihan B mencerminkan Sila ke-2, C Sila ke-3, D Sila ke-4, dan E Sila ke-5."
+    },
+    {
+      "id": "twk-uud1945-prac-001",
+      "exam": "skd",
+      "section": "twk",
+      "subtopic": "uud1945",
+      "difficulty": 2,
+      "pool": "practice",
+      "stem": "Menurut UUD Negara Republik Indonesia Tahun 1945 Pasal 1 Ayat (2) setelah amandemen, kedaulatan berada di tangan rakyat dan dilaksanakan menurut...",
+      "options": [
+        { "key": "A", "text": "Ketetapan MPR" },
+        { "key": "B", "text": "Undang-Undang Dasar" },
+        { "key": "C", "text": "Keputusan Presiden" },
+        { "key": "D", "text": "Dewan Perwakilan Rakyat" },
+        { "key": "E", "text": "Peraturan Pemerintah" }
+      ],
+      "answer": "B",
+      "explanation": "Pasal 1 Ayat (2) UUD 1945 amandemen ketiga menegaskan bahwa 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar', menggeser prinsip kedaulatan MPR sebelumnya."
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "passages": [
+    {
+      "id": "toefl-read-p-001",
+      "exam": "toefl",
+      "section": "reading",
+      "title": "The Formation of Volcanic Islands",
+      "text": "Volcanic islands are geological landforms produced by volcanic eruptions on the ocean floor. Over extensive periods of geologic time, repeated outpourings of basaltic lava build towering submarine mountains. When these oceanic volcanoes breach the ocean surface, they emerge as islands. The Hawaiian Islands represent a classic archipelago created by a stationary mantle plume or 'hotspot' beneath the migrating Pacific Plate. As the oceanic plate moves slowly northwestward, new volcanoes form successively over the thermal anomaly, producing a chain of islands varying in age and erosion stages.",
+      "pool": "practice"
+    }
+  ],
+  "questions": [
+    {
+      "id": "toefl-read-prac-001",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "main-idea",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "What is the primary topic of the passage?",
+      "options": [
+        { "key": "A", "text": "The geological processes that create volcanic island chains" },
+        { "key": "B", "text": "The historical migration of populations to oceanic islands" },
+        { "key": "C", "text": "The chemical composition of submarine volcanic minerals" },
+        { "key": "D", "text": "The economic impact of Pacific ocean hydrothermal vents" }
+      ],
+      "answer": "A",
+      "explanation": "The passage primarily discusses how submarine volcanic eruptions and mantle hotspots lead to the formation of volcanic islands."
+    },
+    {
+      "id": "toefl-read-prac-002",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "According to the passage, how do underwater volcanoes become islands?",
+      "options": [
+        { "key": "A", "text": "By accumulating coral reefs along shallow continental shelves" },
+        { "key": "B", "text": "By breaching the ocean surface through successive lava flows" },
+        { "key": "C", "text": "By collision between two continental tectonic plates" },
+        { "key": "D", "text": "By sudden shifts in sea levels during glacial cooling eras" }
+      ],
+      "answer": "B",
+      "explanation": "The text states that repeated outpourings of lava build underwater mountains until they breach the ocean surface and emerge as islands."
+    },
+    {
+      "id": "toefl-read-prac-003",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "The word 'breach' in the passage is closest in meaning to...",
+      "options": [
+        { "key": "A", "text": "break through" },
+        { "key": "B", "text": "dissolve in" },
+        { "key": "C", "text": "retreat from" },
+        { "key": "D", "text": "flatten along" }
+      ],
+      "answer": "A",
+      "explanation": "In this context, 'breach' means to break through or pierce through the surface of the surrounding water."
+    },
+    {
+      "id": "toefl-read-prac-004",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "reference",
+      "difficulty": 1,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "The word 'they' in the third sentence refers to...",
+      "options": [
+        { "key": "A", "text": "geologic time periods" },
+        { "key": "B", "text": "oceanic volcanoes" },
+        { "key": "C", "text": "basaltic outpourings" },
+        { "key": "D", "text": "continental landforms" }
+      ],
+      "answer": "B",
+      "explanation": "The pronoun 'they' refers back to 'these oceanic volcanoes' described immediately prior in the sentence."
+    },
+    {
+      "id": "toefl-read-prac-005",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "The Hawaiian Islands are cited in the passage as an example of...",
+      "options": [
+        { "key": "A", "text": "an archipelago formed by a stationary hotspot" },
+        { "key": "B", "text": "islands resulting from continental drift collisions" },
+        { "key": "C", "text": "atolls formed entirely of marine limestone fossils" },
+        { "key": "D", "text": "submerged trenches that failed to reach the sea surface" }
+      ],
+      "answer": "A",
+      "explanation": "The Hawaiian Islands are explicitly cited as a classic example of an archipelago created by a stationary mantle plume or hotspot."
+    },
+    {
+      "id": "toefl-read-prac-006",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "It can be inferred from the passage that islands located farthest northwest in the Hawaiian chain are...",
+      "options": [
+        { "key": "A", "text": "the oldest and most eroded" },
+        { "key": "B", "text": "the youngest and currently erupting" },
+        { "key": "C", "text": "identical in age to the southeastern islands" },
+        { "key": "D", "text": "unaffected by tectonic plate movement" }
+      ],
+      "answer": "A",
+      "explanation": "Because the Pacific Plate moves northwestward away from the fixed hotspot, islands farther northwest were formed earlier and have experienced more erosion."
+    },
+    {
+      "id": "toefl-read-prac-007",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "vocabulary",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "The word 'stationary' in the passage is closest in meaning to...",
+      "options": [
+        { "key": "A", "text": "fixed in place" },
+        { "key": "B", "text": "rapidly shifting" },
+        { "key": "C", "text": "extremely hot" },
+        { "key": "D", "text": "deeply concealed" }
+      ],
+      "answer": "A",
+      "explanation": "'Stationary' means not moving or staying in a fixed position, contrasting with the moving oceanic plate above it."
+    },
+    {
+      "id": "toefl-read-prac-008",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "detail",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "Which type of lava is specifically mentioned as composing oceanic volcanoes?",
+      "options": [
+        { "key": "A", "text": "Basaltic lava" },
+        { "key": "B", "text": "Rhyolitic lava" },
+        { "key": "C", "text": "Andesitic lava" },
+        { "key": "D", "text": "Dacitic lava" }
+      ],
+      "answer": "A",
+      "explanation": "The text directly mentions 'repeated outpourings of basaltic lava build towering submarine mountains'."
+    },
+    {
+      "id": "toefl-read-prac-009",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "inference",
+      "difficulty": 3,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "What would likely happen if the Pacific Plate stopped moving over the hotspot?",
+      "options": [
+        { "key": "A", "text": "A single giant volcano would continue growing over the hotspot" },
+        { "key": "B", "text": "All existing volcanic islands would immediately submerge" },
+        { "key": "C", "text": "New chains of islands would form in random directions" },
+        { "key": "D", "text": "Mantle thermal activity would immediately shut down completely" }
+      ],
+      "answer": "A",
+      "explanation": "If the plate ceased moving, lava would continue to accumulate in one localized area over the fixed plume rather than spreading into an island chain."
+    },
+    {
+      "id": "toefl-read-prac-010",
+      "exam": "toefl",
+      "section": "reading",
+      "subtopic": "purpose-organization",
+      "difficulty": 2,
+      "pool": "practice",
+      "passageId": "toefl-read-p-001",
+      "draft": true,
+      "stem": "Why does the author mention the 'Hawaiian Islands'?",
+      "options": [
+        { "key": "A", "text": "To provide an exemplary case study illustrating hotspot island formation" },
+        { "key": "B", "text": "To demonstrate the dangers posed by active island volcanoes to residents" },
+        { "key": "C", "text": "To compare tropical islands with Arctic sub-polar landmasses" },
+        { "key": "D", "text": "To refute previous theories regarding tectonic plate motion rates" }
+      ],
+      "answer": "A",
+      "explanation": "The author introduces the Hawaiian Islands as a classic archipelago created by a stationary mantle plume to illustrate the general concept."
+    }
+  ]
+}
