@@ -32,6 +32,7 @@ export interface Attempt {
   finishedAt: number;
   questionIds: string[];
   answers: Record<string, string | null>;
+  flagged?: string[];
   result: SkdResult | ToeflResult;
 }
 
@@ -138,6 +139,7 @@ export function finishSession(
     finishedAt: now,
     questionIds,
     answers: { ...s.answers },
+    flagged: [...s.flagged],
     result,
   };
 }

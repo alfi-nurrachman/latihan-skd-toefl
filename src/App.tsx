@@ -6,6 +6,9 @@ import Settings from './pages/Settings';
 import Placeholder from './pages/Placeholder';
 import StudyExam from './pages/StudyExam';
 import StudySubtopic from './pages/StudySubtopic';
+import TryoutSelect from './pages/TryoutSelect';
+import TryoutRun from './pages/TryoutRun';
+import Result from './pages/Result';
 
 export default function App() {
   return (
@@ -16,9 +19,9 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/belajar/:exam" element={<StudyExam />} />
             <Route path="/belajar/:exam/:section/:subtopic" element={<StudySubtopic />} />
-            <Route path="/tryout/jalan" element={<Placeholder title="Tryout berjalan" />} />
-            <Route path="/tryout/:exam" element={<Placeholder title="Tryout" />} />
-            <Route path="/hasil/:attemptId" element={<Placeholder title="Hasil" />} />
+            <Route path="/tryout/jalan" element={<TryoutRun />} />
+            <Route path="/tryout/:exam" element={<TryoutSelect />} />
+            <Route path="/hasil/:attemptId" element={<Result />} />
             <Route path="/riwayat" element={<Placeholder title="Riwayat" />} />
             <Route path="/listening-youtube" element={<Placeholder title="Listening YouTube" />} />
             <Route path="/pengaturan" element={<Settings />} />
